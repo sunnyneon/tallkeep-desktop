@@ -1,30 +1,30 @@
 {
-  "version": "0.26.62",
-  "file": "Tallkeep-Setup-0.26.62.exe",
-  "sha256": "79ee629a99ea767dd470570898fe340cce57241419ed972beec5ecff04fcac14",
-  "size": 124096875,
-  "notes": "Cash Flow: a new report in Financial Reports, and a Cash flow card on Overview.",
-  "date": "2026-11-27T17:38:30.215Z",
+  "version": "0.26.63",
+  "file": "Tallkeep-Setup-0.26.63.exe",
+  "sha256": "d040da09d93260a2b17998af0b9e3ffde111365654fcf0b583ad8defccb197a8",
+  "size": 124091823,
+  "notes": "Bank imports: a charge is only set aside as a repeat when it clearly is one; same-amount lines with a different payee wait for you, marked Might be a duplicate. Set-aside lines can be brought back from Done.",
+  "date": "2026-11-28T20:59:20.120Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.62.exe.part0",
+      "name": "Tallkeep-Setup-0.26.63.exe.part0",
       "size": 47185920,
-      "sha256": "02b47851349e20dc8516630eb4d88909357e9cc888e3445056cc06d22df1e436"
+      "sha256": "051358e919af0a4b30144cc767d4abf1237903635bb64bb5f0db135237fbdd4a"
     },
     {
-      "name": "Tallkeep-Setup-0.26.62.exe.part1",
+      "name": "Tallkeep-Setup-0.26.63.exe.part1",
       "size": 47185920,
-      "sha256": "4e716378d63722f423e414e303076cf6b8b09b23678682aa4c196f7c5dd95b18"
+      "sha256": "9374afd9ba3505951bb977d2b6ebd100f918afa8d159fa32ad4df8b8ed833cdf"
     },
     {
-      "name": "Tallkeep-Setup-0.26.62.exe.part2",
-      "size": 29725035,
-      "sha256": "937931fafbced244977217bab794d940c4f10acdd09f14a3254cdfec34a8a09f"
+      "name": "Tallkeep-Setup-0.26.63.exe.part2",
+      "size": 29719983,
+      "sha256": "30c0a47818ceb3509d2b3e66977382cb1a8900eb53914ed9195c95f9258c2c41"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.62.tgz",
-    "sha256": "f7e3d8a8510020c1f4189a64c4081db2e110ef7cfdfe0de3ce5ed54a66d1f028",
-    "size": 5186087
+    "file": "tallkeep-server-0.26.63.tgz",
+    "sha256": "1f4398712fe48ae0c96c8654d74a189c1c153b0bec27c66e8d75961bfacaad29",
+    "size": 5197678
   }
 }
