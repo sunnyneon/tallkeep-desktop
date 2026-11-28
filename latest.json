@@ -1,30 +1,30 @@
 {
-  "version": "0.26.63",
-  "file": "Tallkeep-Setup-0.26.63.exe",
-  "sha256": "d040da09d93260a2b17998af0b9e3ffde111365654fcf0b583ad8defccb197a8",
-  "size": 124091823,
-  "notes": "Bank imports: a charge is only set aside as a repeat when it clearly is one; same-amount lines with a different payee wait for you, marked Might be a duplicate. Set-aside lines can be brought back from Done.",
-  "date": "2026-11-28T20:59:20.120Z",
+  "version": "0.26.64",
+  "file": "Tallkeep-Setup-0.26.64.exe",
+  "sha256": "61bf8a0df3a56e977fa39f3d78f8f041d990e6d80781d20b5aad14179a642e50",
+  "size": 124105227,
+  "notes": "Cash Flow: purchases and loans with no bank line are listed under Not paid in cash instead of in the sections.",
+  "date": "2026-11-28T21:13:52.444Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.63.exe.part0",
+      "name": "Tallkeep-Setup-0.26.64.exe.part0",
       "size": 47185920,
-      "sha256": "051358e919af0a4b30144cc767d4abf1237903635bb64bb5f0db135237fbdd4a"
+      "sha256": "0c3b82bbb05832cf20376be49d49327ecf366fd4a5849aca57842c647a992e57"
     },
     {
-      "name": "Tallkeep-Setup-0.26.63.exe.part1",
+      "name": "Tallkeep-Setup-0.26.64.exe.part1",
       "size": 47185920,
-      "sha256": "9374afd9ba3505951bb977d2b6ebd100f918afa8d159fa32ad4df8b8ed833cdf"
+      "sha256": "3b1ec62ae91765c2d282f672e9031199ebfcc598991f2d1e21b5339b5370f0a6"
     },
     {
-      "name": "Tallkeep-Setup-0.26.63.exe.part2",
-      "size": 29719983,
-      "sha256": "30c0a47818ceb3509d2b3e66977382cb1a8900eb53914ed9195c95f9258c2c41"
+      "name": "Tallkeep-Setup-0.26.64.exe.part2",
+      "size": 29733387,
+      "sha256": "5553f4906b68e20e786038f0b4cd2b47c2803efa501a79b0158e51e16dabfd6a"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.63.tgz",
-    "sha256": "1f4398712fe48ae0c96c8654d74a189c1c153b0bec27c66e8d75961bfacaad29",
-    "size": 5197678
+    "file": "tallkeep-server-0.26.64.tgz",
+    "sha256": "45e60c6449db5a200eba8d13c5c44089a2a73f7cb97fe10af0365139c10fedaf",
+    "size": 5194703
   }
 }
