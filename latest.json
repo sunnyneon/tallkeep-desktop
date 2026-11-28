@@ -1,30 +1,30 @@
 {
-  "version": "0.26.65",
-  "file": "Tallkeep-Setup-0.26.65.exe",
-  "sha256": "247e67fa233f6b54fb8865cbe70c0124d36af5dbadb88bdff12e41b627d5a85d",
-  "size": 124096444,
-  "notes": "Backups: missing attached files are shown when a backup is made; a restore that left files out can try them again.",
-  "date": "2026-11-28T21:23:59.041Z",
+  "version": "0.26.66",
+  "file": "Tallkeep-Setup-0.26.66.exe",
+  "sha256": "2199195e05fc63f46eeb6f9476969e4d34e171c133f8f5fd6ac2cfb7b0a41e30",
+  "size": 124107818,
+  "notes": "Look-only accountants: change buttons are hidden, refusals say why, and switching who is signed in applies at once.",
+  "date": "2026-11-28T21:39:26.409Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.65.exe.part0",
+      "name": "Tallkeep-Setup-0.26.66.exe.part0",
       "size": 47185920,
-      "sha256": "c262106d6ebda816c719a6e564fb4ec7d8f011f74f40d480a6a7b3a31844f955"
+      "sha256": "d0823fb03d5abf9ce6fd5169c1a9c2c6b5664e44e400b54edd5e31c391143b89"
     },
     {
-      "name": "Tallkeep-Setup-0.26.65.exe.part1",
+      "name": "Tallkeep-Setup-0.26.66.exe.part1",
       "size": 47185920,
-      "sha256": "7bdeb926449b9eefd374791d1ace09dc7c6608b62187107c520f42f876ec019b"
+      "sha256": "02223b922809cd58d3371690585b1cc74bc06f9ce426bbed89c02230d1138e19"
     },
     {
-      "name": "Tallkeep-Setup-0.26.65.exe.part2",
-      "size": 29724604,
-      "sha256": "7bdfae402cb8483fe1eb8e6847facdce39165d8fbb7a398817202b2d3598dd23"
+      "name": "Tallkeep-Setup-0.26.66.exe.part2",
+      "size": 29735978,
+      "sha256": "eb297c320879079cc626d3be6fa52a297dc559d8d6db9c0e7381072fb53500de"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.65.tgz",
-    "sha256": "ebb856501663683136c2566ad640b7213894c26eb65f81933c51eda021aa28e8",
-    "size": 5196687
+    "file": "tallkeep-server-0.26.66.tgz",
+    "sha256": "03590f37ad6036597729deb49d3e6bac2979c1e46dbc008f5bfb1df8fc647c3a",
+    "size": 5199077
   }
 }
