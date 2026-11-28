@@ -1,30 +1,30 @@
 {
-  "version": "0.26.64",
-  "file": "Tallkeep-Setup-0.26.64.exe",
-  "sha256": "61bf8a0df3a56e977fa39f3d78f8f041d990e6d80781d20b5aad14179a642e50",
-  "size": 124105227,
-  "notes": "Cash Flow: purchases and loans with no bank line are listed under Not paid in cash instead of in the sections.",
-  "date": "2026-11-28T21:13:52.444Z",
+  "version": "0.26.65",
+  "file": "Tallkeep-Setup-0.26.65.exe",
+  "sha256": "247e67fa233f6b54fb8865cbe70c0124d36af5dbadb88bdff12e41b627d5a85d",
+  "size": 124096444,
+  "notes": "Backups: missing attached files are shown when a backup is made; a restore that left files out can try them again.",
+  "date": "2026-11-28T21:23:59.041Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.64.exe.part0",
+      "name": "Tallkeep-Setup-0.26.65.exe.part0",
       "size": 47185920,
-      "sha256": "0c3b82bbb05832cf20376be49d49327ecf366fd4a5849aca57842c647a992e57"
+      "sha256": "c262106d6ebda816c719a6e564fb4ec7d8f011f74f40d480a6a7b3a31844f955"
     },
     {
-      "name": "Tallkeep-Setup-0.26.64.exe.part1",
+      "name": "Tallkeep-Setup-0.26.65.exe.part1",
       "size": 47185920,
-      "sha256": "3b1ec62ae91765c2d282f672e9031199ebfcc598991f2d1e21b5339b5370f0a6"
+      "sha256": "7bdeb926449b9eefd374791d1ace09dc7c6608b62187107c520f42f876ec019b"
     },
     {
-      "name": "Tallkeep-Setup-0.26.64.exe.part2",
-      "size": 29733387,
-      "sha256": "5553f4906b68e20e786038f0b4cd2b47c2803efa501a79b0158e51e16dabfd6a"
+      "name": "Tallkeep-Setup-0.26.65.exe.part2",
+      "size": 29724604,
+      "sha256": "7bdfae402cb8483fe1eb8e6847facdce39165d8fbb7a398817202b2d3598dd23"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.64.tgz",
-    "sha256": "45e60c6449db5a200eba8d13c5c44089a2a73f7cb97fe10af0365139c10fedaf",
-    "size": 5194703
+    "file": "tallkeep-server-0.26.65.tgz",
+    "sha256": "ebb856501663683136c2566ad640b7213894c26eb65f81933c51eda021aa28e8",
+    "size": 5196687
   }
 }
