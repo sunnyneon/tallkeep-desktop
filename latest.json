@@ -1,30 +1,30 @@
 {
-  "version": "0.26.67",
-  "file": "Tallkeep-Setup-0.26.67.exe",
-  "sha256": "b38fdeda43df59da9834458c2a8ce28e80c75125e7ee14827c768b2268114eb0",
-  "size": 124128428,
-  "notes": "Clearer first steps: Paid in full on paid invoices, Ship instead of Fulfill, Help opens the right article, styled confirm when turning a quote into an invoice, Start the sample over.",
-  "date": "2026-11-29T21:03:51.205Z",
+  "version": "0.26.68",
+  "file": "Tallkeep-Setup-0.26.68.exe",
+  "sha256": "ee5b95906db824578bf0cf5f4d18374819a3009793c1ef3f0134b49b7907b68d",
+  "size": 124121557,
+  "notes": "Clearer numbers and screens: why figures differ, received orders are your bill, one search window, friendlier not-found page.",
+  "date": "2026-11-29T21:40:15.096Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.67.exe.part0",
+      "name": "Tallkeep-Setup-0.26.68.exe.part0",
       "size": 47185920,
-      "sha256": "71e87595c108f473e664ae1d4d3c9f4a1f8acf9670934bcbe2276b6897fbdf6a"
+      "sha256": "2bcae001a90957ab65805f26de2ca0b1d7b3f0d03c74865c61943838870063c8"
     },
     {
-      "name": "Tallkeep-Setup-0.26.67.exe.part1",
+      "name": "Tallkeep-Setup-0.26.68.exe.part1",
       "size": 47185920,
-      "sha256": "a22f1b155c7c369117880e39450b3bde4554fab5536ff04f9bff1b158bd47302"
+      "sha256": "ab394efbfb2ffd65a8592d0bc8ddfecf5977690f7eb16dcedfa43a89ce8f0ef7"
     },
     {
-      "name": "Tallkeep-Setup-0.26.67.exe.part2",
-      "size": 29756588,
-      "sha256": "636b20b96bcea21ed0cb4b2d442186cc4b38f7c4fb239c89fcce0fc0143cec0c"
+      "name": "Tallkeep-Setup-0.26.68.exe.part2",
+      "size": 29749717,
+      "sha256": "45e3f52e0bf60ca2c93e55272deda941767e53c7d38f3789cbf48cf9c787c9c3"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.67.tgz",
-    "sha256": "9e96c4575814c66ddf43653ff02408671f88dff091f3258fd6336ce064776630",
-    "size": 5209574
+    "file": "tallkeep-server-0.26.68.tgz",
+    "sha256": "04878a30465b256496ab5ba809d9dc69dc22e1fecc19d878e866c4f938da3555",
+    "size": 5207746
   }
 }
