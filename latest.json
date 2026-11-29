@@ -1,30 +1,30 @@
 {
-  "version": "0.26.66",
-  "file": "Tallkeep-Setup-0.26.66.exe",
-  "sha256": "2199195e05fc63f46eeb6f9476969e4d34e171c133f8f5fd6ac2cfb7b0a41e30",
-  "size": 124107818,
-  "notes": "Look-only accountants: change buttons are hidden, refusals say why, and switching who is signed in applies at once.",
-  "date": "2026-11-28T21:39:26.409Z",
+  "version": "0.26.67",
+  "file": "Tallkeep-Setup-0.26.67.exe",
+  "sha256": "b38fdeda43df59da9834458c2a8ce28e80c75125e7ee14827c768b2268114eb0",
+  "size": 124128428,
+  "notes": "Clearer first steps: Paid in full on paid invoices, Ship instead of Fulfill, Help opens the right article, styled confirm when turning a quote into an invoice, Start the sample over.",
+  "date": "2026-11-29T21:03:51.205Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.66.exe.part0",
+      "name": "Tallkeep-Setup-0.26.67.exe.part0",
       "size": 47185920,
-      "sha256": "d0823fb03d5abf9ce6fd5169c1a9c2c6b5664e44e400b54edd5e31c391143b89"
+      "sha256": "71e87595c108f473e664ae1d4d3c9f4a1f8acf9670934bcbe2276b6897fbdf6a"
     },
     {
-      "name": "Tallkeep-Setup-0.26.66.exe.part1",
+      "name": "Tallkeep-Setup-0.26.67.exe.part1",
       "size": 47185920,
-      "sha256": "02223b922809cd58d3371690585b1cc74bc06f9ce426bbed89c02230d1138e19"
+      "sha256": "a22f1b155c7c369117880e39450b3bde4554fab5536ff04f9bff1b158bd47302"
     },
     {
-      "name": "Tallkeep-Setup-0.26.66.exe.part2",
-      "size": 29735978,
-      "sha256": "eb297c320879079cc626d3be6fa52a297dc559d8d6db9c0e7381072fb53500de"
+      "name": "Tallkeep-Setup-0.26.67.exe.part2",
+      "size": 29756588,
+      "sha256": "636b20b96bcea21ed0cb4b2d442186cc4b38f7c4fb239c89fcce0fc0143cec0c"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.66.tgz",
-    "sha256": "03590f37ad6036597729deb49d3e6bac2979c1e46dbc008f5bfb1df8fc647c3a",
-    "size": 5199077
+    "file": "tallkeep-server-0.26.67.tgz",
+    "sha256": "9e96c4575814c66ddf43653ff02408671f88dff091f3258fd6336ce064776630",
+    "size": 5209574
   }
 }
