@@ -1,30 +1,30 @@
 {
-  "version": "0.26.68",
-  "file": "Tallkeep-Setup-0.26.68.exe",
-  "sha256": "ee5b95906db824578bf0cf5f4d18374819a3009793c1ef3f0134b49b7907b68d",
-  "size": 124121557,
-  "notes": "Clearer numbers and screens: why figures differ, received orders are your bill, one search window, friendlier not-found page.",
-  "date": "2026-11-29T21:40:15.096Z",
+  "version": "0.26.69",
+  "file": "Tallkeep-Setup-0.26.69.exe",
+  "sha256": "c93bc063a66485ec7dcc5b54f2e7089a018b7135ecac799bfc24b0d329ee9c9b",
+  "size": 124133724,
+  "notes": "AI pack: buy 500 AI pages for $10, paid once, in AI & Usage. On desktop, Tallkeep's AI reads your statements with the pack (needs your license key).",
+  "date": "2026-11-29T22:54:24.850Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.68.exe.part0",
+      "name": "Tallkeep-Setup-0.26.69.exe.part0",
       "size": 47185920,
-      "sha256": "2bcae001a90957ab65805f26de2ca0b1d7b3f0d03c74865c61943838870063c8"
+      "sha256": "79b3ba992620f2111a2b7438562e99e981fd6cc162365b5cb2dbe23c2abedd0f"
     },
     {
-      "name": "Tallkeep-Setup-0.26.68.exe.part1",
+      "name": "Tallkeep-Setup-0.26.69.exe.part1",
       "size": 47185920,
-      "sha256": "ab394efbfb2ffd65a8592d0bc8ddfecf5977690f7eb16dcedfa43a89ce8f0ef7"
+      "sha256": "0057593b10016e347c40a540bfbc93e88a3073b289ac10707df32e000b16f0ed"
     },
     {
-      "name": "Tallkeep-Setup-0.26.68.exe.part2",
-      "size": 29749717,
-      "sha256": "45e3f52e0bf60ca2c93e55272deda941767e53c7d38f3789cbf48cf9c787c9c3"
+      "name": "Tallkeep-Setup-0.26.69.exe.part2",
+      "size": 29761884,
+      "sha256": "d3a039756094719de762f116f494c4764e5464f8fb9969d3c54782df2c7894dc"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.68.tgz",
-    "sha256": "04878a30465b256496ab5ba809d9dc69dc22e1fecc19d878e866c4f938da3555",
-    "size": 5207746
+    "file": "tallkeep-server-0.26.69.tgz",
+    "sha256": "ce86f8526f603f475af15c048690c0da8e7f3765d3a6c814eac50d0ddf92a1e1",
+    "size": 5229043
   }
 }
