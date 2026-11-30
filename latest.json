@@ -1,30 +1,30 @@
 {
-  "version": "0.26.71",
-  "file": "Tallkeep-Setup-0.26.71.exe",
-  "sha256": "a681ade29c11354c4c38912f3e3631aa5e09fd8e39e391a7e7e86f561d5d1370",
-  "size": 124120232,
-  "notes": "Cleaning up QuickBooks accounts: change the opening balances' lines in Journal Entries from any account, and merge two accounts for the same thing even when the books are closed.",
-  "date": "2026-11-30T17:55:59.560Z",
+  "version": "0.26.72",
+  "file": "Tallkeep-Setup-0.26.72.exe",
+  "sha256": "e6c03b1300ccdd114b1f74e32a10ea33c91d0b2ecbd57bb34fd977a179d99160",
+  "size": 124124088,
+  "notes": "New stock starts on your main place, the sample company makes a profit and has a logo, Overview counts products in stock like Current Stock, and small fixes.",
+  "date": "2026-11-30T18:21:04.877Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.71.exe.part0",
+      "name": "Tallkeep-Setup-0.26.72.exe.part0",
       "size": 47185920,
-      "sha256": "ef784fbd3609d77417762d63400c31e9f7c0fc65a268abb1bdb6930b2356cc7d"
+      "sha256": "77390d15eb9d129db0f214e0d940792697f9427ffc2d5b253c8057759c975e9e"
     },
     {
-      "name": "Tallkeep-Setup-0.26.71.exe.part1",
+      "name": "Tallkeep-Setup-0.26.72.exe.part1",
       "size": 47185920,
-      "sha256": "d4414795604fdad9f4272779be01bd6e6821de2aa2f395b76bc5c6203615355b"
+      "sha256": "db2a8faaf2cd86fb4b8ef989318d3dbf505e289f172e231963bfe2911e34cbc2"
     },
     {
-      "name": "Tallkeep-Setup-0.26.71.exe.part2",
-      "size": 29748392,
-      "sha256": "9a6ef84cabdb27f05c7fda802bdf0b8e0704fdfdd0b4b204d18b88f574ae28e6"
+      "name": "Tallkeep-Setup-0.26.72.exe.part2",
+      "size": 29752248,
+      "sha256": "5e2dc26f8eecde0dc9ed0e4d5c8853d1a020d693d0f412b5abee16b06452d0a6"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.71.tgz",
-    "sha256": "8f67626b61c1397e04e59102d5ce7cb547044eb26fd2bac29b0694717f37fd66",
-    "size": 5230024
+    "file": "tallkeep-server-0.26.72.tgz",
+    "sha256": "64af620693fd07fbaaf654cb1587611b3ded46fc706c4cc779a9d74ef2d575dc",
+    "size": 5240653
   }
 }
