@@ -1,30 +1,30 @@
 {
-  "version": "0.26.75",
-  "file": "Tallkeep-Setup-0.26.75.exe",
-  "sha256": "0296300f8779d0a9f981f5d0ad17a10a32bb05d80cca72d0657c5225771a754c",
-  "size": 124146554,
-  "notes": "Invoices and purchase orders link to each other with Open buttons. Drop-ship part of a purchase order straight to the customer. Match a payment to an entry already in the bank register so it isn't counted twice. History shows the customer's quotes, invoices and purchase orders, with Copy. Orders paid in full up front say so.",
-  "date": "2026-12-01T17:18:48.405Z",
+  "version": "0.26.76",
+  "file": "Tallkeep-Setup-0.26.76.exe",
+  "sha256": "ee4af711a94459cdd194054bcb0c0e71a3b76117a2839b322f367c6c194fa37f",
+  "size": 124144373,
+  "notes": "Drop ship is clearer: the button says Mark as drop-shipped, and ticking 'It went straight to the customer' in Receive moves every item to the customer.",
+  "date": "2026-12-01T18:22:41.343Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.75.exe.part0",
+      "name": "Tallkeep-Setup-0.26.76.exe.part0",
       "size": 47185920,
-      "sha256": "0c6c768c95f347a27de4141c05a219f127bdb5e9d3647fce2d6722f84149e384"
+      "sha256": "591616eb8a7fd0f1a0b3366448e1268ca4dd00d23eefd2d3b06a788c9a4d65e4"
     },
     {
-      "name": "Tallkeep-Setup-0.26.75.exe.part1",
+      "name": "Tallkeep-Setup-0.26.76.exe.part1",
       "size": 47185920,
-      "sha256": "277f0d6a5d1f2d58de7b155a7b56a7cf90273b240113b98aa84e780f68c02733"
+      "sha256": "81908363055d2a792158d419df111a751e160f178c79f5d3b7283ad27c4359de"
     },
     {
-      "name": "Tallkeep-Setup-0.26.75.exe.part2",
-      "size": 29774714,
-      "sha256": "f496a37460741b220c65dc1fca13f4a0eb7521757faa322774051d16963f72ed"
+      "name": "Tallkeep-Setup-0.26.76.exe.part2",
+      "size": 29772533,
+      "sha256": "8a6f7f46795e45b29f989db63811c072426e9979750c637edbfbf4310cda60e5"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.75.tgz",
-    "sha256": "91c8c1b4ce03dd060a3e9a5e853be0bcc10fde0b239e865f5aad467a86ef1d88",
-    "size": 5266022
+    "file": "tallkeep-server-0.26.76.tgz",
+    "sha256": "113c7e4a53ec7312dd7c23f42cb5d42d96611bf0cd480adaf7814c6c95d68033",
+    "size": 5265245
   }
 }
