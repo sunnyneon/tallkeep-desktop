@@ -1,30 +1,30 @@
 {
-  "version": "0.26.78",
-  "file": "Tallkeep-Setup-0.26.78.exe",
-  "sha256": "18fb1e37c3d5b4ecc214c7d7fd6ed517ecec73db0b3afccc51880d6abb3195b9",
-  "size": 124149932,
-  "notes": "Crypto Tax is paid per tax year: bringing in history is free; open a year's gains and Form 8949 rows for $29.95 (up to 1,000 transactions). Desktop Full Business keys show Real Estate again.",
-  "date": "2026-12-01T22:14:23.731Z",
+  "version": "0.26.79",
+  "file": "Tallkeep-Setup-0.26.79.exe",
+  "sha256": "8f3dd6b35a9880cb700ccf9ae9c2dfb708767fc48668025abc5313ceb65482d0",
+  "size": 124160401,
+  "notes": "Small update: web-only changes for tallkeep.com sign-up and purchase pages (nothing changes on the office copy).",
+  "date": "2026-12-01T22:29:01.287Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.78.exe.part0",
+      "name": "Tallkeep-Setup-0.26.79.exe.part0",
       "size": 47185920,
-      "sha256": "6d7a90e09f8c47e0e85f1aa5009ed434b69a655065919ab044493f39e3ab8554"
+      "sha256": "d7a6d446db623f4b42082a5f96bc74b3b5211dbacf06bd9f03dc7187b5d34f43"
     },
     {
-      "name": "Tallkeep-Setup-0.26.78.exe.part1",
+      "name": "Tallkeep-Setup-0.26.79.exe.part1",
       "size": 47185920,
-      "sha256": "25449f276df0a1f3cadfb133c0fa1ee47bdc8510c3114752e1c9f3e173f7dc03"
+      "sha256": "9b852c45fb070361b304747558b15ccc1299f561b4235cc7b9f58c217654299a"
     },
     {
-      "name": "Tallkeep-Setup-0.26.78.exe.part2",
-      "size": 29778092,
-      "sha256": "20a375bd4904944e1132b0343e03da95ed453c5e2fab5e1b0ef79837592b3d2e"
+      "name": "Tallkeep-Setup-0.26.79.exe.part2",
+      "size": 29788561,
+      "sha256": "7e808705aa0fc54f9ba6405c5e8c5c39b8edf61979da3d7085796c99d8df7c46"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.78.tgz",
-    "sha256": "26d2c85e8dd0485f2181aefd87065c4569d7c5320d20b8959457657f201cc3b3",
-    "size": 5285167
+    "file": "tallkeep-server-0.26.79.tgz",
+    "sha256": "8cbb7ff72a544511466aef4321ff804aa7c30d858146298e278894ff8f20d609",
+    "size": 5283922
   }
 }
