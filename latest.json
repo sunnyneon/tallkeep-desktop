@@ -1,30 +1,30 @@
 {
-  "version": "0.26.73",
-  "file": "Tallkeep-Setup-0.26.73.exe",
-  "sha256": "582179072772f3bc6144588dd0aec63091141e31718a2a91d1a876204586d21d",
-  "size": 124131945,
-  "notes": "Smoother demo: the menu never shows another company's pages while loading, no stray shipping-address prompt, a payment this month in the sample, and clearer receive counts.",
-  "date": "2026-11-30T19:35:43.460Z",
+  "version": "0.26.74",
+  "file": "Tallkeep-Setup-0.26.74.exe",
+  "sha256": "a73d6ae7c52b206faee4a9afe6dfc699e3ec9057758a53bf3444ccc47f51df55",
+  "size": 124134198,
+  "notes": "Mark old purchase orders paid at once (from before your books started; your books don't change). Payment receipts: a Receipt button on each invoice payment, and an option to email one right after recording a payment. PDFs with an SVG logo work again.",
+  "date": "2026-12-01T16:23:55.767Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.73.exe.part0",
+      "name": "Tallkeep-Setup-0.26.74.exe.part0",
       "size": 47185920,
-      "sha256": "8221771615efbd9875677d495d514b1b12c52b1c16eeb84f5d1c367d2ed1866d"
+      "sha256": "6fb2fb17703b11bc43450893e7553a321b7f1c20b1e56fcf0a07363f1e653807"
     },
     {
-      "name": "Tallkeep-Setup-0.26.73.exe.part1",
+      "name": "Tallkeep-Setup-0.26.74.exe.part1",
       "size": 47185920,
-      "sha256": "8ee37bfc3531d60588362ecf445a278b7bc41e8043c59ebce798dd04bac1d92f"
+      "sha256": "04f0ddb121534b5b3a78cc41aec65a3146427a20781ad708489e9aeef10a17fe"
     },
     {
-      "name": "Tallkeep-Setup-0.26.73.exe.part2",
-      "size": 29760105,
-      "sha256": "88a93546b1e1b239b979786c521015c7cd67b5a6f8eb90851c641b743965e6ab"
+      "name": "Tallkeep-Setup-0.26.74.exe.part2",
+      "size": 29762358,
+      "sha256": "32896c43a1c936e75869bd10829b7103057e40c886bb38f33e80750f56c7e1b1"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.73.tgz",
-    "sha256": "15ee7456e9cf3d31bea72072dd4242bc20f4d0940851756e18ebfa5d0478f62e",
-    "size": 5246013
+    "file": "tallkeep-server-0.26.74.tgz",
+    "sha256": "fe436feb8c2f2a5a6bda1b0e00b584bf4ec7d53f39165cba2c3a6360e420e78f",
+    "size": 5252117
   }
 }
