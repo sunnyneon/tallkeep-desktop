@@ -1,30 +1,30 @@
 {
-  "version": "0.26.79",
-  "file": "Tallkeep-Setup-0.26.79.exe",
-  "sha256": "8f3dd6b35a9880cb700ccf9ae9c2dfb708767fc48668025abc5313ceb65482d0",
-  "size": 124160401,
-  "notes": "Small update: web-only changes for tallkeep.com sign-up and purchase pages (nothing changes on the office copy).",
-  "date": "2026-12-01T22:29:01.287Z",
+  "version": "0.26.80",
+  "file": "Tallkeep-Setup-0.26.80.exe",
+  "sha256": "a448f621c34f9c42b2be0ce08182382f70081868adcfaae0bbd74fa013d681e4",
+  "size": 124178975,
+  "notes": "Crypto Tax: pick your exchange (top 10 US) to see how to download its history; any exchange's file can be matched column by column; connect Coinbase, Kraken or Gemini with a read-only key.",
+  "date": "2026-12-01T23:09:45.630Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.79.exe.part0",
+      "name": "Tallkeep-Setup-0.26.80.exe.part0",
       "size": 47185920,
-      "sha256": "d7a6d446db623f4b42082a5f96bc74b3b5211dbacf06bd9f03dc7187b5d34f43"
+      "sha256": "b4bbe792c4502d478c0d68d53f8cf3f01df0520f6794b440fb72d5e8639c13b1"
     },
     {
-      "name": "Tallkeep-Setup-0.26.79.exe.part1",
+      "name": "Tallkeep-Setup-0.26.80.exe.part1",
       "size": 47185920,
-      "sha256": "9b852c45fb070361b304747558b15ccc1299f561b4235cc7b9f58c217654299a"
+      "sha256": "0afd3d76401146b5c25e4c31e5a47c73742588b0b0b36138763ee0b3d7ebc393"
     },
     {
-      "name": "Tallkeep-Setup-0.26.79.exe.part2",
-      "size": 29788561,
-      "sha256": "7e808705aa0fc54f9ba6405c5e8c5c39b8edf61979da3d7085796c99d8df7c46"
+      "name": "Tallkeep-Setup-0.26.80.exe.part2",
+      "size": 29807135,
+      "sha256": "f3ca9425867c50fbe04868a02458901faf76b906b0df99de16f947146eb9d63b"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.79.tgz",
-    "sha256": "8cbb7ff72a544511466aef4321ff804aa7c30d858146298e278894ff8f20d609",
-    "size": 5283922
+    "file": "tallkeep-server-0.26.80.tgz",
+    "sha256": "ae8b5b807daf3c4d11fd627f154f4290b8ee0f64e14e94d217d97e23de2f524d",
+    "size": 5312884
   }
 }
