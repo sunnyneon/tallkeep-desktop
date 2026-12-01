@@ -1,30 +1,30 @@
 {
-  "version": "0.26.77",
-  "file": "Tallkeep-Setup-0.26.77.exe",
-  "sha256": "3dfc2dd4961a9dcc752ad3ae0d36bcb843a18da46d6fca54d4ecce322b02ad86",
-  "size": 124145068,
-  "notes": "Drop ship now works when the customer's invoice already shows the items as shipped.",
-  "date": "2026-12-01T18:33:15.867Z",
+  "version": "0.26.78",
+  "file": "Tallkeep-Setup-0.26.78.exe",
+  "sha256": "18fb1e37c3d5b4ecc214c7d7fd6ed517ecec73db0b3afccc51880d6abb3195b9",
+  "size": 124149932,
+  "notes": "Crypto Tax is paid per tax year: bringing in history is free; open a year's gains and Form 8949 rows for $29.95 (up to 1,000 transactions). Desktop Full Business keys show Real Estate again.",
+  "date": "2026-12-01T22:14:23.731Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.77.exe.part0",
+      "name": "Tallkeep-Setup-0.26.78.exe.part0",
       "size": 47185920,
-      "sha256": "096f1fae96cf5f38ec221e16c5deff8721a734b3dc01cf21b22136efe9c73b86"
+      "sha256": "6d7a90e09f8c47e0e85f1aa5009ed434b69a655065919ab044493f39e3ab8554"
     },
     {
-      "name": "Tallkeep-Setup-0.26.77.exe.part1",
+      "name": "Tallkeep-Setup-0.26.78.exe.part1",
       "size": 47185920,
-      "sha256": "cbe1ee2338fe4e95bcdb85ef659668ddc46da3d80847721e83be42d18dc68689"
+      "sha256": "25449f276df0a1f3cadfb133c0fa1ee47bdc8510c3114752e1c9f3e173f7dc03"
     },
     {
-      "name": "Tallkeep-Setup-0.26.77.exe.part2",
-      "size": 29773228,
-      "sha256": "e8d5f942d99190bafe549f5fb24d5b94d8f4bd5672cf44e45ea306cf18df9933"
+      "name": "Tallkeep-Setup-0.26.78.exe.part2",
+      "size": 29778092,
+      "sha256": "20a375bd4904944e1132b0343e03da95ed453c5e2fab5e1b0ef79837592b3d2e"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.77.tgz",
-    "sha256": "67592a5b1ed91b8836334f62400cb911f9741841f0f2b56b9c8c9ee729095482",
-    "size": 5265288
+    "file": "tallkeep-server-0.26.78.tgz",
+    "sha256": "26d2c85e8dd0485f2181aefd87065c4569d7c5320d20b8959457657f201cc3b3",
+    "size": 5285167
   }
 }
