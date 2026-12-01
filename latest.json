@@ -1,30 +1,30 @@
 {
-  "version": "0.26.76",
-  "file": "Tallkeep-Setup-0.26.76.exe",
-  "sha256": "ee4af711a94459cdd194054bcb0c0e71a3b76117a2839b322f367c6c194fa37f",
-  "size": 124144373,
-  "notes": "Drop ship is clearer: the button says Mark as drop-shipped, and ticking 'It went straight to the customer' in Receive moves every item to the customer.",
-  "date": "2026-12-01T18:22:41.343Z",
+  "version": "0.26.77",
+  "file": "Tallkeep-Setup-0.26.77.exe",
+  "sha256": "3dfc2dd4961a9dcc752ad3ae0d36bcb843a18da46d6fca54d4ecce322b02ad86",
+  "size": 124145068,
+  "notes": "Drop ship now works when the customer's invoice already shows the items as shipped.",
+  "date": "2026-12-01T18:33:15.867Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.76.exe.part0",
+      "name": "Tallkeep-Setup-0.26.77.exe.part0",
       "size": 47185920,
-      "sha256": "591616eb8a7fd0f1a0b3366448e1268ca4dd00d23eefd2d3b06a788c9a4d65e4"
+      "sha256": "096f1fae96cf5f38ec221e16c5deff8721a734b3dc01cf21b22136efe9c73b86"
     },
     {
-      "name": "Tallkeep-Setup-0.26.76.exe.part1",
+      "name": "Tallkeep-Setup-0.26.77.exe.part1",
       "size": 47185920,
-      "sha256": "81908363055d2a792158d419df111a751e160f178c79f5d3b7283ad27c4359de"
+      "sha256": "cbe1ee2338fe4e95bcdb85ef659668ddc46da3d80847721e83be42d18dc68689"
     },
     {
-      "name": "Tallkeep-Setup-0.26.76.exe.part2",
-      "size": 29772533,
-      "sha256": "8a6f7f46795e45b29f989db63811c072426e9979750c637edbfbf4310cda60e5"
+      "name": "Tallkeep-Setup-0.26.77.exe.part2",
+      "size": 29773228,
+      "sha256": "e8d5f942d99190bafe549f5fb24d5b94d8f4bd5672cf44e45ea306cf18df9933"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.76.tgz",
-    "sha256": "113c7e4a53ec7312dd7c23f42cb5d42d96611bf0cd480adaf7814c6c95d68033",
-    "size": 5265245
+    "file": "tallkeep-server-0.26.77.tgz",
+    "sha256": "67592a5b1ed91b8836334f62400cb911f9741841f0f2b56b9c8c9ee729095482",
+    "size": 5265288
   }
 }
