@@ -1,30 +1,30 @@
 {
-  "version": "0.26.81",
-  "file": "Tallkeep-Setup-0.26.81.exe",
-  "sha256": "ea2fff10c06f5325fc3b549f59e664282d9368fc713c621fd3c6fece709f47f6",
-  "size": 124173855,
-  "notes": "Phones and tablets: More groups pages (Sales, Purchasing, Inventory, Banking…) with Find a page; tablets get All pages, the company picker and Scan at the top; list filters fold behind Show filters on a phone.",
-  "date": "2026-12-02T01:08:44.627Z",
+  "version": "0.26.82",
+  "file": "Tallkeep-Setup-0.26.82.exe",
+  "sha256": "ebff8217c61683c0ddf5dc0367123f7ba85b2a4ab5270320099c5f88b2cae866",
+  "size": 124180315,
+  "notes": "Synology: steps for older models (DSM 7.0 or 7.1 with Docker), unzip in File Station, and which models can't run Tallkeep. The manual shows a script box.",
+  "date": "2026-12-02T17:37:26.088Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.81.exe.part0",
+      "name": "Tallkeep-Setup-0.26.82.exe.part0",
       "size": 47185920,
-      "sha256": "4501e56cb839e7027d0af802eecfd8a6893f14759318496fe1190b5fb44a1152"
+      "sha256": "31740184399f53895fea48b0a1bd3a2f5886e23e5ea33e48bf02970d1ae375a8"
     },
     {
-      "name": "Tallkeep-Setup-0.26.81.exe.part1",
+      "name": "Tallkeep-Setup-0.26.82.exe.part1",
       "size": 47185920,
-      "sha256": "9490e0b0aaeb0a433fa2857a96514ab6f7ab52b97605693624ca0a118c2b35bd"
+      "sha256": "7a03be77aea995c2b89d3fa99d42aa52902171f9ff8a31c38790ab193e8f9439"
     },
     {
-      "name": "Tallkeep-Setup-0.26.81.exe.part2",
-      "size": 29802015,
-      "sha256": "0d1cf00a6e1382e28b453892c0c5a1c3a693a31da445a609e3b625e410935409"
+      "name": "Tallkeep-Setup-0.26.82.exe.part2",
+      "size": 29808475,
+      "sha256": "fce385e0b4d932a446c17cb4f55a0f630f07198c12549b559c9cbde7d3d6c39e"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.81.tgz",
-    "sha256": "b12001b13136bf8c85c37db41e9b6cba69527d1f15f1676597c91437e39162af",
-    "size": 5315726
+    "file": "tallkeep-server-0.26.82.tgz",
+    "sha256": "0d8780a452caac38c682f9950e5877ec5e39ab6a82ea0716190b54b6f64ac3fa",
+    "size": 5319089
   }
 }

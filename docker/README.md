@@ -4,7 +4,7 @@ Run Tallkeep on a Synology, a Linux server or any computer with Docker. It's the
 as the Windows version (same books, same license, same backups). It keeps running day and night,
 whether anyone is signed in or not.
 
-You need: Docker with Docker Compose, a 64-bit Intel/AMD or ARM processor, and 2 GB of memory.
+You need: Docker with Docker Compose, a 64-bit Intel/AMD processor, and 2 GB of memory.
 
 ## Start Tallkeep
 
@@ -22,14 +22,34 @@ Your books are in the `data` folder next to docker-compose.yml, and the nightly 
 ### On a Synology (DSM 7.2 or newer)
 
 1. Package Center: install **Container Manager**.
-2. File Station: in the `docker` shared folder, make a folder named `tallkeep`, and upload the 5
-   files from [tallkeep-docker.zip](https://raw.githubusercontent.com/sunnyneon/tallkeep-desktop/main/tallkeep-docker.zip) into it.
-   Inside `tallkeep`, also make two empty folders: `data` and `backups` (a Synology doesn't make
-   them by itself).
+2. File Station: in the `docker` shared folder, make a folder named `tallkeep`. Upload
+   [tallkeep-docker.zip](https://raw.githubusercontent.com/sunnyneon/tallkeep-desktop/main/tallkeep-docker.zip)
+   into it, then right-click it → **Extract** → **Extract Here** (the `data` and `backups` folders
+   come with it).
 3. Container Manager → **Project** → **Create**. Name: `tallkeep`. Path: the folder from step 2.
    Source: **Use existing docker-compose.yml**.
 4. Change `TZ` to your time zone if needed, then **Next**, **Next**, **Done**. It builds and starts Tallkeep (the first time takes a few minutes).
 5. Open `http://<your Synology>:4600`.
+
+### On an older Synology (DSM 7.0 or 7.1, the Docker package)
+
+1. Package Center: install **Docker**.
+2. Step 2 above.
+3. Control Panel → **Task Scheduler** → **Create** → **Triggered Task** → **User-defined script**.
+   User: `root`. Event: **Boot-up**. Task Settings:
+
+   ```
+   sleep 30
+   cd /volume1/docker/tallkeep
+   /usr/local/bin/docker-compose up -d
+   ```
+
+4. Select the task and press **Run** (the first time takes about 5 minutes). It starts Tallkeep
+   again after every restart.
+5. Open `http://<your Synology>:4600`.
+
+Synology models with a Realtek, Marvell or Annapurna Labs processor (every "j" model, and the
+DS118, DS218, DS218play, DS418, RS819, DS124, DS223 and DS423) can't run Tallkeep yet.
 
 If the Synology firewall is on: Control Panel → Security → Firewall → Edit rules → allow port
 4600 from your local network.
