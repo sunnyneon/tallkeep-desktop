@@ -1,30 +1,30 @@
 {
-  "version": "0.26.80",
-  "file": "Tallkeep-Setup-0.26.80.exe",
-  "sha256": "a448f621c34f9c42b2be0ce08182382f70081868adcfaae0bbd74fa013d681e4",
-  "size": 124178975,
-  "notes": "Crypto Tax: pick your exchange (top 10 US) to see how to download its history; any exchange's file can be matched column by column; connect Coinbase, Kraken or Gemini with a read-only key.",
-  "date": "2026-12-01T23:09:45.630Z",
+  "version": "0.26.81",
+  "file": "Tallkeep-Setup-0.26.81.exe",
+  "sha256": "ea2fff10c06f5325fc3b549f59e664282d9368fc713c621fd3c6fece709f47f6",
+  "size": 124173855,
+  "notes": "Phones and tablets: More groups pages (Sales, Purchasing, Inventory, Banking…) with Find a page; tablets get All pages, the company picker and Scan at the top; list filters fold behind Show filters on a phone.",
+  "date": "2026-12-02T01:08:44.627Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.80.exe.part0",
+      "name": "Tallkeep-Setup-0.26.81.exe.part0",
       "size": 47185920,
-      "sha256": "b4bbe792c4502d478c0d68d53f8cf3f01df0520f6794b440fb72d5e8639c13b1"
+      "sha256": "4501e56cb839e7027d0af802eecfd8a6893f14759318496fe1190b5fb44a1152"
     },
     {
-      "name": "Tallkeep-Setup-0.26.80.exe.part1",
+      "name": "Tallkeep-Setup-0.26.81.exe.part1",
       "size": 47185920,
-      "sha256": "0afd3d76401146b5c25e4c31e5a47c73742588b0b0b36138763ee0b3d7ebc393"
+      "sha256": "9490e0b0aaeb0a433fa2857a96514ab6f7ab52b97605693624ca0a118c2b35bd"
     },
     {
-      "name": "Tallkeep-Setup-0.26.80.exe.part2",
-      "size": 29807135,
-      "sha256": "f3ca9425867c50fbe04868a02458901faf76b906b0df99de16f947146eb9d63b"
+      "name": "Tallkeep-Setup-0.26.81.exe.part2",
+      "size": 29802015,
+      "sha256": "0d1cf00a6e1382e28b453892c0c5a1c3a693a31da445a609e3b625e410935409"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.80.tgz",
-    "sha256": "ae8b5b807daf3c4d11fd627f154f4290b8ee0f64e14e94d217d97e23de2f524d",
-    "size": 5312884
+    "file": "tallkeep-server-0.26.81.tgz",
+    "sha256": "b12001b13136bf8c85c37db41e9b6cba69527d1f15f1676597c91437e39162af",
+    "size": 5315726
   }
 }
