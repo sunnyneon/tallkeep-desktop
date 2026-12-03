@@ -1,30 +1,30 @@
 {
-  "version": "0.26.83",
-  "file": "Tallkeep-Setup-0.26.83.exe",
-  "sha256": "6b51d59645a0adc3a09e585c9b71349289e9c0629aceaaaf4824217984e4d62d",
-  "size": 124188022,
-  "notes": "Only signed-in people can merge accounts (security tidy-up).",
-  "date": "2026-12-02T17:54:01.997Z",
+  "version": "0.26.84",
+  "file": "Tallkeep-Setup-0.26.84.exe",
+  "sha256": "75298402b1532beda4a2f6a019f4e7239e7282d59c13cd33e15b0666906297ca",
+  "size": 124153775,
+  "notes": "Sign shops can bring their quotes and invoices over from EstiMate.",
+  "date": "2026-12-03T00:12:10.430Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.83.exe.part0",
+      "name": "Tallkeep-Setup-0.26.84.exe.part0",
       "size": 47185920,
-      "sha256": "110ec1c5e3ef3450f2412d4f6f552462ff5dfb3bf573039fa137044222d9d500"
+      "sha256": "f9e5a8d9040bc8c855210a86820dc63764083f12cc98e21357f531c97f6e0062"
     },
     {
-      "name": "Tallkeep-Setup-0.26.83.exe.part1",
+      "name": "Tallkeep-Setup-0.26.84.exe.part1",
       "size": 47185920,
-      "sha256": "b8acb106c67ff801d4c880c4f2852dfc1926f1b64b914917432eedb61a1c28b0"
+      "sha256": "4134e1653f2004449c21486d2971e73925db56977045f4c09959b4bd2fec5028"
     },
     {
-      "name": "Tallkeep-Setup-0.26.83.exe.part2",
-      "size": 29816182,
-      "sha256": "1dfd2387b74311bca528c6d814acc89014102e4f3e0756b44d361224cb271ed9"
+      "name": "Tallkeep-Setup-0.26.84.exe.part2",
+      "size": 29781935,
+      "sha256": "a1280425b4d682ad112881fafa5771c0483a04fb63373a856befb5cd5b64d06d"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.83.tgz",
-    "sha256": "02b42a69fed9d34a340a54dda202125f6b1fbc52d776e3ba0da3512d917eb7d3",
-    "size": 5323115
+    "file": "tallkeep-server-0.26.84.tgz",
+    "sha256": "4679f99a2824562b315275dfbbb29e616a441dd503f2d13ec09c25ebc8534590",
+    "size": 5311887
   }
 }
