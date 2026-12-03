@@ -1,30 +1,30 @@
 {
-  "version": "0.26.88",
-  "file": "Tallkeep-Setup-0.26.88.exe",
-  "sha256": "a184179db05cb84ea4f3fb71ded15cb81f77cf720e3168f55362e550b62452a5",
-  "size": 124318600,
-  "notes": "The installer's slides show Tallkeep's apps, section by section.",
-  "date": "2026-12-03T20:54:25.257Z",
+  "version": "0.26.89",
+  "file": "Tallkeep-Setup-0.26.89.exe",
+  "sha256": "8431de01dbe23f894579d703cc3ebf177127dcec47f1bccc503b1b9569e28c64",
+  "size": 124318709,
+  "notes": "A new invoice always starts blank. New invoice button at the top of every invoice (New quote, New RMA too). The update card is no longer covered.",
+  "date": "2026-12-03T22:12:56.834Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.88.exe.part0",
+      "name": "Tallkeep-Setup-0.26.89.exe.part0",
       "size": 47185920,
-      "sha256": "7f29c79ff516ecfdcaca1b1c20363929e4390aa22f41509af7a3f8f258851268"
+      "sha256": "597585d16e64529a6d6a8e0bf37dad511a5f1ac2710dbce6386fc4692a376cc3"
     },
     {
-      "name": "Tallkeep-Setup-0.26.88.exe.part1",
+      "name": "Tallkeep-Setup-0.26.89.exe.part1",
       "size": 47185920,
-      "sha256": "db49b5e945bf945f219aa3a0fa11efbf91fcedb5872ab2f79aaac0077b2ceb01"
+      "sha256": "f7bf0749936045d3a62e21329e4b7394e97f76d2e44cbb4a9029baa57c834325"
     },
     {
-      "name": "Tallkeep-Setup-0.26.88.exe.part2",
-      "size": 29946760,
-      "sha256": "1990c2b4369234786a432741bb5f5c5932ee0f8aa6bb0edbf70d1f206300dae7"
+      "name": "Tallkeep-Setup-0.26.89.exe.part2",
+      "size": 29946869,
+      "sha256": "fbc51fc640bae72fb361bb6525de10941af21de75f6954c0b884ab519d40f394"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.88.tgz",
-    "sha256": "8b9375161ef3f5859a8e260dbe684e5018d7a0108540b9cddf5a15fc479ca1dd",
-    "size": 5336118
+    "file": "tallkeep-server-0.26.89.tgz",
+    "sha256": "fb8b439981147c7919eeaca54333d6dfdb9b352b1172d850e41e99c6b7481e6f",
+    "size": 5338277
   }
 }
