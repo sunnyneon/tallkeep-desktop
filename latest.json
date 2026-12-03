@@ -1,30 +1,30 @@
 {
-  "version": "0.26.89",
-  "file": "Tallkeep-Setup-0.26.89.exe",
-  "sha256": "8431de01dbe23f894579d703cc3ebf177127dcec47f1bccc503b1b9569e28c64",
-  "size": 124318709,
-  "notes": "A new invoice always starts blank. New invoice button at the top of every invoice (New quote, New RMA too). The update card is no longer covered.",
-  "date": "2026-12-03T22:12:56.834Z",
+  "version": "0.26.90",
+  "file": "Tallkeep-Setup-0.26.90.exe",
+  "sha256": "c2ac3cfea7b9e1462ee4dabe46b920227006a41012aa7cfdedabe71b7d988e00",
+  "size": 124317346,
+  "notes": "QuickBooks: past bills, checks and card charges come in even when they use accounts your chart doesn't have (those are added hidden).",
+  "date": "2026-12-03T23:13:47.418Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.89.exe.part0",
+      "name": "Tallkeep-Setup-0.26.90.exe.part0",
       "size": 47185920,
-      "sha256": "597585d16e64529a6d6a8e0bf37dad511a5f1ac2710dbce6386fc4692a376cc3"
+      "sha256": "390818fcbbe51776fc839095dc2534db8e3442670991cfbda1cc282d9c08f324"
     },
     {
-      "name": "Tallkeep-Setup-0.26.89.exe.part1",
+      "name": "Tallkeep-Setup-0.26.90.exe.part1",
       "size": 47185920,
-      "sha256": "f7bf0749936045d3a62e21329e4b7394e97f76d2e44cbb4a9029baa57c834325"
+      "sha256": "454cfdb7238656e7df67c5053d5d5a4d8834d850e72070c9faa85a021a1e5339"
     },
     {
-      "name": "Tallkeep-Setup-0.26.89.exe.part2",
-      "size": 29946869,
-      "sha256": "fbc51fc640bae72fb361bb6525de10941af21de75f6954c0b884ab519d40f394"
+      "name": "Tallkeep-Setup-0.26.90.exe.part2",
+      "size": 29945506,
+      "sha256": "033ab71172a895844330a579b4a20872e459f77e2fbf4d29fdd51ba4b4a9e97b"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.89.tgz",
-    "sha256": "fb8b439981147c7919eeaca54333d6dfdb9b352b1172d850e41e99c6b7481e6f",
-    "size": 5338277
+    "file": "tallkeep-server-0.26.90.tgz",
+    "sha256": "8e8a420f03f24f5b33d53012003ba77010b54735f40f56cb83c97adf7cf07aa4",
+    "size": 5328786
   }
 }
