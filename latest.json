@@ -1,30 +1,30 @@
 {
-  "version": "0.26.87",
-  "file": "Tallkeep-Setup-0.26.87.exe",
-  "sha256": "f812f3ab98e444f12b559c93166fccc57df7fa0fc94e609f50edcb5d833d912f",
-  "size": 124296374,
-  "notes": "Backups: pick a second place (USB drive, Synology, or OneDrive/Google Drive/Dropbox folder) and every backup is copied there too. Home reminds owners while backups are only on this computer.",
-  "date": "2026-12-03T20:47:21.630Z",
+  "version": "0.26.88",
+  "file": "Tallkeep-Setup-0.26.88.exe",
+  "sha256": "a184179db05cb84ea4f3fb71ded15cb81f77cf720e3168f55362e550b62452a5",
+  "size": 124318600,
+  "notes": "The installer's slides show Tallkeep's apps, section by section.",
+  "date": "2026-12-03T20:54:25.257Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.87.exe.part0",
+      "name": "Tallkeep-Setup-0.26.88.exe.part0",
       "size": 47185920,
-      "sha256": "e9d77f2ece0d08cc92ec534898308772b9dc3330ad43f9e1a1dfcddc92cdf4f4"
+      "sha256": "7f29c79ff516ecfdcaca1b1c20363929e4390aa22f41509af7a3f8f258851268"
     },
     {
-      "name": "Tallkeep-Setup-0.26.87.exe.part1",
+      "name": "Tallkeep-Setup-0.26.88.exe.part1",
       "size": 47185920,
-      "sha256": "eb90278cd54320a9990b65f14502800b21fd137b431b9266144f0244c9598c6f"
+      "sha256": "db49b5e945bf945f219aa3a0fa11efbf91fcedb5872ab2f79aaac0077b2ceb01"
     },
     {
-      "name": "Tallkeep-Setup-0.26.87.exe.part2",
-      "size": 29924534,
-      "sha256": "4f47e9eef3c8e287ad30eaf1d69533a51bff1c8807f614ca33b87a7e2007a573"
+      "name": "Tallkeep-Setup-0.26.88.exe.part2",
+      "size": 29946760,
+      "sha256": "1990c2b4369234786a432741bb5f5c5932ee0f8aa6bb0edbf70d1f206300dae7"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.87.tgz",
-    "sha256": "d5dc058244ebf4d3b717cc9bd2250e6dbdf6949adf819e930b2421d7327e53e5",
-    "size": 5335526
+    "file": "tallkeep-server-0.26.88.tgz",
+    "sha256": "8b9375161ef3f5859a8e260dbe684e5018d7a0108540b9cddf5a15fc479ca1dd",
+    "size": 5336118
   }
 }
