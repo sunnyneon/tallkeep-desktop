@@ -1,30 +1,30 @@
 {
-  "version": "0.26.85",
-  "file": "Tallkeep-Setup-0.26.85.exe",
-  "sha256": "03cf819a977723524bac101d05c1e96942303dcefbf6eb0f90edd672815f04b5",
-  "size": 124290966,
-  "notes": "Accept the Tallkeep License Agreement when installing (also at tallkeep.com/license). Slides of what Tallkeep does while it installs.",
-  "date": "2026-12-03T19:16:03.842Z",
+  "version": "0.26.86",
+  "file": "Tallkeep-Setup-0.26.86.exe",
+  "sha256": "43026bd779702e9f2e90e6f1e9542d94c6f205589b968c457624fda7d0947264",
+  "size": 124284812,
+  "notes": "Bring past sales orders over from QuickBooks, closed, for your records (Options → Import & backups → QuickBooks, step 14). QuickBooks reports with Debit and Credit columns are read too.",
+  "date": "2026-12-03T20:25:18.498Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.85.exe.part0",
+      "name": "Tallkeep-Setup-0.26.86.exe.part0",
       "size": 47185920,
-      "sha256": "7d501e8e6fa346920fb5b9ec4e0045154b302ea5a80540447e5c55cf1e44d32a"
+      "sha256": "68a093b1dfc7bdc8cf5da61fd8fea32d0070bc73ed2e0f091887780a07c719dc"
     },
     {
-      "name": "Tallkeep-Setup-0.26.85.exe.part1",
+      "name": "Tallkeep-Setup-0.26.86.exe.part1",
       "size": 47185920,
-      "sha256": "29ccad7c3b485870fa4dc6aa74c023670af8e2300b7516ed15caf1d862f283f6"
+      "sha256": "7aee17622d021dfbb87db4f3070c395690305182e828e80b98b711ed95dcf215"
     },
     {
-      "name": "Tallkeep-Setup-0.26.85.exe.part2",
-      "size": 29919126,
-      "sha256": "8e11b35a4bdc83639646bc767dcd1d8ac14d87b583acaeeab6dca69057f83f33"
+      "name": "Tallkeep-Setup-0.26.86.exe.part2",
+      "size": 29912972,
+      "sha256": "7bea8f332d897804872b472861a6138447b782dd3ef8b246ec54337f07176826"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.85.tgz",
-    "sha256": "1ab13c6c894dcafa715952cc5c3842ca9b824c7e23eb9d8526b821cef081311c",
-    "size": 5326058
+    "file": "tallkeep-server-0.26.86.tgz",
+    "sha256": "f17b4430eddd74bd034e6ae3e0d5a8230654eb160e3e4eacf9efa4ca3b03029f",
+    "size": 5313246
   }
 }
