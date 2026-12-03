@@ -69,6 +69,11 @@ Tallkeep backs up all the books every night to the `backups` folder (the newest 
 keep them on another drive, change `./backups` in docker-compose.yml to that folder (for example
 `/volume2/backup/tallkeep:/backups`).
 
+Keep a copy off the Synology too, so a broken or stolen NAS can't take every copy: in Hyper Backup
+(free in Package Center), make a **Data backup task** to a USB drive or the cloud (Synology C2,
+Google Drive, Dropbox or OneDrive), tick `docker/tallkeep/backups`, and run it every day at 3:00 AM.
+Steps: https://tallkeep.com/synology#copy
+
 To put the books back: Settings → Nightly backup → **Put back…** next to the backup you want (all
 companies, or just one). Tallkeep saves a backup of the books as they are first, so you can undo
 it.

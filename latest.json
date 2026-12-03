@@ -1,30 +1,30 @@
 {
-  "version": "0.26.86",
-  "file": "Tallkeep-Setup-0.26.86.exe",
-  "sha256": "43026bd779702e9f2e90e6f1e9542d94c6f205589b968c457624fda7d0947264",
-  "size": 124284812,
-  "notes": "Bring past sales orders over from QuickBooks, closed, for your records (Options → Import & backups → QuickBooks, step 14). QuickBooks reports with Debit and Credit columns are read too.",
-  "date": "2026-12-03T20:25:18.498Z",
+  "version": "0.26.87",
+  "file": "Tallkeep-Setup-0.26.87.exe",
+  "sha256": "f812f3ab98e444f12b559c93166fccc57df7fa0fc94e609f50edcb5d833d912f",
+  "size": 124296374,
+  "notes": "Backups: pick a second place (USB drive, Synology, or OneDrive/Google Drive/Dropbox folder) and every backup is copied there too. Home reminds owners while backups are only on this computer.",
+  "date": "2026-12-03T20:47:21.630Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.86.exe.part0",
+      "name": "Tallkeep-Setup-0.26.87.exe.part0",
       "size": 47185920,
-      "sha256": "68a093b1dfc7bdc8cf5da61fd8fea32d0070bc73ed2e0f091887780a07c719dc"
+      "sha256": "e9d77f2ece0d08cc92ec534898308772b9dc3330ad43f9e1a1dfcddc92cdf4f4"
     },
     {
-      "name": "Tallkeep-Setup-0.26.86.exe.part1",
+      "name": "Tallkeep-Setup-0.26.87.exe.part1",
       "size": 47185920,
-      "sha256": "7aee17622d021dfbb87db4f3070c395690305182e828e80b98b711ed95dcf215"
+      "sha256": "eb90278cd54320a9990b65f14502800b21fd137b431b9266144f0244c9598c6f"
     },
     {
-      "name": "Tallkeep-Setup-0.26.86.exe.part2",
-      "size": 29912972,
-      "sha256": "7bea8f332d897804872b472861a6138447b782dd3ef8b246ec54337f07176826"
+      "name": "Tallkeep-Setup-0.26.87.exe.part2",
+      "size": 29924534,
+      "sha256": "4f47e9eef3c8e287ad30eaf1d69533a51bff1c8807f614ca33b87a7e2007a573"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.86.tgz",
-    "sha256": "f17b4430eddd74bd034e6ae3e0d5a8230654eb160e3e4eacf9efa4ca3b03029f",
-    "size": 5313246
+    "file": "tallkeep-server-0.26.87.tgz",
+    "sha256": "d5dc058244ebf4d3b717cc9bd2250e6dbdf6949adf819e930b2421d7327e53e5",
+    "size": 5335526
   }
 }
