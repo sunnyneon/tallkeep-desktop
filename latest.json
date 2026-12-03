@@ -1,30 +1,30 @@
 {
-  "version": "0.26.84",
-  "file": "Tallkeep-Setup-0.26.84.exe",
-  "sha256": "75298402b1532beda4a2f6a019f4e7239e7282d59c13cd33e15b0666906297ca",
-  "size": 124153775,
-  "notes": "Sign shops can bring their quotes and invoices over from EstiMate.",
-  "date": "2026-12-03T00:12:10.430Z",
+  "version": "0.26.85",
+  "file": "Tallkeep-Setup-0.26.85.exe",
+  "sha256": "03cf819a977723524bac101d05c1e96942303dcefbf6eb0f90edd672815f04b5",
+  "size": 124290966,
+  "notes": "Accept the Tallkeep License Agreement when installing (also at tallkeep.com/license). Slides of what Tallkeep does while it installs.",
+  "date": "2026-12-03T19:16:03.842Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.84.exe.part0",
+      "name": "Tallkeep-Setup-0.26.85.exe.part0",
       "size": 47185920,
-      "sha256": "f9e5a8d9040bc8c855210a86820dc63764083f12cc98e21357f531c97f6e0062"
+      "sha256": "7d501e8e6fa346920fb5b9ec4e0045154b302ea5a80540447e5c55cf1e44d32a"
     },
     {
-      "name": "Tallkeep-Setup-0.26.84.exe.part1",
+      "name": "Tallkeep-Setup-0.26.85.exe.part1",
       "size": 47185920,
-      "sha256": "4134e1653f2004449c21486d2971e73925db56977045f4c09959b4bd2fec5028"
+      "sha256": "29ccad7c3b485870fa4dc6aa74c023670af8e2300b7516ed15caf1d862f283f6"
     },
     {
-      "name": "Tallkeep-Setup-0.26.84.exe.part2",
-      "size": 29781935,
-      "sha256": "a1280425b4d682ad112881fafa5771c0483a04fb63373a856befb5cd5b64d06d"
+      "name": "Tallkeep-Setup-0.26.85.exe.part2",
+      "size": 29919126,
+      "sha256": "8e11b35a4bdc83639646bc767dcd1d8ac14d87b583acaeeab6dca69057f83f33"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.84.tgz",
-    "sha256": "4679f99a2824562b315275dfbbb29e616a441dd503f2d13ec09c25ebc8534590",
-    "size": 5311887
+    "file": "tallkeep-server-0.26.85.tgz",
+    "sha256": "1ab13c6c894dcafa715952cc5c3842ca9b824c7e23eb9d8526b821cef081311c",
+    "size": 5326058
   }
 }
