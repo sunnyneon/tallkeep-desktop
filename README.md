@@ -3,6 +3,6 @@
 Installers for [Tallkeep](https://tallkeep.com). Tallkeep on your office computer updates itself
 from here; you don't need to download anything by hand.
 
-Newest version: **0.26.92**. New look: cooler light colors, a cleaner side menu (it can shrink to icons), and a new Home, Shoebox and Overview.
+Newest version: **0.26.93**. Quotes, invoices, RMAs and purchase orders get the new look, each in its own color.
 
 Running Tallkeep on a Synology, a Linux server or anything with Docker: see [docker/README.md](docker/README.md).

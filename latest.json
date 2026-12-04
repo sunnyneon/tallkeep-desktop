@@ -1,30 +1,30 @@
 {
-  "version": "0.26.92",
-  "file": "Tallkeep-Setup-0.26.92.exe",
-  "sha256": "4cd59563495c82121a74b0d5ccf13c18025f000d09fc3696ce62150ed41c50ba",
-  "size": 124275542,
-  "notes": "New look: cooler light colors, a cleaner side menu (it can shrink to icons), and a new Home, Shoebox and Overview.",
-  "date": "2026-12-04T17:44:00.787Z",
+  "version": "0.26.93",
+  "file": "Tallkeep-Setup-0.26.93.exe",
+  "sha256": "5e11bc0783b80c47d2eabe9d42d3a3b3e0e60df3b47d8f0d364fe0e73b6f6846",
+  "size": 124275150,
+  "notes": "Quotes, invoices, RMAs and purchase orders get the new look, each in its own color.",
+  "date": "2026-12-04T17:52:38.077Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.92.exe.part0",
+      "name": "Tallkeep-Setup-0.26.93.exe.part0",
       "size": 47185920,
-      "sha256": "5d095c5f203c2b2d4512770c259e611f016207edc8cdf9528d381a5832c8a443"
+      "sha256": "2f10fa5d1e735f2f2096b92a9e95ecf8d91c935b93827a42be88808b989e6140"
     },
     {
-      "name": "Tallkeep-Setup-0.26.92.exe.part1",
+      "name": "Tallkeep-Setup-0.26.93.exe.part1",
       "size": 47185920,
-      "sha256": "e43e78e78fb2d0eefbfb74aec4f84effff918df6eb5b6c78e04843cb8e314375"
+      "sha256": "7eb987e843423b8c305c7fad09e8567b2c3e92a2d1402fa55aaec0b3d39b7e50"
     },
     {
-      "name": "Tallkeep-Setup-0.26.92.exe.part2",
-      "size": 29903702,
-      "sha256": "e48a91e16758d3fdd4f90f2b1862c26db127a2d68479138bf441666232c788ad"
+      "name": "Tallkeep-Setup-0.26.93.exe.part2",
+      "size": 29903310,
+      "sha256": "170f8e6314689627a5584bdd95ad0818260590f6363d361a28e3bedd3ba2731c"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.92.tgz",
-    "sha256": "f02ba38c2614df835ed53d9e02229c345ef5dbb78a84f99cc2e9750b33eae47e",
-    "size": 5375451
+    "file": "tallkeep-server-0.26.93.tgz",
+    "sha256": "ae5161d0bebddb5d6d9a225788016a1abd80a9bba2b9d407af7684f6238856b9",
+    "size": 5372375
   }
 }
