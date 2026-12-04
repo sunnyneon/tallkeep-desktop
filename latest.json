@@ -1,30 +1,30 @@
 {
-  "version": "0.26.94",
-  "file": "Tallkeep-Setup-0.26.94.exe",
-  "sha256": "bcf5245a3c6613932018be8f149d77a2bf84e42ac0f50ac18636e7fcd472ebb6",
-  "size": 124319362,
-  "notes": "The new Tallkeep logo and app icon.",
-  "date": "2026-12-04T23:04:52.194Z",
+  "version": "0.26.95",
+  "file": "Tallkeep-Setup-0.26.95.exe",
+  "sha256": "711b90b4b68bfd531e11f0fb12ef7e3aad56939bbd6130ff1f3c817ceadfd8f3",
+  "size": 124323196,
+  "notes": "The new logo shows right away everywhere, one logo on phones, and Windows refreshes the Tallkeep icon.",
+  "date": "2026-12-04T23:50:41.151Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.94.exe.part0",
+      "name": "Tallkeep-Setup-0.26.95.exe.part0",
       "size": 47185920,
-      "sha256": "d73f83bf2a07783b0239418c529d00cc242473b57d2f7f081798f802471d5aa8"
+      "sha256": "e734d4d279bfe8b99d9f7ed270e88964532d5402895917714b5f5098fe9b418f"
     },
     {
-      "name": "Tallkeep-Setup-0.26.94.exe.part1",
+      "name": "Tallkeep-Setup-0.26.95.exe.part1",
       "size": 47185920,
-      "sha256": "7120f9e3b016712eb9ff691b68f2d1903a392a11e2ae379f9c5ad5e88fa5b57e"
+      "sha256": "5c5d7f429d07eb6c0439396a6075400bf1c56205da6a1c1a56393b52b483842b"
     },
     {
-      "name": "Tallkeep-Setup-0.26.94.exe.part2",
-      "size": 29947522,
-      "sha256": "138929714553c60502e5f41e9b6924e4131d09ac92be810961605c35f327860c"
+      "name": "Tallkeep-Setup-0.26.95.exe.part2",
+      "size": 29951356,
+      "sha256": "e911cfcf9c35c346bb1464b8a113c04bd9472efe5fa2d21ba17b9c49d6a3a9c0"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.94.tgz",
-    "sha256": "1a69f1892b80fac9227145e9a7cd6b7da8ecbe9cad114c3d40f635ed67513a05",
-    "size": 5370619
+    "file": "tallkeep-server-0.26.95.tgz",
+    "sha256": "6673dfcf949447bf9e4a97c70620304e9598d77a5887c7c4afc581d6850b2ef2",
+    "size": 5369295
   }
 }
