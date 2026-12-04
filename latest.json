@@ -1,30 +1,30 @@
 {
-  "version": "0.26.91",
-  "file": "Tallkeep-Setup-0.26.91.exe",
-  "sha256": "e5c616886e1d0b77f902ffa96d7ed177c063363bd6e177da27f12e4719337507",
-  "size": 124325874,
-  "notes": "Automatic updates: the Synology server installs new versions by itself at night (you can turn this off in Options → Plan & computer). Computers update themselves when Tallkeep opens, so none stay behind.",
-  "date": "2026-12-04T17:02:41.393Z",
+  "version": "0.26.92",
+  "file": "Tallkeep-Setup-0.26.92.exe",
+  "sha256": "4cd59563495c82121a74b0d5ccf13c18025f000d09fc3696ce62150ed41c50ba",
+  "size": 124275542,
+  "notes": "New look: cooler light colors, a cleaner side menu (it can shrink to icons), and a new Home, Shoebox and Overview.",
+  "date": "2026-12-04T17:44:00.787Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.91.exe.part0",
+      "name": "Tallkeep-Setup-0.26.92.exe.part0",
       "size": 47185920,
-      "sha256": "b4803a450918db2510406f196de46d53ae200ffd8cb6914224427327a6a26fd0"
+      "sha256": "5d095c5f203c2b2d4512770c259e611f016207edc8cdf9528d381a5832c8a443"
     },
     {
-      "name": "Tallkeep-Setup-0.26.91.exe.part1",
+      "name": "Tallkeep-Setup-0.26.92.exe.part1",
       "size": 47185920,
-      "sha256": "22854cbf7abb2b8dff60a959e7089ed90c09157184003b5130fe61d1ff567748"
+      "sha256": "e43e78e78fb2d0eefbfb74aec4f84effff918df6eb5b6c78e04843cb8e314375"
     },
     {
-      "name": "Tallkeep-Setup-0.26.91.exe.part2",
-      "size": 29954034,
-      "sha256": "77c02490002215e2aa890c4eb7f86e7479a58b82e21b263925524edc10a54928"
+      "name": "Tallkeep-Setup-0.26.92.exe.part2",
+      "size": 29903702,
+      "sha256": "e48a91e16758d3fdd4f90f2b1862c26db127a2d68479138bf441666232c788ad"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.91.tgz",
-    "sha256": "6c63a3ce645dad30ffdeabe9bcd3a07766f220c34fe8e529eb1b258e02082657",
-    "size": 5344340
+    "file": "tallkeep-server-0.26.92.tgz",
+    "sha256": "f02ba38c2614df835ed53d9e02229c345ef5dbb78a84f99cc2e9750b33eae47e",
+    "size": 5375451
   }
 }
