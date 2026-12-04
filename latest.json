@@ -1,30 +1,30 @@
 {
-  "version": "0.26.93",
-  "file": "Tallkeep-Setup-0.26.93.exe",
-  "sha256": "5e11bc0783b80c47d2eabe9d42d3a3b3e0e60df3b47d8f0d364fe0e73b6f6846",
-  "size": 124275150,
-  "notes": "Quotes, invoices, RMAs and purchase orders get the new look, each in its own color.",
-  "date": "2026-12-04T17:52:38.077Z",
+  "version": "0.26.94",
+  "file": "Tallkeep-Setup-0.26.94.exe",
+  "sha256": "bcf5245a3c6613932018be8f149d77a2bf84e42ac0f50ac18636e7fcd472ebb6",
+  "size": 124319362,
+  "notes": "The new Tallkeep logo and app icon.",
+  "date": "2026-12-04T23:04:52.194Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.93.exe.part0",
+      "name": "Tallkeep-Setup-0.26.94.exe.part0",
       "size": 47185920,
-      "sha256": "2f10fa5d1e735f2f2096b92a9e95ecf8d91c935b93827a42be88808b989e6140"
+      "sha256": "d73f83bf2a07783b0239418c529d00cc242473b57d2f7f081798f802471d5aa8"
     },
     {
-      "name": "Tallkeep-Setup-0.26.93.exe.part1",
+      "name": "Tallkeep-Setup-0.26.94.exe.part1",
       "size": 47185920,
-      "sha256": "7eb987e843423b8c305c7fad09e8567b2c3e92a2d1402fa55aaec0b3d39b7e50"
+      "sha256": "7120f9e3b016712eb9ff691b68f2d1903a392a11e2ae379f9c5ad5e88fa5b57e"
     },
     {
-      "name": "Tallkeep-Setup-0.26.93.exe.part2",
-      "size": 29903310,
-      "sha256": "170f8e6314689627a5584bdd95ad0818260590f6363d361a28e3bedd3ba2731c"
+      "name": "Tallkeep-Setup-0.26.94.exe.part2",
+      "size": 29947522,
+      "sha256": "138929714553c60502e5f41e9b6924e4131d09ac92be810961605c35f327860c"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.93.tgz",
-    "sha256": "ae5161d0bebddb5d6d9a225788016a1abd80a9bba2b9d407af7684f6238856b9",
-    "size": 5372375
+    "file": "tallkeep-server-0.26.94.tgz",
+    "sha256": "1a69f1892b80fac9227145e9a7cd6b7da8ecbe9cad114c3d40f635ed67513a05",
+    "size": 5370619
   }
 }
