@@ -1,30 +1,30 @@
 {
-  "version": "0.26.90",
-  "file": "Tallkeep-Setup-0.26.90.exe",
-  "sha256": "c2ac3cfea7b9e1462ee4dabe46b920227006a41012aa7cfdedabe71b7d988e00",
-  "size": 124317346,
-  "notes": "QuickBooks: past bills, checks and card charges come in even when they use accounts your chart doesn't have (those are added hidden).",
-  "date": "2026-12-03T23:13:47.418Z",
+  "version": "0.26.91",
+  "file": "Tallkeep-Setup-0.26.91.exe",
+  "sha256": "e5c616886e1d0b77f902ffa96d7ed177c063363bd6e177da27f12e4719337507",
+  "size": 124325874,
+  "notes": "Automatic updates: the Synology server installs new versions by itself at night (you can turn this off in Options → Plan & computer). Computers update themselves when Tallkeep opens, so none stay behind.",
+  "date": "2026-12-04T17:02:41.393Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.90.exe.part0",
+      "name": "Tallkeep-Setup-0.26.91.exe.part0",
       "size": 47185920,
-      "sha256": "390818fcbbe51776fc839095dc2534db8e3442670991cfbda1cc282d9c08f324"
+      "sha256": "b4803a450918db2510406f196de46d53ae200ffd8cb6914224427327a6a26fd0"
     },
     {
-      "name": "Tallkeep-Setup-0.26.90.exe.part1",
+      "name": "Tallkeep-Setup-0.26.91.exe.part1",
       "size": 47185920,
-      "sha256": "454cfdb7238656e7df67c5053d5d5a4d8834d850e72070c9faa85a021a1e5339"
+      "sha256": "22854cbf7abb2b8dff60a959e7089ed90c09157184003b5130fe61d1ff567748"
     },
     {
-      "name": "Tallkeep-Setup-0.26.90.exe.part2",
-      "size": 29945506,
-      "sha256": "033ab71172a895844330a579b4a20872e459f77e2fbf4d29fdd51ba4b4a9e97b"
+      "name": "Tallkeep-Setup-0.26.91.exe.part2",
+      "size": 29954034,
+      "sha256": "77c02490002215e2aa890c4eb7f86e7479a58b82e21b263925524edc10a54928"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.90.tgz",
-    "sha256": "8e8a420f03f24f5b33d53012003ba77010b54735f40f56cb83c97adf7cf07aa4",
-    "size": 5328786
+    "file": "tallkeep-server-0.26.91.tgz",
+    "sha256": "6c63a3ce645dad30ffdeabe9bcd3a07766f220c34fe8e529eb1b258e02082657",
+    "size": 5344340
   }
 }
