@@ -1,30 +1,30 @@
 {
-  "version": "0.26.95",
-  "file": "Tallkeep-Setup-0.26.95.exe",
-  "sha256": "711b90b4b68bfd531e11f0fb12ef7e3aad56939bbd6130ff1f3c817ceadfd8f3",
-  "size": 124323196,
-  "notes": "The new logo shows right away everywhere, one logo on phones, and Windows refreshes the Tallkeep icon.",
-  "date": "2026-12-04T23:50:41.151Z",
+  "version": "0.26.96",
+  "file": "Tallkeep-Setup-0.26.96.exe",
+  "sha256": "affefe5325a9a2e7199b83be2aff0a751866674943fa1a030a656bc75a39412f",
+  "size": 124311126,
+  "notes": "Invoices and quotes: search lists show the first match at the top; each item line has a menu to duplicate, move up or down, insert or delete; change a line's description or price and save it to the item for next time; top buttons in colors with the rest under More. Same line menu on purchase orders.",
+  "date": "2026-12-05T00:23:23.788Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.95.exe.part0",
+      "name": "Tallkeep-Setup-0.26.96.exe.part0",
       "size": 47185920,
-      "sha256": "e734d4d279bfe8b99d9f7ed270e88964532d5402895917714b5f5098fe9b418f"
+      "sha256": "39d4727a7c1c12a134909c8dafb8e07734bac261fed9f8b5276b015ae5335342"
     },
     {
-      "name": "Tallkeep-Setup-0.26.95.exe.part1",
+      "name": "Tallkeep-Setup-0.26.96.exe.part1",
       "size": 47185920,
-      "sha256": "5c5d7f429d07eb6c0439396a6075400bf1c56205da6a1c1a56393b52b483842b"
+      "sha256": "d049427cb9c3303f4d6897e718568900825bf28671d582951c7ecb88dd5da129"
     },
     {
-      "name": "Tallkeep-Setup-0.26.95.exe.part2",
-      "size": 29951356,
-      "sha256": "e911cfcf9c35c346bb1464b8a113c04bd9472efe5fa2d21ba17b9c49d6a3a9c0"
+      "name": "Tallkeep-Setup-0.26.96.exe.part2",
+      "size": 29939286,
+      "sha256": "384519fcd95d83f0a16b018a7b94bedeb6e904c27f7aa818e0178343061e6241"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.95.tgz",
-    "sha256": "6673dfcf949447bf9e4a97c70620304e9598d77a5887c7c4afc581d6850b2ef2",
-    "size": 5369295
+    "file": "tallkeep-server-0.26.96.tgz",
+    "sha256": "0d4535ad196209d521afbf23089be5c859e2ad46666d491b19d7ef680035a7de",
+    "size": 5374849
   }
 }
