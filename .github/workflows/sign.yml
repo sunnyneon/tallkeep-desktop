@@ -1,0 +1,66 @@
+# Signs the Windows installer with Narland LLC's certificate (Azure Artifact Signing), then
+# publishes it: publish-release.sh uploads the unsigned parts and sign/pending.json; this joins
+# them, signs, checks the signature, splits again and writes latest.json, which is what Tallkeep
+# on office computers and the tallkeep.com download read.
+# Azure sign-in is by OIDC (federated credential for this repo's main branch): no stored secret.
+name: Sign the Windows installer
+on:
+  push:
+    branches: [main]
+    paths: [sign/pending.json]
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: write
+concurrency:
+  group: sign
+  cancel-in-progress: false
+jobs:
+  sign:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join the installer
+        run: node .github/sign.mjs join
+      - name: Sign in to Azure
+        uses: azure/login@v2
+        with:
+          client-id: 1f18a1d9-8f38-4ade-bac7-a6cf9e1f4a0e
+          tenant-id: 532a99a7-b15a-4797-9c32-f6544ffac03e
+          subscription-id: 906e7fc1-a68e-42ec-8529-1b043fd1fe93
+      - name: Sign
+        uses: azure/artifact-signing-action@v2
+        with:
+          endpoint: https://eus.codesigning.azure.net/
+          signing-account-name: tallkeepsign
+          certificate-profile-name: tallkeep
+          files-folder: ${{ github.workspace }}\out
+          files-folder-filter: exe
+          file-digest: SHA256
+          timestamp-rfc3161: http://timestamp.acs.microsoft.com
+          timestamp-digest: SHA256
+          exclude-environment-credential: true
+          exclude-workload-identity-credential: true
+          exclude-managed-identity-credential: true
+          exclude-shared-token-cache-credential: true
+          exclude-visual-studio-credential: true
+          exclude-visual-studio-code-credential: true
+          exclude-azure-powershell-credential: true
+          exclude-azure-developer-cli-credential: true
+      - name: Check the signature
+        shell: pwsh
+        run: |
+          $s = Get-AuthenticodeSignature (Get-ChildItem out\*.exe | Select-Object -First 1).FullName
+          "$($s.Status): $($s.SignerCertificate.Subject)"
+          if ($s.Status -ne 'Valid') { throw "The installer isn't signed correctly." }
+      - name: Publish
+        shell: bash
+        run: |
+          node .github/sign.mjs finish
+          git config user.name "Tallkeep signing"
+          git config user.email "noreply@tallkeep.com"
+          git add -A
+          git commit -qm "Tallkeep $(node -p "require('./latest.json').version") (signed)"
+          for i in 1 2 3 4 5; do git push -q origin HEAD:main && exit 0; sleep 15; done
+          exit 1
