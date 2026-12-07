@@ -1,15 +1,15 @@
 {
   "version": "0.26.96",
   "file": "Tallkeep-Setup-0.26.96.exe",
-  "sha256": "affefe5325a9a2e7199b83be2aff0a751866674943fa1a030a656bc75a39412f",
-  "size": 124311126,
+  "sha256": "8f222b776fec3f9208697aa74ed5b2193d856b4619e30156858c56e22276afce",
+  "size": 124326752,
   "notes": "Invoices and quotes: search lists show the first match at the top; each item line has a menu to duplicate, move up or down, insert or delete; change a line's description or price and save it to the item for next time; top buttons in colors with the rest under More. Same line menu on purchase orders.",
-  "date": "2026-12-05T00:23:23.788Z",
+  "date": "2026-12-07T18:40:48.907Z",
   "parts": [
     {
       "name": "Tallkeep-Setup-0.26.96.exe.part0",
       "size": 47185920,
-      "sha256": "39d4727a7c1c12a134909c8dafb8e07734bac261fed9f8b5276b015ae5335342"
+      "sha256": "58c4e996839cec72e1ce0095a8ce4b49bb07d6edce01f3fd91346a6776ec88c0"
     },
     {
       "name": "Tallkeep-Setup-0.26.96.exe.part1",
@@ -18,13 +18,14 @@
     },
     {
       "name": "Tallkeep-Setup-0.26.96.exe.part2",
-      "size": 29939286,
-      "sha256": "384519fcd95d83f0a16b018a7b94bedeb6e904c27f7aa818e0178343061e6241"
+      "size": 29954912,
+      "sha256": "2b2a876038273943e6f31182455355bbe46a2820f384a173d1979acdbced069f"
     }
   ],
   "server": {
     "file": "tallkeep-server-0.26.96.tgz",
     "sha256": "0d4535ad196209d521afbf23089be5c859e2ad46666d491b19d7ef680035a7de",
     "size": 5374849
-  }
+  },
+  "signed": true
 }
