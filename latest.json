@@ -1,31 +1,31 @@
 {
-  "version": "0.26.102",
-  "file": "Tallkeep-Setup-0.26.102.exe",
-  "sha256": "59aee15cf17faccad2bcd1a75d152c431508deca7dd3ad392829d586442b7899",
-  "size": 124350704,
-  "notes": "Updates: Update now works right after a new version comes out.",
-  "date": "2026-12-11T21:45:02.793Z",
+  "version": "0.26.103",
+  "file": "Tallkeep-Setup-0.26.103.exe",
+  "sha256": "499c8706b7a4c12d0f5f1dba62e49549f488cbc1282597b08b918aa206bbd395",
+  "size": 124358200,
+  "notes": "Reports open the invoices, accounts, customers and vendors behind their numbers. The backup notice has 'I already copy them (Hyper Backup)', and the off-server box in Options is yellow.",
+  "date": "2026-12-11T22:04:26.476Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.102.exe.part0",
+      "name": "Tallkeep-Setup-0.26.103.exe.part0",
       "size": 47185920,
-      "sha256": "190c99eacb9c9945b142a2da4018085063a9f94c313f593951570d199e8fb541"
+      "sha256": "855b7d12ba7053f8013e439e18d63aa073cfeac6a2f296e82819e3dd5a5bd4d4"
     },
     {
-      "name": "Tallkeep-Setup-0.26.102.exe.part1",
+      "name": "Tallkeep-Setup-0.26.103.exe.part1",
       "size": 47185920,
-      "sha256": "2f2f0a658f95c27da640344b2c17a44284571b2a5e7b0ad8373046cef118ff62"
+      "sha256": "284f9b9a46e7f1a3c04e11419ae901f6778ec2c176d6f8c57e2bb6cd03614a6f"
     },
     {
-      "name": "Tallkeep-Setup-0.26.102.exe.part2",
-      "size": 29978864,
-      "sha256": "dde8a98bfae805aa06b8c943cba9af38e49c8ebfb9e87759b7ecaa0317f8e482"
+      "name": "Tallkeep-Setup-0.26.103.exe.part2",
+      "size": 29986360,
+      "sha256": "f0da05149a47bbdfcbd4f6a20f65d7db00a21f30cadc68cf0d72c9adf81025f1"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.102.tgz",
-    "sha256": "e1bcf88e13b6fd01e27aca916111a17c3a88ad77a6bc44a45322c1d81f1f6315",
-    "size": 5395804
+    "file": "tallkeep-server-0.26.103.tgz",
+    "sha256": "cd8192555e6bd83ab1dca55dc8910ed463605a5a3be397aaeb63b5ebd74bc305",
+    "size": 5404059
   },
   "signed": true
 }
