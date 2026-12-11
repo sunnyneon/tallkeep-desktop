@@ -1,31 +1,31 @@
 {
-  "version": "0.26.99",
-  "file": "Tallkeep-Setup-0.26.99.exe",
-  "sha256": "c8e8ff014237693aa365e397e5e6afd8d5096a2810aaa8b5ce1e0b041246bc7a",
-  "size": 124345720,
-  "notes": "Products: Merge two products that are the same part. Stock is added together and orders, stock history, serial numbers, prices and vendors move to the one you keep.",
-  "date": "2026-12-11T18:53:53.923Z",
+  "version": "0.26.100",
+  "file": "Tallkeep-Setup-0.26.100.exe",
+  "sha256": "cb25b926d412536766cbfc0ed2f5814ffa359654a914188d2c0e3d1222aec445",
+  "size": 124347504,
+  "notes": "Merge products: the window fits long product names and descriptions.",
+  "date": "2026-12-11T19:08:01.843Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.99.exe.part0",
+      "name": "Tallkeep-Setup-0.26.100.exe.part0",
       "size": 47185920,
-      "sha256": "b0f6241f7c752a7dfb57f8f582e12f522eac32c22f73db03bc8c97cc8fb615b6"
+      "sha256": "8ded771e9bc3f51a8fa9ff25689417a8accabd5996eb06505c6e853120358ea7"
     },
     {
-      "name": "Tallkeep-Setup-0.26.99.exe.part1",
+      "name": "Tallkeep-Setup-0.26.100.exe.part1",
       "size": 47185920,
-      "sha256": "899cae53c4bd9153db83208a656fdbf4265ffdd1895acba89618817db0e738c5"
+      "sha256": "e17d8e900e5ba1abb90487a150ac81082f9459ab5e080e5b09a78a8a8c40f6f2"
     },
     {
-      "name": "Tallkeep-Setup-0.26.99.exe.part2",
-      "size": 29973880,
-      "sha256": "207eca240e7c42cd51caa6b93cbe4f1974eb57ee2e033be26e6e18f4eb0e3cd2"
+      "name": "Tallkeep-Setup-0.26.100.exe.part2",
+      "size": 29975664,
+      "sha256": "12040876cb825a78c03954779696d8cf5e9fca4bed504f89ebcdfa6275ea36db"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.99.tgz",
-    "sha256": "86fd04b97d8e61bfb6a14cd3c101a8bdc3911f574876955cd6c9ad3871783b8e",
-    "size": 5394593
+    "file": "tallkeep-server-0.26.100.tgz",
+    "sha256": "c43d6c180b5a870e52630278f9eabc9e0a14f5f3ba8309ceec75bb4d3ce039dc",
+    "size": 5399992
   },
   "signed": true
 }
