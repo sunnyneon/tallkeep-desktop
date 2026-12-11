@@ -1,31 +1,31 @@
 {
-  "version": "0.26.100",
-  "file": "Tallkeep-Setup-0.26.100.exe",
-  "sha256": "cb25b926d412536766cbfc0ed2f5814ffa359654a914188d2c0e3d1222aec445",
-  "size": 124347504,
-  "notes": "Merge products: the window fits long product names and descriptions.",
-  "date": "2026-12-11T19:08:01.843Z",
+  "version": "0.26.101",
+  "file": "Tallkeep-Setup-0.26.101.exe",
+  "sha256": "61b2c821900e30520af274e2ae0048988b8c7c51b2dc418070aea5fd1db3df79",
+  "size": 124353072,
+  "notes": "Banking: Ignore all, for lines that landed in the wrong account.",
+  "date": "2026-12-11T21:34:28.092Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.100.exe.part0",
+      "name": "Tallkeep-Setup-0.26.101.exe.part0",
       "size": 47185920,
-      "sha256": "8ded771e9bc3f51a8fa9ff25689417a8accabd5996eb06505c6e853120358ea7"
+      "sha256": "a90c5913b91c12c362876f10f22415e6c1d3b33d17e6126225b0ff2279a1324a"
     },
     {
-      "name": "Tallkeep-Setup-0.26.100.exe.part1",
+      "name": "Tallkeep-Setup-0.26.101.exe.part1",
       "size": 47185920,
-      "sha256": "e17d8e900e5ba1abb90487a150ac81082f9459ab5e080e5b09a78a8a8c40f6f2"
+      "sha256": "1d6606947d1d7f58514e778b2b624e0c91c3d1def991352cb62052b1279eb43d"
     },
     {
-      "name": "Tallkeep-Setup-0.26.100.exe.part2",
-      "size": 29975664,
-      "sha256": "12040876cb825a78c03954779696d8cf5e9fca4bed504f89ebcdfa6275ea36db"
+      "name": "Tallkeep-Setup-0.26.101.exe.part2",
+      "size": 29981232,
+      "sha256": "c8f96b87f06d247f8b5bb0d7fc3f6173a9c3b9ddb40073d377492bed2891a22d"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.100.tgz",
-    "sha256": "c43d6c180b5a870e52630278f9eabc9e0a14f5f3ba8309ceec75bb4d3ce039dc",
-    "size": 5399992
+    "file": "tallkeep-server-0.26.101.tgz",
+    "sha256": "0f06cbfdd6f57ab3ff0191ebe839e547a590774cfe4202d37b87f2939a648942",
+    "size": 5394528
   },
   "signed": true
 }
