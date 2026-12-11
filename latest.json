@@ -1,31 +1,31 @@
 {
-  "version": "0.26.98",
-  "file": "Tallkeep-Setup-0.26.98.exe",
-  "sha256": "a3b3d5fa4ff60009764f5b64c40d86977c53ca36c6c985e92bc1070aa94d0d65",
-  "size": 124349136,
-  "notes": "Vendor page: Find payments now searches the whole books (Banking, typed entries and what came from QuickBooks), not only bank lines added from Banking, and starts with a person's last name.",
-  "date": "2026-12-11T18:33:27.586Z",
+  "version": "0.26.99",
+  "file": "Tallkeep-Setup-0.26.99.exe",
+  "sha256": "c8e8ff014237693aa365e397e5e6afd8d5096a2810aaa8b5ce1e0b041246bc7a",
+  "size": 124345720,
+  "notes": "Products: Merge two products that are the same part. Stock is added together and orders, stock history, serial numbers, prices and vendors move to the one you keep.",
+  "date": "2026-12-11T18:53:53.923Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.98.exe.part0",
+      "name": "Tallkeep-Setup-0.26.99.exe.part0",
       "size": 47185920,
-      "sha256": "9fca3ba18761ab1edbbf826e088e931f99dc1294d97e9a7fc160917810d5b7f2"
+      "sha256": "b0f6241f7c752a7dfb57f8f582e12f522eac32c22f73db03bc8c97cc8fb615b6"
     },
     {
-      "name": "Tallkeep-Setup-0.26.98.exe.part1",
+      "name": "Tallkeep-Setup-0.26.99.exe.part1",
       "size": 47185920,
-      "sha256": "8e7ecf18bcd9b545ac1a28b348cb8a76993098a24b811ab91902712e0e8a889f"
+      "sha256": "899cae53c4bd9153db83208a656fdbf4265ffdd1895acba89618817db0e738c5"
     },
     {
-      "name": "Tallkeep-Setup-0.26.98.exe.part2",
-      "size": 29977296,
-      "sha256": "988d9afb3a132bfd97b2bca62fcad24ae10227bd26d603db2c9358e9d2f09500"
+      "name": "Tallkeep-Setup-0.26.99.exe.part2",
+      "size": 29973880,
+      "sha256": "207eca240e7c42cd51caa6b93cbe4f1974eb57ee2e033be26e6e18f4eb0e3cd2"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.98.tgz",
-    "sha256": "f0b0d32e116e779b660e43985b1cd8737d19237f9bfb18484051f9f87c7ef2fc",
-    "size": 5389337
+    "file": "tallkeep-server-0.26.99.tgz",
+    "sha256": "86fd04b97d8e61bfb6a14cd3c101a8bdc3911f574876955cd6c9ad3871783b8e",
+    "size": 5394593
   },
   "signed": true
 }
