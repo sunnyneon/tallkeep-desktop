@@ -1,31 +1,31 @@
 {
-  "version": "0.26.97",
-  "file": "Tallkeep-Setup-0.26.97.exe",
-  "sha256": "07128cb3ad783f442c213333f2afe6303f1265ff096d9546fc52cce0cf9bef1a",
-  "size": 124350888,
-  "notes": "Vendors: a History tab with every order, bill and payment (including bank payments like Zelle), the year's total and the 1099 amount, and a finder to link past bank payments to the vendor. Banking: Paid to (vendor) when adding a payment, filled in automatically. Type of vendor. Expenses by vendor and Purchases by vendor now include bank payments and bills, and No vendor named can be linked by payee.",
-  "date": "2026-12-11T16:53:44.073Z",
+  "version": "0.26.98",
+  "file": "Tallkeep-Setup-0.26.98.exe",
+  "sha256": "a3b3d5fa4ff60009764f5b64c40d86977c53ca36c6c985e92bc1070aa94d0d65",
+  "size": 124349136,
+  "notes": "Vendor page: Find payments now searches the whole books (Banking, typed entries and what came from QuickBooks), not only bank lines added from Banking, and starts with a person's last name.",
+  "date": "2026-12-11T18:33:27.586Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.97.exe.part0",
+      "name": "Tallkeep-Setup-0.26.98.exe.part0",
       "size": 47185920,
-      "sha256": "8fc9b8950c4ed09b21e1ae4748b4ea6a3e686acb8e73cf2d51020e3271002819"
+      "sha256": "9fca3ba18761ab1edbbf826e088e931f99dc1294d97e9a7fc160917810d5b7f2"
     },
     {
-      "name": "Tallkeep-Setup-0.26.97.exe.part1",
+      "name": "Tallkeep-Setup-0.26.98.exe.part1",
       "size": 47185920,
-      "sha256": "53c96d72d8c18aca10657467db2e332d4d29122d02d4ebebba990770c914b3d8"
+      "sha256": "8e7ecf18bcd9b545ac1a28b348cb8a76993098a24b811ab91902712e0e8a889f"
     },
     {
-      "name": "Tallkeep-Setup-0.26.97.exe.part2",
-      "size": 29979048,
-      "sha256": "050be7d27af65d105915e2e617ada8981846ef77d2289a43677759e5d22f55fa"
+      "name": "Tallkeep-Setup-0.26.98.exe.part2",
+      "size": 29977296,
+      "sha256": "988d9afb3a132bfd97b2bca62fcad24ae10227bd26d603db2c9358e9d2f09500"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.97.tgz",
-    "sha256": "b046b083a3071cb90ecb34ee7b92112e795511261bbed40144bc080edb2a2906",
-    "size": 5393626
+    "file": "tallkeep-server-0.26.98.tgz",
+    "sha256": "f0b0d32e116e779b660e43985b1cd8737d19237f9bfb18484051f9f87c7ef2fc",
+    "size": 5389337
   },
   "signed": true
 }
