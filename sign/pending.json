@@ -1,0 +1,30 @@
+{
+  "version": "0.26.97",
+  "file": "Tallkeep-Setup-0.26.97.exe",
+  "sha256": "9c8a95cd71fba5eb0e5bfff4fe4db34fe8da009ed0715edf3046c3434f2d06b6",
+  "size": 124335263,
+  "notes": "Vendors: a History tab with every order, bill and payment (including bank payments like Zelle), the year's total and the 1099 amount, and a finder to link past bank payments to the vendor. Banking: Paid to (vendor) when adding a payment, filled in automatically. Type of vendor. Expenses by vendor and Purchases by vendor now include bank payments and bills, and No vendor named can be linked by payee.",
+  "date": "2026-12-11T16:52:10.641Z",
+  "parts": [
+    {
+      "name": "Tallkeep-Setup-0.26.97.exe.part0",
+      "size": 47185920,
+      "sha256": "07ace58a7a1e6cb959be6daea652999ca9093b28d60ec280e3b5daabf02088c5"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.97.exe.part1",
+      "size": 47185920,
+      "sha256": "53c96d72d8c18aca10657467db2e332d4d29122d02d4ebebba990770c914b3d8"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.97.exe.part2",
+      "size": 29963423,
+      "sha256": "62d1de4227617d45773caa8b19eefc889a11847baf165091fcc4df54dfbd7600"
+    }
+  ],
+  "server": {
+    "file": "tallkeep-server-0.26.97.tgz",
+    "sha256": "b046b083a3071cb90ecb34ee7b92112e795511261bbed40144bc080edb2a2906",
+    "size": 5393626
+  }
+}
