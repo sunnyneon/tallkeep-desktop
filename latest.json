@@ -1,31 +1,31 @@
 {
-  "version": "0.26.103",
-  "file": "Tallkeep-Setup-0.26.103.exe",
-  "sha256": "499c8706b7a4c12d0f5f1dba62e49549f488cbc1282597b08b918aa206bbd395",
-  "size": 124358200,
-  "notes": "Reports open the invoices, accounts, customers and vendors behind their numbers. The backup notice has 'I already copy them (Hyper Backup)', and the off-server box in Options is yellow.",
-  "date": "2026-12-11T22:04:26.476Z",
+  "version": "0.26.104",
+  "file": "Tallkeep-Setup-0.26.104.exe",
+  "sha256": "ed16045e9b145d2646cf7f002d603e7a34f517970e21d3e5bd9d4acda61b1e09",
+  "size": 124370056,
+  "notes": "Vendors: 'Shows in the bank as' so bank payments find the vendor even when the bank misspells the name; landlord rent on 1099-MISC; the manual covers everything new.",
+  "date": "2026-12-12T17:12:16.585Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.103.exe.part0",
+      "name": "Tallkeep-Setup-0.26.104.exe.part0",
       "size": 47185920,
-      "sha256": "855b7d12ba7053f8013e439e18d63aa073cfeac6a2f296e82819e3dd5a5bd4d4"
+      "sha256": "896ffc718d722f86a3b5aeffc0542def65a965e28b8f69f891f45545199f764a"
     },
     {
-      "name": "Tallkeep-Setup-0.26.103.exe.part1",
+      "name": "Tallkeep-Setup-0.26.104.exe.part1",
       "size": 47185920,
-      "sha256": "284f9b9a46e7f1a3c04e11419ae901f6778ec2c176d6f8c57e2bb6cd03614a6f"
+      "sha256": "10bdeff0436e8956ffbe8000036eca6f947155dbf14aad2ddad305f3b01e1170"
     },
     {
-      "name": "Tallkeep-Setup-0.26.103.exe.part2",
-      "size": 29986360,
-      "sha256": "f0da05149a47bbdfcbd4f6a20f65d7db00a21f30cadc68cf0d72c9adf81025f1"
+      "name": "Tallkeep-Setup-0.26.104.exe.part2",
+      "size": 29998216,
+      "sha256": "337fdcdc401c1a6baf7630adb15c2311142f71008f6ca2b0202b4a3865217067"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.103.tgz",
-    "sha256": "cd8192555e6bd83ab1dca55dc8910ed463605a5a3be397aaeb63b5ebd74bc305",
-    "size": 5404059
+    "file": "tallkeep-server-0.26.104.tgz",
+    "sha256": "8375c05b4fc7daf0119feedd7b983c5a3db5be2d7713e35b3274e1783db2beb4",
+    "size": 5406153
   },
   "signed": true
 }
