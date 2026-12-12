@@ -1,31 +1,31 @@
 {
-  "version": "0.26.105",
-  "file": "Tallkeep-Setup-0.26.105.exe",
-  "sha256": "5142e3dc0a3594babef771cf25d80393edb91a5667b86f4fa305ef46ae7423ad",
-  "size": 124375008,
-  "notes": "A renamed vendor or customer shows at once in the list beside it. Income and expense registers show the total for the dates you picked, with the all-dates figure under it.",
-  "date": "2026-12-12T18:30:47.235Z",
+  "version": "0.26.106",
+  "file": "Tallkeep-Setup-0.26.106.exe",
+  "sha256": "653ba21b55c5ffb3298ee053ba05df65e0870eac2456872d4472b5b14089fecf",
+  "size": 124371312,
+  "notes": "Registers: a Dates pick (All dates, This year, Last year, This month, Last month), and a 'Show all dates' link when lines are outside the dates picked.",
+  "date": "2026-12-12T20:02:18.971Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.105.exe.part0",
+      "name": "Tallkeep-Setup-0.26.106.exe.part0",
       "size": 47185920,
-      "sha256": "01b92758381f8975ea7594d3cde4c37996ea37991c9a09f48ea90d4b795b2319"
+      "sha256": "e4b0bb6920b6111eafea9d2b9d7e7f2b8fca5c4cb0c401e06c2bc6e569ec88b2"
     },
     {
-      "name": "Tallkeep-Setup-0.26.105.exe.part1",
+      "name": "Tallkeep-Setup-0.26.106.exe.part1",
       "size": 47185920,
-      "sha256": "2eb867c2eb3ac6c2e0f9d4f35986ca6b73c71e85afb31ba320dc506b7b438099"
+      "sha256": "da8fa73aedf6b981277a5e09933629891f03a67b7c3e756ea5f37c54c70abf1c"
     },
     {
-      "name": "Tallkeep-Setup-0.26.105.exe.part2",
-      "size": 30003168,
-      "sha256": "fd59f507490b2ca719cc825da6ed4f7e9736a201a5323d726e1157adadb9cd2b"
+      "name": "Tallkeep-Setup-0.26.106.exe.part2",
+      "size": 29999472,
+      "sha256": "3e22598e7fa9ee6887a90de8d0576f607a71f9b0b9a7f003ee0c445ffa44e910"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.105.tgz",
-    "sha256": "e94d97373ffc7b8bfcff19b6668143d74d7a6290b31659b6d6ab4601b48f1e0b",
-    "size": 5407698
+    "file": "tallkeep-server-0.26.106.tgz",
+    "sha256": "c8744a8b31f6c22621b168ba476fd1befbc2a0a065304516490425026e83a020",
+    "size": 5413632
   },
   "signed": true
 }
