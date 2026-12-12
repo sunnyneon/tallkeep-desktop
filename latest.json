@@ -1,31 +1,31 @@
 {
-  "version": "0.26.110",
-  "file": "Tallkeep-Setup-0.26.110.exe",
-  "sha256": "e89627a9cfd5a67bed23fe54473a678c48f08d77e02c0ad6218f2899bae8a7df",
-  "size": 124376616,
-  "notes": "Phone: your open pages show as chips under the top bar (tap to switch, x to close), and More has Reload the page. Also fixes merging customers from inFlow.",
-  "date": "2026-12-12T23:11:55.823Z",
+  "version": "0.26.111",
+  "file": "Tallkeep-Setup-0.26.111.exe",
+  "sha256": "1ab055142f752f1981c556deded9e5835fa0e9c85fa3d0bba05cb4f9b9d47b86",
+  "size": 124388048,
+  "notes": "Phone: Snap a receipt opens the camera, quick jobs first on Home, Call/Text/Email on customers and vendors. Products: Make a barcode and Print a label; Barcode Labels can pick everything at one place.",
+  "date": "2026-12-12T23:31:26.837Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.110.exe.part0",
+      "name": "Tallkeep-Setup-0.26.111.exe.part0",
       "size": 47185920,
-      "sha256": "1236cc20e4790e2d5b69a4da034d0c8b5bbf7afc2f3b4e112cf31cb094dd1c01"
+      "sha256": "688d3f657b955044081b310c1e216e5e2a628696566033d4314fc4257b3ed563"
     },
     {
-      "name": "Tallkeep-Setup-0.26.110.exe.part1",
+      "name": "Tallkeep-Setup-0.26.111.exe.part1",
       "size": 47185920,
-      "sha256": "cca65c9d61b0e1f09b713db98ce48b7c6666b0898310dac893781d60914ee81f"
+      "sha256": "cbdec76a9243c0b0890e5e2526c951290d65270a8c8a61b6dcf01b00beed3ab8"
     },
     {
-      "name": "Tallkeep-Setup-0.26.110.exe.part2",
-      "size": 30004776,
-      "sha256": "fdeddfe5c7abe81f0fa5ae93c893bcdd3211829232e0c8af9bf67522b29a7583"
+      "name": "Tallkeep-Setup-0.26.111.exe.part2",
+      "size": 30016208,
+      "sha256": "3273290ff92dcd5c9e093668ff1629b7500b644367fa0dcc40023a3d74e4e8ae"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.110.tgz",
-    "sha256": "f7840f306b2161dc82cf7be83b2f2cc2a552ce86bc2f8bcb095f7036def891b1",
-    "size": 5426919
+    "file": "tallkeep-server-0.26.111.tgz",
+    "sha256": "946844c228d723271e93e351c3b876bbfec10063ed41cd4a3272444d16b6244b",
+    "size": 5426961
   },
   "signed": true
 }
