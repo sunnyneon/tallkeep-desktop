@@ -1,0 +1,30 @@
+{
+  "version": "0.26.106",
+  "file": "Tallkeep-Setup-0.26.106.exe",
+  "sha256": "dc3b2aef2274c0c25c3a9a5a9bf8dcf91273f8735c1389a6f883b68ad4d91b33",
+  "size": 124355688,
+  "notes": "Registers: a Dates pick (All dates, This year, Last year, This month, Last month), and a 'Show all dates' link when lines are outside the dates picked.",
+  "date": "2026-12-12T20:00:41.449Z",
+  "parts": [
+    {
+      "name": "Tallkeep-Setup-0.26.106.exe.part0",
+      "size": 47185920,
+      "sha256": "67fa9f4594a4fbd283507d694f53f2e939ebf1b50f399ec800275eef24f8c656"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.106.exe.part1",
+      "size": 47185920,
+      "sha256": "da8fa73aedf6b981277a5e09933629891f03a67b7c3e756ea5f37c54c70abf1c"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.106.exe.part2",
+      "size": 29983848,
+      "sha256": "4796e4e4135b8058af819ef44a1043df7781cd67e28e0f69b6dcf870bd4de273"
+    }
+  ],
+  "server": {
+    "file": "tallkeep-server-0.26.106.tgz",
+    "sha256": "c8744a8b31f6c22621b168ba476fd1befbc2a0a065304516490425026e83a020",
+    "size": 5413632
+  }
+}
