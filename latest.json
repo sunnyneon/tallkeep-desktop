@@ -1,31 +1,31 @@
 {
-  "version": "0.26.108",
-  "file": "Tallkeep-Setup-0.26.108.exe",
-  "sha256": "4abe10a0f80ba861ba477ca33c5d1f5983a267978056aa5c68dca522432b1c34",
-  "size": 124371664,
-  "notes": "Merge two customers that are the same, delete a cancelled invoice for good, and delete a customer with nothing in it (admins).",
-  "date": "2026-12-12T21:19:27.029Z",
+  "version": "0.26.109",
+  "file": "Tallkeep-Setup-0.26.109.exe",
+  "sha256": "66e7b9b081da070a733095a5287ee07ae033e524d569ad8be85b7d5a1c7c2c55",
+  "size": 124370032,
+  "notes": "Fixes merging customers that came from inFlow (customers_inflow_id_key).",
+  "date": "2026-12-12T23:04:14.194Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.108.exe.part0",
+      "name": "Tallkeep-Setup-0.26.109.exe.part0",
       "size": 47185920,
-      "sha256": "b17077380d9c536b201b57447abdb4c2f07f5f0d77efbfc3b268ff22f2bec0da"
+      "sha256": "d030a79dd6d321c6c6fbaab9cd78c2a30b6c989849657208e8901970a8898970"
     },
     {
-      "name": "Tallkeep-Setup-0.26.108.exe.part1",
+      "name": "Tallkeep-Setup-0.26.109.exe.part1",
       "size": 47185920,
-      "sha256": "d4b3d7d9390a689f552f4baa8139d15cc836f445f58388fccc87fa6d35910066"
+      "sha256": "33255eea7a60ed55d55b76fd6e3da7d6fbe007716a4b899be3453e9ff975968a"
     },
     {
-      "name": "Tallkeep-Setup-0.26.108.exe.part2",
-      "size": 29999824,
-      "sha256": "335dd0e5951c2c00e5ff54e3de2acd77bcc3ff79df093bb82ca546a4572a199d"
+      "name": "Tallkeep-Setup-0.26.109.exe.part2",
+      "size": 29998192,
+      "sha256": "735880e07052370ef25dc151365c5d22eca5d99f9f077b4589c0ff549452a159"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.108.tgz",
-    "sha256": "efc56ca4adc5e9dcef475526f0989ff592d7326e2af9691aad4919260464db35",
-    "size": 5421709
+    "file": "tallkeep-server-0.26.109.tgz",
+    "sha256": "fa8663a088619b82cd9bc6594fce0c02a14ab811915f13a0af8e950d7791c736",
+    "size": 5420726
   },
   "signed": true
 }
