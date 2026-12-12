@@ -1,31 +1,31 @@
 {
-  "version": "0.26.107",
-  "file": "Tallkeep-Setup-0.26.107.exe",
-  "sha256": "f2330b6789f67f8114cdf08d1a4075eaa87f87cdb1174c6d8d1b3cf2e4d960c2",
-  "size": 124362376,
-  "notes": "Stock counts can move to their own Inventory Adjustments account (Chart of Accounts shows a yellow box when they go to an account like Direct Labor). Income and expense accounts show this year's totals.",
-  "date": "2026-12-12T20:20:53.194Z",
+  "version": "0.26.108",
+  "file": "Tallkeep-Setup-0.26.108.exe",
+  "sha256": "4abe10a0f80ba861ba477ca33c5d1f5983a267978056aa5c68dca522432b1c34",
+  "size": 124371664,
+  "notes": "Merge two customers that are the same, delete a cancelled invoice for good, and delete a customer with nothing in it (admins).",
+  "date": "2026-12-12T21:19:27.029Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.107.exe.part0",
+      "name": "Tallkeep-Setup-0.26.108.exe.part0",
       "size": 47185920,
-      "sha256": "2c11a71844a8e8f0057d2b420271d48db4c6a7943afba7e26c44cb07f242fc52"
+      "sha256": "b17077380d9c536b201b57447abdb4c2f07f5f0d77efbfc3b268ff22f2bec0da"
     },
     {
-      "name": "Tallkeep-Setup-0.26.107.exe.part1",
+      "name": "Tallkeep-Setup-0.26.108.exe.part1",
       "size": 47185920,
-      "sha256": "647a9e852635e3c26b3194a3200f1c48581c61b388517eacef00ccebf0d046b1"
+      "sha256": "d4b3d7d9390a689f552f4baa8139d15cc836f445f58388fccc87fa6d35910066"
     },
     {
-      "name": "Tallkeep-Setup-0.26.107.exe.part2",
-      "size": 29990536,
-      "sha256": "9bd3f9f4c7ad979a7c5dc3f4891e874314980d63b712726c22f106b0783e80b5"
+      "name": "Tallkeep-Setup-0.26.108.exe.part2",
+      "size": 29999824,
+      "sha256": "335dd0e5951c2c00e5ff54e3de2acd77bcc3ff79df093bb82ca546a4572a199d"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.107.tgz",
-    "sha256": "ac38b221d6686bc91ab2410fe6b037db6bc2e427c413b0f149a39942ba57a703",
-    "size": 5412828
+    "file": "tallkeep-server-0.26.108.tgz",
+    "sha256": "efc56ca4adc5e9dcef475526f0989ff592d7326e2af9691aad4919260464db35",
+    "size": 5421709
   },
   "signed": true
 }
