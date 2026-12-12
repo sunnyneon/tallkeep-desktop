@@ -1,31 +1,31 @@
 {
-  "version": "0.26.106",
-  "file": "Tallkeep-Setup-0.26.106.exe",
-  "sha256": "653ba21b55c5ffb3298ee053ba05df65e0870eac2456872d4472b5b14089fecf",
-  "size": 124371312,
-  "notes": "Registers: a Dates pick (All dates, This year, Last year, This month, Last month), and a 'Show all dates' link when lines are outside the dates picked.",
-  "date": "2026-12-12T20:02:18.971Z",
+  "version": "0.26.107",
+  "file": "Tallkeep-Setup-0.26.107.exe",
+  "sha256": "f2330b6789f67f8114cdf08d1a4075eaa87f87cdb1174c6d8d1b3cf2e4d960c2",
+  "size": 124362376,
+  "notes": "Stock counts can move to their own Inventory Adjustments account (Chart of Accounts shows a yellow box when they go to an account like Direct Labor). Income and expense accounts show this year's totals.",
+  "date": "2026-12-12T20:20:53.194Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.106.exe.part0",
+      "name": "Tallkeep-Setup-0.26.107.exe.part0",
       "size": 47185920,
-      "sha256": "e4b0bb6920b6111eafea9d2b9d7e7f2b8fca5c4cb0c401e06c2bc6e569ec88b2"
+      "sha256": "2c11a71844a8e8f0057d2b420271d48db4c6a7943afba7e26c44cb07f242fc52"
     },
     {
-      "name": "Tallkeep-Setup-0.26.106.exe.part1",
+      "name": "Tallkeep-Setup-0.26.107.exe.part1",
       "size": 47185920,
-      "sha256": "da8fa73aedf6b981277a5e09933629891f03a67b7c3e756ea5f37c54c70abf1c"
+      "sha256": "647a9e852635e3c26b3194a3200f1c48581c61b388517eacef00ccebf0d046b1"
     },
     {
-      "name": "Tallkeep-Setup-0.26.106.exe.part2",
-      "size": 29999472,
-      "sha256": "3e22598e7fa9ee6887a90de8d0576f607a71f9b0b9a7f003ee0c445ffa44e910"
+      "name": "Tallkeep-Setup-0.26.107.exe.part2",
+      "size": 29990536,
+      "sha256": "9bd3f9f4c7ad979a7c5dc3f4891e874314980d63b712726c22f106b0783e80b5"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.106.tgz",
-    "sha256": "c8744a8b31f6c22621b168ba476fd1befbc2a0a065304516490425026e83a020",
-    "size": 5413632
+    "file": "tallkeep-server-0.26.107.tgz",
+    "sha256": "ac38b221d6686bc91ab2410fe6b037db6bc2e427c413b0f149a39942ba57a703",
+    "size": 5412828
   },
   "signed": true
 }
