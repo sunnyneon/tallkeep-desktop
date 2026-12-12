@@ -1,0 +1,30 @@
+{
+  "version": "0.26.110",
+  "file": "Tallkeep-Setup-0.26.110.exe",
+  "sha256": "998134dc5fefbb4adab8bf748d653120df006843716f27680055dac7f908dd5d",
+  "size": 124360992,
+  "notes": "Phone: your open pages show as chips under the top bar (tap to switch, x to close), and More has Reload the page. Also fixes merging customers from inFlow.",
+  "date": "2026-12-12T23:10:34.949Z",
+  "parts": [
+    {
+      "name": "Tallkeep-Setup-0.26.110.exe.part0",
+      "size": 47185920,
+      "sha256": "a19791dba6607d6e1c37d814e0a3fbf9b96d2c8c64747ad13f57038d21aa8262"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.110.exe.part1",
+      "size": 47185920,
+      "sha256": "cca65c9d61b0e1f09b713db98ce48b7c6666b0898310dac893781d60914ee81f"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.110.exe.part2",
+      "size": 29989152,
+      "sha256": "ebb0b642951b525a18778e7c7273f8b6b379d7e959b10ca1521166542721e09a"
+    }
+  ],
+  "server": {
+    "file": "tallkeep-server-0.26.110.tgz",
+    "sha256": "f7840f306b2161dc82cf7be83b2f2cc2a552ce86bc2f8bcb095f7036def891b1",
+    "size": 5426919
+  }
+}
