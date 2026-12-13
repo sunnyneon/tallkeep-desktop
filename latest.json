@@ -1,31 +1,31 @@
 {
-  "version": "0.26.112",
-  "file": "Tallkeep-Setup-0.26.112.exe",
-  "sha256": "29b0f1936f0d36717f27fb4eb606ddc75ca7e36da1057118187b44c6ece31a7f",
-  "size": 124389568,
-  "notes": "Phone top bar: just the logo's bars and a Scan icon, so the company name has room.",
-  "date": "2026-12-13T00:18:11.178Z",
+  "version": "0.26.113",
+  "file": "Tallkeep-Setup-0.26.113.exe",
+  "sha256": "9ce776b7286301760be3e04a0f6c88e85afc70271df21f93b85d599994d5b95e",
+  "size": 124364672,
+  "notes": "Phone: tap the logo to go Home; Home cards, workflows and quick jobs fit a phone better.",
+  "date": "2026-12-13T00:47:58.593Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.112.exe.part0",
+      "name": "Tallkeep-Setup-0.26.113.exe.part0",
       "size": 47185920,
-      "sha256": "44567dd4c5ce4a5b532f2137c7465ca1149ed84915d44b613a89392e4bc0c2fd"
+      "sha256": "72cabb91b98dc22e431651e971a837b0bdcdb66a693d6222b6cf827b64992d30"
     },
     {
-      "name": "Tallkeep-Setup-0.26.112.exe.part1",
+      "name": "Tallkeep-Setup-0.26.113.exe.part1",
       "size": 47185920,
-      "sha256": "75c947adb4abd5846c26ad94005bab95bd1bff7136b28b31c0a92a0fa2bd523e"
+      "sha256": "bb4e25bb7dd906feed117390d6884100c8f78af9397b1d1630810d82ab591e23"
     },
     {
-      "name": "Tallkeep-Setup-0.26.112.exe.part2",
-      "size": 30017728,
-      "sha256": "f71b6678f9b58ca7ee5270967002907d2888095a93dec04d6700c1ed39689c1d"
+      "name": "Tallkeep-Setup-0.26.113.exe.part2",
+      "size": 29992832,
+      "sha256": "9b8758ef7f6e38b37694df53795115265ed9d0e21f0dd5e82cbe379c90009822"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.112.tgz",
-    "sha256": "6cad17aa7410b0a9041bf115f5357fc4e2c18ed4b14775ba7505a33174f64ecd",
-    "size": 5425590
+    "file": "tallkeep-server-0.26.113.tgz",
+    "sha256": "7234e6329b5137fe67c5f33c360426601ccdb8536f0c7708a2e8965194229b0d",
+    "size": 5432051
   },
   "signed": true
 }
