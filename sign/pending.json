@@ -1,0 +1,30 @@
+{
+  "version": "0.26.112",
+  "file": "Tallkeep-Setup-0.26.112.exe",
+  "sha256": "00a2aca71fbc4d1e8be6775a4a3768d2691d1e5d2ca5951089f6f36d07c53244",
+  "size": 124373937,
+  "notes": "Phone top bar: just the logo's bars and a Scan icon, so the company name has room.",
+  "date": "2026-12-13T00:16:40.650Z",
+  "parts": [
+    {
+      "name": "Tallkeep-Setup-0.26.112.exe.part0",
+      "size": 47185920,
+      "sha256": "2070795bace46e9602e524672a899b44ccf1d535af63dd8c845864e93bbc219c"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.112.exe.part1",
+      "size": 47185920,
+      "sha256": "75c947adb4abd5846c26ad94005bab95bd1bff7136b28b31c0a92a0fa2bd523e"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.112.exe.part2",
+      "size": 30002097,
+      "sha256": "790e119f338bc3d4e521f45554d4c99142fe6ed9dd4e454cb448b30ad88941de"
+    }
+  ],
+  "server": {
+    "file": "tallkeep-server-0.26.112.tgz",
+    "sha256": "6cad17aa7410b0a9041bf115f5357fc4e2c18ed4b14775ba7505a33174f64ecd",
+    "size": 5425590
+  }
+}
