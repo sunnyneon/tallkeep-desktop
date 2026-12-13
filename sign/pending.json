@@ -1,0 +1,30 @@
+{
+  "version": "0.26.113",
+  "file": "Tallkeep-Setup-0.26.113.exe",
+  "sha256": "a6edcba648f06c4074e7fa5d2253359476880559875abae99354c4d95f971fb3",
+  "size": 124349046,
+  "notes": "Phone: tap the logo to go Home; Home cards, workflows and quick jobs fit a phone better.",
+  "date": "2026-12-13T00:46:17.348Z",
+  "parts": [
+    {
+      "name": "Tallkeep-Setup-0.26.113.exe.part0",
+      "size": 47185920,
+      "sha256": "de778d95b19877b721e3690050f8d6480718fa9d91802f0ab6629b589067acd7"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.113.exe.part1",
+      "size": 47185920,
+      "sha256": "bb4e25bb7dd906feed117390d6884100c8f78af9397b1d1630810d82ab591e23"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.113.exe.part2",
+      "size": 29977206,
+      "sha256": "eaef671870902ae2cb06432e9cf3eb3792c231f7c36a5b81971b64b57e689432"
+    }
+  ],
+  "server": {
+    "file": "tallkeep-server-0.26.113.tgz",
+    "sha256": "7234e6329b5137fe67c5f33c360426601ccdb8536f0c7708a2e8965194229b0d",
+    "size": 5432051
+  }
+}
