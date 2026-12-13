@@ -1,31 +1,31 @@
 {
-  "version": "0.26.114",
-  "file": "Tallkeep-Setup-0.26.114.exe",
-  "sha256": "ec31300a0e06900e64060155a0781fb6ca6c5df7313aed04d9f5d1e773731cc1",
-  "size": 124395640,
-  "notes": "New Shoebox drop area: the box of papers, Drop files here or Choose files / Take a photo, and what can go in.",
-  "date": "2026-12-13T01:13:09.863Z",
+  "version": "0.26.115",
+  "file": "Tallkeep-Setup-0.26.115.exe",
+  "sha256": "6fca468bacbd9ca604a11a91cd1888925de5e5bfae29d49eb50c01d4b4a5a91b",
+  "size": 124377904,
+  "notes": "Customers and Vendors: Download list gives the ones shown as a spreadsheet (CSV), with sales totals for customers.",
+  "date": "2026-12-13T19:37:30.000Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.114.exe.part0",
+      "name": "Tallkeep-Setup-0.26.115.exe.part0",
       "size": 47185920,
-      "sha256": "51a479f078538c11b5df6fcaf3cc1ffc748a95dd3f6815bc7bb9c82fded45ff1"
+      "sha256": "1aab2e4897c680cf49a64556ff4e6065bc0698d48b26084b3aef99cafd4aa93d"
     },
     {
-      "name": "Tallkeep-Setup-0.26.114.exe.part1",
+      "name": "Tallkeep-Setup-0.26.115.exe.part1",
       "size": 47185920,
-      "sha256": "f0ecac04f810b5b7b690238fe89afb58360cffabf7ec4a738f77e588343fb63d"
+      "sha256": "b7f15fdb7722efeca955c69a3dd29729ccf983a21d2d9fa776f2fcd4d4e2b335"
     },
     {
-      "name": "Tallkeep-Setup-0.26.114.exe.part2",
-      "size": 30023800,
-      "sha256": "2627435dcba9df5c4bc374281d382955cd377ce84dd9f81bb6deb23103239de0"
+      "name": "Tallkeep-Setup-0.26.115.exe.part2",
+      "size": 30006064,
+      "sha256": "badd3ec74135892002b98279e4f528c80dcdbc3855f0ca4c11fd3600f6d2765e"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.114.tgz",
-    "sha256": "1e3d61398db1bd86aad7167450a8f3929fe6ca993b1695260b46025938477402",
-    "size": 5444311
+    "file": "tallkeep-server-0.26.115.tgz",
+    "sha256": "9059cb8fba3dd2b3f49222fd2e8389322ff3630ee1e82c06c63ea1303d68d46e",
+    "size": 5443284
   },
   "signed": true
 }
