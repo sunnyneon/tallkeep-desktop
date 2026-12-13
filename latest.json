@@ -1,31 +1,31 @@
 {
-  "version": "0.26.115",
-  "file": "Tallkeep-Setup-0.26.115.exe",
-  "sha256": "6fca468bacbd9ca604a11a91cd1888925de5e5bfae29d49eb50c01d4b4a5a91b",
-  "size": 124377904,
-  "notes": "Customers and Vendors: Download list gives the ones shown as a spreadsheet (CSV), with sales totals for customers.",
-  "date": "2026-12-13T19:37:30.000Z",
+  "version": "0.26.116",
+  "file": "Tallkeep-Setup-0.26.116.exe",
+  "sha256": "ec5d9a859a967044bb84b160f2554cf406a9321aecd4719bfb3e91fe670e445d",
+  "size": 124388824,
+  "notes": "Update the server now: the card shows it's updating, and the page reloads by itself once the new version is running.",
+  "date": "2026-12-13T19:51:09.997Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.115.exe.part0",
+      "name": "Tallkeep-Setup-0.26.116.exe.part0",
       "size": 47185920,
-      "sha256": "1aab2e4897c680cf49a64556ff4e6065bc0698d48b26084b3aef99cafd4aa93d"
+      "sha256": "5df857675cc49867d5dda45813a04cb9aa7a361532fad2b520d9fdc5a70f3453"
     },
     {
-      "name": "Tallkeep-Setup-0.26.115.exe.part1",
+      "name": "Tallkeep-Setup-0.26.116.exe.part1",
       "size": 47185920,
-      "sha256": "b7f15fdb7722efeca955c69a3dd29729ccf983a21d2d9fa776f2fcd4d4e2b335"
+      "sha256": "315f36a3834f0a5b1cc3393b23a673b9f0bdd9df784c6e8e60f9713f4068f187"
     },
     {
-      "name": "Tallkeep-Setup-0.26.115.exe.part2",
-      "size": 30006064,
-      "sha256": "badd3ec74135892002b98279e4f528c80dcdbc3855f0ca4c11fd3600f6d2765e"
+      "name": "Tallkeep-Setup-0.26.116.exe.part2",
+      "size": 30016984,
+      "sha256": "31f655873bf37daa105a4fcb3921bd2258c0991872e6c54adbfeed995c6c06ca"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.115.tgz",
-    "sha256": "9059cb8fba3dd2b3f49222fd2e8389322ff3630ee1e82c06c63ea1303d68d46e",
-    "size": 5443284
+    "file": "tallkeep-server-0.26.116.tgz",
+    "sha256": "e68e9a2fd75aa088f6143049945fbe719309a88b8cfe0e05e30f8cc1851cdcba",
+    "size": 5448627
   },
   "signed": true
 }
