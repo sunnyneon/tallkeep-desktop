@@ -1,31 +1,31 @@
 {
-  "version": "0.26.113",
-  "file": "Tallkeep-Setup-0.26.113.exe",
-  "sha256": "9ce776b7286301760be3e04a0f6c88e85afc70271df21f93b85d599994d5b95e",
-  "size": 124364672,
-  "notes": "Phone: tap the logo to go Home; Home cards, workflows and quick jobs fit a phone better.",
-  "date": "2026-12-13T00:47:58.593Z",
+  "version": "0.26.114",
+  "file": "Tallkeep-Setup-0.26.114.exe",
+  "sha256": "ec31300a0e06900e64060155a0781fb6ca6c5df7313aed04d9f5d1e773731cc1",
+  "size": 124395640,
+  "notes": "New Shoebox drop area: the box of papers, Drop files here or Choose files / Take a photo, and what can go in.",
+  "date": "2026-12-13T01:13:09.863Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.113.exe.part0",
+      "name": "Tallkeep-Setup-0.26.114.exe.part0",
       "size": 47185920,
-      "sha256": "72cabb91b98dc22e431651e971a837b0bdcdb66a693d6222b6cf827b64992d30"
+      "sha256": "51a479f078538c11b5df6fcaf3cc1ffc748a95dd3f6815bc7bb9c82fded45ff1"
     },
     {
-      "name": "Tallkeep-Setup-0.26.113.exe.part1",
+      "name": "Tallkeep-Setup-0.26.114.exe.part1",
       "size": 47185920,
-      "sha256": "bb4e25bb7dd906feed117390d6884100c8f78af9397b1d1630810d82ab591e23"
+      "sha256": "f0ecac04f810b5b7b690238fe89afb58360cffabf7ec4a738f77e588343fb63d"
     },
     {
-      "name": "Tallkeep-Setup-0.26.113.exe.part2",
-      "size": 29992832,
-      "sha256": "9b8758ef7f6e38b37694df53795115265ed9d0e21f0dd5e82cbe379c90009822"
+      "name": "Tallkeep-Setup-0.26.114.exe.part2",
+      "size": 30023800,
+      "sha256": "2627435dcba9df5c4bc374281d382955cd377ce84dd9f81bb6deb23103239de0"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.113.tgz",
-    "sha256": "7234e6329b5137fe67c5f33c360426601ccdb8536f0c7708a2e8965194229b0d",
-    "size": 5432051
+    "file": "tallkeep-server-0.26.114.tgz",
+    "sha256": "1e3d61398db1bd86aad7167450a8f3929fe6ca993b1695260b46025938477402",
+    "size": 5444311
   },
   "signed": true
 }
