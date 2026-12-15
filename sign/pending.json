@@ -1,0 +1,30 @@
+{
+  "version": "0.26.117",
+  "file": "Tallkeep-Setup-0.26.117.exe",
+  "sha256": "7254e4d15a101a0169b477d5dd397de5cb885454231f57d994df9cfc5db4d303",
+  "size": 124375905,
+  "notes": "Barcode labels: Brother DK roll sizes, Labels as pictures for the Brother app on a phone, picked items shown alone.",
+  "date": "2026-12-15T23:15:28.798Z",
+  "parts": [
+    {
+      "name": "Tallkeep-Setup-0.26.117.exe.part0",
+      "size": 47185920,
+      "sha256": "82ade1a2b6034d75f47c3aaa785c5830188af6f57eb6cfdee5701928d114bfe6"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.117.exe.part1",
+      "size": 47185920,
+      "sha256": "24a35c4255168dd24627a8382892cbaffc81bb76da94083366d6a845043d5034"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.117.exe.part2",
+      "size": 30004065,
+      "sha256": "f8c65d7de75dd874a8fa7a6a10b703b40c91b25c40461ae9422e7a0aaf5f8192"
+    }
+  ],
+  "server": {
+    "file": "tallkeep-server-0.26.117.tgz",
+    "sha256": "132e6a2df754798a2f9ab551d50c4f6740a717dceed9fcdab55bf17c7b966d3c",
+    "size": 5449812
+  }
+}
