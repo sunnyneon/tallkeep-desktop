@@ -1,31 +1,31 @@
 {
-  "version": "0.26.118",
-  "file": "Tallkeep-Setup-0.26.118.exe",
-  "sha256": "ff76a3f534f8edbc200e0d6b9c945324986216e361cdbd1aea41ee097085c8f9",
-  "size": 124400728,
-  "notes": "Barcode labels: Print on the label printer sends labels straight to a Brother QL printer on the office network, from any phone.",
-  "date": "2026-12-16T00:11:40.415Z",
+  "version": "0.26.119",
+  "file": "Tallkeep-Setup-0.26.119.exe",
+  "sha256": "3bb5114dc877927a2408b4161b4ab921793efec322ae537bf48c63c77040e20b",
+  "size": 124401184,
+  "notes": "Label printer address: spaces from the phone keyboard are ignored.",
+  "date": "2026-12-16T00:33:01.817Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.118.exe.part0",
+      "name": "Tallkeep-Setup-0.26.119.exe.part0",
       "size": 47185920,
-      "sha256": "7f2b31e81f11d3cd59b914c1392ec093af71f5dcdb3debddc6d63b069a749479"
+      "sha256": "2938a353673f47c9a268a4c749a283da21ce36ba26c08b9c06c98daaca8b315b"
     },
     {
-      "name": "Tallkeep-Setup-0.26.118.exe.part1",
+      "name": "Tallkeep-Setup-0.26.119.exe.part1",
       "size": 47185920,
-      "sha256": "03799154f9a96a4933f969e5526a384d65d5edf381b3a6322175e7d0fe9a9c56"
+      "sha256": "0f82ceb0bbc925b4aa3607cc2721c4ac2a6182a6723dde73cd84f6af97649fdd"
     },
     {
-      "name": "Tallkeep-Setup-0.26.118.exe.part2",
-      "size": 30028888,
-      "sha256": "cbcc8a29989d5cb710e89d116ac8608dac6c11b321c622f5bcb08f076f10859b"
+      "name": "Tallkeep-Setup-0.26.119.exe.part2",
+      "size": 30029344,
+      "sha256": "2226c70c655ca0c7ad2141949b54a39638cca1c8a9704cc5041507f6c1afd87d"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.118.tgz",
-    "sha256": "8db309d9c3fc8981ead62d31a385fcb21fca54c72e661a208f8616d99358a431",
-    "size": 5453935
+    "file": "tallkeep-server-0.26.119.tgz",
+    "sha256": "49387a14e7c099f215a3cfd02baaaac47b4fb563aa40f91b7a45a107c234b4f8",
+    "size": 5454801
   },
   "signed": true
 }
