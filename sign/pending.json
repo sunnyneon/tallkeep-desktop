@@ -1,0 +1,30 @@
+{
+  "version": "0.26.120",
+  "file": "Tallkeep-Setup-0.26.120.exe",
+  "sha256": "b0079079158dd1730fe878d4ac52d9f0f226f7e547d00400e2d25df68a60773d",
+  "size": 124380747,
+  "notes": "Invoices and POs: each item's Options button sits at its top right on a phone. Save changes to the customer is readable in dark mode. The installer license says your data.",
+  "date": "2026-12-18T19:26:04.524Z",
+  "parts": [
+    {
+      "name": "Tallkeep-Setup-0.26.120.exe.part0",
+      "size": 47185920,
+      "sha256": "97e44281e4a6a0759eed029215ef1ea7e159c876346815b9201c9f46c0bcaeb2"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.120.exe.part1",
+      "size": 47185920,
+      "sha256": "15bcbb35a33e6396960155f6bb433f20e967c0ce33c5e3b6af0b90771c2024d1"
+    },
+    {
+      "name": "Tallkeep-Setup-0.26.120.exe.part2",
+      "size": 30008907,
+      "sha256": "b70f86e10830a7f98b5b973014036a1f952fd8d27243e17e20994a4a7576052a"
+    }
+  ],
+  "server": {
+    "file": "tallkeep-server-0.26.120.tgz",
+    "sha256": "609f5314e48682580dd5e80614b693acc03bf3f48b658044cc3599c8cf690c67",
+    "size": 5452091
+  }
+}
