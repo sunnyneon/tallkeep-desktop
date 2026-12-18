@@ -1,31 +1,31 @@
 {
-  "version": "0.26.119",
-  "file": "Tallkeep-Setup-0.26.119.exe",
-  "sha256": "3bb5114dc877927a2408b4161b4ab921793efec322ae537bf48c63c77040e20b",
-  "size": 124401184,
-  "notes": "Label printer address: spaces from the phone keyboard are ignored.",
-  "date": "2026-12-16T00:33:01.817Z",
+  "version": "0.26.120",
+  "file": "Tallkeep-Setup-0.26.120.exe",
+  "sha256": "6685a1d19758ff129888e1cb958058dcb8f944163554f7c107fadf1d74d0d4f5",
+  "size": 124396376,
+  "notes": "Invoices and POs: each item's Options button sits at its top right on a phone. Save changes to the customer is readable in dark mode. The installer license says your data.",
+  "date": "2026-12-18T19:27:51.654Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.119.exe.part0",
+      "name": "Tallkeep-Setup-0.26.120.exe.part0",
       "size": 47185920,
-      "sha256": "2938a353673f47c9a268a4c749a283da21ce36ba26c08b9c06c98daaca8b315b"
+      "sha256": "68a596da2e3b4dd69538040a57381e80c6c008bbe7980fe46377b194e6427c49"
     },
     {
-      "name": "Tallkeep-Setup-0.26.119.exe.part1",
+      "name": "Tallkeep-Setup-0.26.120.exe.part1",
       "size": 47185920,
-      "sha256": "0f82ceb0bbc925b4aa3607cc2721c4ac2a6182a6723dde73cd84f6af97649fdd"
+      "sha256": "15bcbb35a33e6396960155f6bb433f20e967c0ce33c5e3b6af0b90771c2024d1"
     },
     {
-      "name": "Tallkeep-Setup-0.26.119.exe.part2",
-      "size": 30029344,
-      "sha256": "2226c70c655ca0c7ad2141949b54a39638cca1c8a9704cc5041507f6c1afd87d"
+      "name": "Tallkeep-Setup-0.26.120.exe.part2",
+      "size": 30024536,
+      "sha256": "ea2d03c6675e9dd7152f0f106b49dbb6b201fec20d23d936bef5f363c0e59afa"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.119.tgz",
-    "sha256": "49387a14e7c099f215a3cfd02baaaac47b4fb563aa40f91b7a45a107c234b4f8",
-    "size": 5454801
+    "file": "tallkeep-server-0.26.120.tgz",
+    "sha256": "609f5314e48682580dd5e80614b693acc03bf3f48b658044cc3599c8cf690c67",
+    "size": 5452091
   },
   "signed": true
 }
