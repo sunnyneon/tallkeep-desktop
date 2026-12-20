@@ -1,31 +1,31 @@
 {
-  "version": "0.26.121",
-  "file": "Tallkeep-Setup-0.26.121.exe",
-  "sha256": "27401946551f50dd4a43612190d4e66591e0a2b9c8ea14bee8007dc54b7f5dc3",
-  "size": 124388888,
-  "notes": "Setup asks for the password twice, every password box has a Show button, and a forgotten password can be reset with the code from File → Reset a password.",
-  "date": "2026-12-20T21:21:04.541Z",
+  "version": "0.26.122",
+  "file": "Tallkeep-Setup-0.26.122.exe",
+  "sha256": "536949cbe6464b6323a41a08bb3b9d8c6ff87c0f40a9a90152b772b29b8eca62",
+  "size": 124377816,
+  "notes": "Updating no longer stops with 'Error opening file for writing' when Tallkeep is still open.",
+  "date": "2026-12-20T21:35:03.761Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.121.exe.part0",
+      "name": "Tallkeep-Setup-0.26.122.exe.part0",
       "size": 47185920,
-      "sha256": "419b1c01f04f1aff2e0bb1587f351e66a048f50c94447058266c9ffef8d92cc6"
+      "sha256": "7a6dde5f34dd6392d85a6a4dffcef11be8e939ba7d5258b541e6c68bd2504e49"
     },
     {
-      "name": "Tallkeep-Setup-0.26.121.exe.part1",
+      "name": "Tallkeep-Setup-0.26.122.exe.part1",
       "size": 47185920,
-      "sha256": "8d24e48d1ab1bd3e9f42db06c5af5cb911456bf1d52ed340929d50ce574312e5"
+      "sha256": "872f21f429a327abb902e50bf069349c867180cbd1f268f4964ca95a89494bfa"
     },
     {
-      "name": "Tallkeep-Setup-0.26.121.exe.part2",
-      "size": 30017048,
-      "sha256": "fa08b358b2bb5d810b5d66e9d64c2cca5f8690422973cb7f5686696d711f8058"
+      "name": "Tallkeep-Setup-0.26.122.exe.part2",
+      "size": 30005976,
+      "sha256": "994c4985d653ebd1f1f3f7c644461f363d16a2eac64b1f8b4e1c0547227f0e60"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.121.tgz",
-    "sha256": "01fdb316194ed882cb6802134cbc443be974c0a94a4c19e0ef6774c99a426fa8",
-    "size": 5453840
+    "file": "tallkeep-server-0.26.122.tgz",
+    "sha256": "b028c567c63dee9876ed64b09ef48001b18da5ff7517aa8a9b3ba90079b7a4ed",
+    "size": 5451864
   },
   "signed": true
 }
