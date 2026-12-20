@@ -1,31 +1,31 @@
 {
-  "version": "0.26.120",
-  "file": "Tallkeep-Setup-0.26.120.exe",
-  "sha256": "6685a1d19758ff129888e1cb958058dcb8f944163554f7c107fadf1d74d0d4f5",
-  "size": 124396376,
-  "notes": "Invoices and POs: each item's Options button sits at its top right on a phone. Save changes to the customer is readable in dark mode. The installer license says your data.",
-  "date": "2026-12-18T19:27:51.654Z",
+  "version": "0.26.121",
+  "file": "Tallkeep-Setup-0.26.121.exe",
+  "sha256": "27401946551f50dd4a43612190d4e66591e0a2b9c8ea14bee8007dc54b7f5dc3",
+  "size": 124388888,
+  "notes": "Setup asks for the password twice, every password box has a Show button, and a forgotten password can be reset with the code from File → Reset a password.",
+  "date": "2026-12-20T21:21:04.541Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.120.exe.part0",
+      "name": "Tallkeep-Setup-0.26.121.exe.part0",
       "size": 47185920,
-      "sha256": "68a596da2e3b4dd69538040a57381e80c6c008bbe7980fe46377b194e6427c49"
+      "sha256": "419b1c01f04f1aff2e0bb1587f351e66a048f50c94447058266c9ffef8d92cc6"
     },
     {
-      "name": "Tallkeep-Setup-0.26.120.exe.part1",
+      "name": "Tallkeep-Setup-0.26.121.exe.part1",
       "size": 47185920,
-      "sha256": "15bcbb35a33e6396960155f6bb433f20e967c0ce33c5e3b6af0b90771c2024d1"
+      "sha256": "8d24e48d1ab1bd3e9f42db06c5af5cb911456bf1d52ed340929d50ce574312e5"
     },
     {
-      "name": "Tallkeep-Setup-0.26.120.exe.part2",
-      "size": 30024536,
-      "sha256": "ea2d03c6675e9dd7152f0f106b49dbb6b201fec20d23d936bef5f363c0e59afa"
+      "name": "Tallkeep-Setup-0.26.121.exe.part2",
+      "size": 30017048,
+      "sha256": "fa08b358b2bb5d810b5d66e9d64c2cca5f8690422973cb7f5686696d711f8058"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.120.tgz",
-    "sha256": "609f5314e48682580dd5e80614b693acc03bf3f48b658044cc3599c8cf690c67",
-    "size": 5452091
+    "file": "tallkeep-server-0.26.121.tgz",
+    "sha256": "01fdb316194ed882cb6802134cbc443be974c0a94a4c19e0ef6774c99a426fa8",
+    "size": 5453840
   },
   "signed": true
 }
