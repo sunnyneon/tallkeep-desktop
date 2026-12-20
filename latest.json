@@ -1,31 +1,31 @@
 {
-  "version": "0.26.122",
-  "file": "Tallkeep-Setup-0.26.122.exe",
-  "sha256": "536949cbe6464b6323a41a08bb3b9d8c6ff87c0f40a9a90152b772b29b8eca62",
-  "size": 124377816,
-  "notes": "Updating no longer stops with 'Error opening file for writing' when Tallkeep is still open.",
-  "date": "2026-12-20T21:35:03.761Z",
+  "version": "0.26.123",
+  "file": "Tallkeep-Setup-0.26.123.exe",
+  "sha256": "eda2b43a4ca5435da9612f0efbb5ed9175494d8ac40c55e71fac869a3cff4910",
+  "size": 124381184,
+  "notes": "Reset a password: if the email isn't found, the page shows the logins on these books.",
+  "date": "2026-12-20T21:44:53.502Z",
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.122.exe.part0",
+      "name": "Tallkeep-Setup-0.26.123.exe.part0",
       "size": 47185920,
-      "sha256": "7a6dde5f34dd6392d85a6a4dffcef11be8e939ba7d5258b541e6c68bd2504e49"
+      "sha256": "ed1a9aed482e41325543e401114cf8cff22595294042145486652929a4a8e8ce"
     },
     {
-      "name": "Tallkeep-Setup-0.26.122.exe.part1",
+      "name": "Tallkeep-Setup-0.26.123.exe.part1",
       "size": 47185920,
-      "sha256": "872f21f429a327abb902e50bf069349c867180cbd1f268f4964ca95a89494bfa"
+      "sha256": "f88215a1aaae8257502c05e088731915b02cf8888ed141115a4eef01c4879985"
     },
     {
-      "name": "Tallkeep-Setup-0.26.122.exe.part2",
-      "size": 30005976,
-      "sha256": "994c4985d653ebd1f1f3f7c644461f363d16a2eac64b1f8b4e1c0547227f0e60"
+      "name": "Tallkeep-Setup-0.26.123.exe.part2",
+      "size": 30009344,
+      "sha256": "c1c11ea2fe0fddf9ab800cc7fb172937fcfab8fb8413ed3eea28c69d0bca788c"
     }
   ],
   "server": {
-    "file": "tallkeep-server-0.26.122.tgz",
-    "sha256": "b028c567c63dee9876ed64b09ef48001b18da5ff7517aa8a9b3ba90079b7a4ed",
-    "size": 5451864
+    "file": "tallkeep-server-0.26.123.tgz",
+    "sha256": "1dbbba930d6f890b63026e4d0dc61d257c0665dc16c62f57a2305c12172209e6",
+    "size": 5454448
   },
   "signed": true
 }
