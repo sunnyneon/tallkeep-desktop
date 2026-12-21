@@ -1,30 +1,30 @@
 {
-  "version": "0.26.124",
-  "file": "Tallkeep-Setup-0.26.124.exe",
-  "notes": "Windows: every program inside Tallkeep is now signed by Narland LLC, so Smart App Control lets it run. Clearer steps to reset a password, and Start over for a setup no one has signed in to.",
-  "date": "2026-12-21T00:20:43.733Z",
+  "version": "0.26.125",
+  "file": "Tallkeep-Setup-0.26.125.exe",
+  "notes": "New installs start with no sample footers, terms or logo. Quote follow-up summaries go only to your own company email.",
+  "date": "2026-12-21T01:16:09.093Z",
   "server": {
-    "file": "tallkeep-server-0.26.124.tgz",
-    "sha256": "4cf29c3782949c4694d2a3a3e0472ef76be90c1143fcab2e08499b857bfbe270",
-    "size": 5454737
+    "file": "tallkeep-server-0.26.125.tgz",
+    "sha256": "e4ec61c2405f4b6d86055af0fb43211aaeed54f82a0efe63936a9516a9186c9c",
+    "size": 5449134
   },
-  "sha256": "e4be4b0c5a3c6490f7447b4066e956b0377a06c31b3d984cd06a8e65df31ed89",
-  "size": 124611640,
+  "sha256": "feff99ed58970dfd3f8a1004353c5ad1248db46fa91f5887ec3fae7d4558b3f4",
+  "size": 124618296,
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.124.exe.part0",
+      "name": "Tallkeep-Setup-0.26.125.exe.part0",
       "size": 47185920,
-      "sha256": "7dc48d451756dbe8f67356fcd8f1e6e4e4799b4dabafe3c873e0385b3dd58434"
+      "sha256": "3ed051759b82c38378a49ec1ddbdb25b58c582a371901508fd7161bc4d0d7242"
     },
     {
-      "name": "Tallkeep-Setup-0.26.124.exe.part1",
+      "name": "Tallkeep-Setup-0.26.125.exe.part1",
       "size": 47185920,
-      "sha256": "a88696e82f65c94c279c33a435322c5172736237d25b4d111ffb11b1f155d894"
+      "sha256": "b914f661ef1924779bb4d7128470abf7dc94fb8a6a4e63a4b6263a0cadea1210"
     },
     {
-      "name": "Tallkeep-Setup-0.26.124.exe.part2",
-      "size": 30239800,
-      "sha256": "8634a72c177ada078bcab9414cd0e386773e3703d096de0f54a5e6bca1f38626"
+      "name": "Tallkeep-Setup-0.26.125.exe.part2",
+      "size": 30246456,
+      "sha256": "8f3ae80589eb3d1310ea40f6c1dc6fea0a1491970170247f737d9b843a76f41e"
     }
   ],
   "signed": true,
