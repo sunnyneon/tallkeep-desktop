@@ -1,0 +1,33 @@
+{
+  "version": "0.26.125",
+  "file": "Tallkeep-Setup-0.26.125.exe",
+  "notes": "New installs start with no sample footers, terms or logo. Quote follow-up summaries go only to your own company email.",
+  "date": "2026-12-21T01:07:09.241Z",
+  "server": {
+    "file": "tallkeep-server-0.26.125.tgz",
+    "sha256": "e4ec61c2405f4b6d86055af0fb43211aaeed54f82a0efe63936a9516a9186c9c",
+    "size": 5449134
+  },
+  "kit": {
+    "file": "tallkeep-kit-0.26.125.tar.xz",
+    "sha256": "e44d7907261d95f245e00670096c62eb602a65dea76c81a98b1c8ff2111249c3",
+    "size": 125651496,
+    "parts": [
+      {
+        "name": "tallkeep-kit-0.26.125.tar.xz.part0",
+        "size": 47185920,
+        "sha256": "df03703e208509d43a5c209e3bfcba95542e62fb415e9863cd14d59637f99bdb"
+      },
+      {
+        "name": "tallkeep-kit-0.26.125.tar.xz.part1",
+        "size": 47185920,
+        "sha256": "51f197cb1b983e850b6faf574fc50dc8c7953d92ec9bdfd802d7b99928a3bc04"
+      },
+      {
+        "name": "tallkeep-kit-0.26.125.tar.xz.part2",
+        "size": 31279656,
+        "sha256": "e3c8eac2ddb5fe115789046e3f4bbc1af39c2f8be61adc2c83246eb0f4eee122"
+      }
+    ]
+  }
+}
