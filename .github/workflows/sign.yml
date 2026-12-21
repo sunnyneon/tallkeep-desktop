@@ -1,7 +1,9 @@
-# Signs the Windows installer with Narland LLC's certificate (Azure Artifact Signing), then
-# publishes it: publish-release.sh uploads the unsigned parts and sign/pending.json; this joins
-# them, signs, checks the signature, splits again and writes latest.json, which is what Tallkeep
-# on office computers and the tallkeep.com download read.
+# Signs Tallkeep for Windows with Narland LLC's certificate (Azure Artifact Signing), then
+# publishes it. publish-release.sh uploads a kit (the Windows programs and the installer script)
+# and sign/pending.json. This signs every program inside (Tallkeep.exe, the database programs and
+# their DLLs: Smart App Control blocks unsigned ones), makes the installer, signs it, checks the
+# signatures, splits it into parts and writes latest.json, which is what Tallkeep on office
+# computers and the tallkeep.com download read.
 # Azure sign-in is by OIDC (federated credential for this repo's main branch): no stored secret.
 name: Sign the Windows installer
 on:
@@ -21,7 +23,7 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Join the installer
+      - name: Join the upload
         run: node .github/sign.mjs join
       - name: Sign in to Azure
         uses: azure/login@v2
@@ -29,7 +31,58 @@ jobs:
           client-id: 1f18a1d9-8f38-4ade-bac7-a6cf9e1f4a0e
           tenant-id: 532a99a7-b15a-4797-9c32-f6544ffac03e
           subscription-id: 906e7fc1-a68e-42ec-8529-1b043fd1fe93
-      - name: Sign
+      - name: List the programs inside that aren't signed
+        if: hashFiles('build/installer/tallkeep.nsi') != ''
+        shell: pwsh
+        run: |
+          $root = (Resolve-Path "build\electron\dist\win-unpacked").Path
+          $files = Get-ChildItem $root -Recurse -File -Include *.exe,*.dll,*.node |
+            Where-Object { (Get-AuthenticodeSignature $_.FullName).Status -ne 'Valid' }
+          $rel = $files | ForEach-Object { [IO.Path]::GetRelativePath((Split-Path $root), $_.FullName) }
+          Set-Content -Path "$root\..\sign-these.txt" -Value $rel -Encoding ascii
+          "$($files.Count) programs to sign:"; $rel
+      - name: Sign the programs inside
+        if: hashFiles('build/installer/tallkeep.nsi') != ''
+        uses: azure/artifact-signing-action@v2
+        with:
+          endpoint: https://eus.codesigning.azure.net/
+          signing-account-name: tallkeepsign
+          certificate-profile-name: tallkeep
+          files-catalog: ${{ github.workspace }}\build\electron\dist\sign-these.txt
+          file-digest: SHA256
+          timestamp-rfc3161: http://timestamp.acs.microsoft.com
+          timestamp-digest: SHA256
+          exclude-environment-credential: true
+          exclude-workload-identity-credential: true
+          exclude-managed-identity-credential: true
+          exclude-shared-token-cache-credential: true
+          exclude-visual-studio-credential: true
+          exclude-visual-studio-code-credential: true
+          exclude-azure-powershell-credential: true
+          exclude-azure-developer-cli-credential: true
+      - name: Check every program inside, then make the installer
+        if: hashFiles('build/installer/tallkeep.nsi') != ''
+        shell: pwsh
+        run: |
+          $root = "build\electron\dist\win-unpacked"
+          $bad = Get-ChildItem $root -Recurse -File -Include *.exe,*.dll,*.node |
+            Where-Object { (Get-AuthenticodeSignature $_.FullName).Status -ne 'Valid' }
+          if ($bad) { $bad.FullName; throw "These programs aren't signed." }
+          "Every program inside is signed."
+          $mk = (Get-Command makensis -ErrorAction SilentlyContinue).Source
+          if (-not $mk) { $mk = "${env:ProgramFiles(x86)}\NSIS\makensis.exe" }
+          if (-not (Test-Path $mk)) {
+            choco install nsis -y --no-progress | Out-Null
+            $mk = "${env:ProgramFiles(x86)}\NSIS\makensis.exe"
+          }
+          $v = node -p "require('./sign/pending.json').version"
+          $f = node -p "require('./sign/pending.json').file"
+          Push-Location build\installer
+          & $mk /V2 "/DVERSION=$v" tallkeep.nsi
+          if ($LASTEXITCODE -ne 0) { throw "makensis failed." }
+          Pop-Location
+          Move-Item "build\electron\dist\$f" "out\$f"
+      - name: Sign the installer
         uses: azure/artifact-signing-action@v2
         with:
           endpoint: https://eus.codesigning.azure.net/
