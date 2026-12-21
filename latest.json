@@ -1,31 +1,32 @@
 {
-  "version": "0.26.123",
-  "file": "Tallkeep-Setup-0.26.123.exe",
-  "sha256": "eda2b43a4ca5435da9612f0efbb5ed9175494d8ac40c55e71fac869a3cff4910",
-  "size": 124381184,
-  "notes": "Reset a password: if the email isn't found, the page shows the logins on these books.",
-  "date": "2026-12-20T21:44:53.502Z",
+  "version": "0.26.124",
+  "file": "Tallkeep-Setup-0.26.124.exe",
+  "notes": "Windows: every program inside Tallkeep is now signed by Narland LLC, so Smart App Control lets it run. Clearer steps to reset a password, and Start over for a setup no one has signed in to.",
+  "date": "2026-12-21T00:20:43.733Z",
+  "server": {
+    "file": "tallkeep-server-0.26.124.tgz",
+    "sha256": "4cf29c3782949c4694d2a3a3e0472ef76be90c1143fcab2e08499b857bfbe270",
+    "size": 5454737
+  },
+  "sha256": "e4be4b0c5a3c6490f7447b4066e956b0377a06c31b3d984cd06a8e65df31ed89",
+  "size": 124611640,
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.123.exe.part0",
+      "name": "Tallkeep-Setup-0.26.124.exe.part0",
       "size": 47185920,
-      "sha256": "ed1a9aed482e41325543e401114cf8cff22595294042145486652929a4a8e8ce"
+      "sha256": "7dc48d451756dbe8f67356fcd8f1e6e4e4799b4dabafe3c873e0385b3dd58434"
     },
     {
-      "name": "Tallkeep-Setup-0.26.123.exe.part1",
+      "name": "Tallkeep-Setup-0.26.124.exe.part1",
       "size": 47185920,
-      "sha256": "f88215a1aaae8257502c05e088731915b02cf8888ed141115a4eef01c4879985"
+      "sha256": "a88696e82f65c94c279c33a435322c5172736237d25b4d111ffb11b1f155d894"
     },
     {
-      "name": "Tallkeep-Setup-0.26.123.exe.part2",
-      "size": 30009344,
-      "sha256": "c1c11ea2fe0fddf9ab800cc7fb172937fcfab8fb8413ed3eea28c69d0bca788c"
+      "name": "Tallkeep-Setup-0.26.124.exe.part2",
+      "size": 30239800,
+      "sha256": "8634a72c177ada078bcab9414cd0e386773e3703d096de0f54a5e6bca1f38626"
     }
   ],
-  "server": {
-    "file": "tallkeep-server-0.26.123.tgz",
-    "sha256": "1dbbba930d6f890b63026e4d0dc61d257c0665dc16c62f57a2305c12172209e6",
-    "size": 5454448
-  },
-  "signed": true
+  "signed": true,
+  "signedInside": true
 }
