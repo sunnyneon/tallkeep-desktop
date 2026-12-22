@@ -1,0 +1,33 @@
+{
+  "version": "0.26.127",
+  "file": "Tallkeep-Setup-0.26.127.exe",
+  "notes": "QuickBooks import brings in your Class List (Options → Import & backups → QuickBooks, step 1).",
+  "date": "2026-12-22T21:11:12.585Z",
+  "server": {
+    "file": "tallkeep-server-0.26.127.tgz",
+    "sha256": "b6b25038e605c1ea9242691ce06a23ed2acb9a0d518cea1b70370f6e914bd5ca",
+    "size": 5505318
+  },
+  "kit": {
+    "file": "tallkeep-kit-0.26.127.tar.xz",
+    "sha256": "fadadfd6457b98868befe20a9d07206059bea86712cc6aeca7db267e6b1a1ce8",
+    "size": 125730988,
+    "parts": [
+      {
+        "name": "tallkeep-kit-0.26.127.tar.xz.part0",
+        "size": 47185920,
+        "sha256": "b5a5e51ad0ad372ee724e120651a317cce23d1cdd7d2ef7446fe791c05e8bcd1"
+      },
+      {
+        "name": "tallkeep-kit-0.26.127.tar.xz.part1",
+        "size": 47185920,
+        "sha256": "bd6ad9bbc5353509045dd7354b60431e6a0643b103080f55e2de527a758d2b61"
+      },
+      {
+        "name": "tallkeep-kit-0.26.127.tar.xz.part2",
+        "size": 31359148,
+        "sha256": "5de039a02d353426b791c362f4e1c435318eea9f3b71c7eac5919eb66cacb935"
+      }
+    ]
+  }
+}
