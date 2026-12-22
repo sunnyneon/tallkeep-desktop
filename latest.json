@@ -1,30 +1,30 @@
 {
-  "version": "0.26.126",
-  "file": "Tallkeep-Setup-0.26.126.exe",
-  "notes": "Classes, like QuickBooks: tag bills, checks, deposits, invoices, journal entries and bank lines with a job, property or department, then see Profit & Loss by class.",
-  "date": "2026-12-22T21:02:20.084Z",
+  "version": "0.26.127",
+  "file": "Tallkeep-Setup-0.26.127.exe",
+  "notes": "QuickBooks import brings in your Class List (Options → Import & backups → QuickBooks, step 1).",
+  "date": "2026-12-22T21:20:09.368Z",
   "server": {
-    "file": "tallkeep-server-0.26.126.tgz",
-    "sha256": "5ff7600b1abf412156188f25adb598c71b99ea1eb5951bbe6644e5e54bab4a02",
-    "size": 5506431
+    "file": "tallkeep-server-0.26.127.tgz",
+    "sha256": "b6b25038e605c1ea9242691ce06a23ed2acb9a0d518cea1b70370f6e914bd5ca",
+    "size": 5505318
   },
-  "sha256": "f3a75e9ecad00ae0aa1bad6ce419b0ad8ba10ce5f2f8d4bd72883d683bd7ec24",
-  "size": 124641336,
+  "sha256": "83591614ab45c58d9344c6f69f885c6b1030a7c3ad73d1d76c71096a0076e066",
+  "size": 124641712,
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.126.exe.part0",
+      "name": "Tallkeep-Setup-0.26.127.exe.part0",
       "size": 47185920,
-      "sha256": "df6d686f72e4cf2e0ec90b0e2d9b444551d49baf526fadd2d5eee56bece1bbb8"
+      "sha256": "788844708e8c692dc6294cf60cc9567fca02c112f01b3c4c1dc5049ae6cedf43"
     },
     {
-      "name": "Tallkeep-Setup-0.26.126.exe.part1",
+      "name": "Tallkeep-Setup-0.26.127.exe.part1",
       "size": 47185920,
-      "sha256": "165d99a56eb5aefff728355d5c49f88c2a40592639e5217c6f18cc5e9749d913"
+      "sha256": "8c0533dcd80650a539cf8b2e99fedb038a6a463c8d33207c37cc853cbfe84fbc"
     },
     {
-      "name": "Tallkeep-Setup-0.26.126.exe.part2",
-      "size": 30269496,
-      "sha256": "e3877ccb54218e9c48f089e3e73bd2b94f2f01d868dc5d623ca3c2a9bbf05a71"
+      "name": "Tallkeep-Setup-0.26.127.exe.part2",
+      "size": 30269872,
+      "sha256": "fe3c0682911c61dbc0151f94b195cfb679276bd912560f5d939031bb31847594"
     }
   ],
   "signed": true,
