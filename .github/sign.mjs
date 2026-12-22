@@ -57,8 +57,14 @@ if (process.argv[2] === "join") {
     ...(kit ? { signedInside: true } : {}),
     date: new Date().toISOString(),
   };
+  // The Mac part (sign-mac.yml) stays as it is.
+  const old = fs.existsSync("latest.json") ? JSON.parse(fs.readFileSync("latest.json", "utf8")) : {};
+  if (old.mac) info.mac = old.mac;
   fs.writeFileSync("latest.json", JSON.stringify(info, null, 2) + "\n");
-  for (const d of ["sign", "out", "build"]) fs.rmSync(d, { recursive: true, force: true });
+  // A Mac signing waiting its turn keeps its sign/mac-pending.json.
+  fs.rmSync("sign/pending.json", { force: true });
+  if (fs.existsSync("sign") && !fs.readdirSync("sign").length) fs.rmSync("sign", { recursive: true });
+  for (const d of ["out", "build"]) fs.rmSync(d, { recursive: true, force: true });
   for (const d of fs.readdirSync(".")) if (/^v\d/.test(d) && d !== dir) fs.rmSync(d, { recursive: true, force: true });
   console.log(`Signed ${pending.file}: ${parts.length} parts, sha256 ${info.sha256}.`);
 } else throw new Error("Use: join | finish");

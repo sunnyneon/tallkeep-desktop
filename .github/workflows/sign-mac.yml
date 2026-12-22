@@ -1,0 +1,97 @@
+# Signs Tallkeep for Mac as Narland LLC (Developer ID Application), has Apple notarize it, and
+# publishes the .dmg. desktop/publish-mac.sh (in the source repo) uploads the kits (the app built on
+# GitHub's Macs, not signed yet) to mac/kit/ and sign/mac-pending.json. This signs every program
+# inside with the hardened runtime, makes the .dmg, signs it, sends it to Apple, staples Apple's
+# ticket to it, checks what a Mac will say (Gatekeeper), starts it, and adds it to latest.json
+# under "mac" (the Windows part stays as it is). The three secrets it reads:
+#   MAC_CERT_P12_BASE64   the certificate and its private key (.p12, base64)
+#   MAC_CERT_PASSWORD     the export password of that .p12
+#   APPLE_API_KEY_P8      the App Store Connect API key (AuthKey_4KX6T59965.p8)
+name: Sign the Mac app
+on:
+  push:
+    branches: [main]
+    paths: [sign/mac-pending.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+# One signing at a time (Windows too), so each publishes on top of the other.
+concurrency:
+  group: sign
+  cancel-in-progress: false
+jobs:
+  sign:
+    # GitHub's Apple-chip Macs are often too busy; signing works the same on an Intel Mac.
+    runs-on: macos-15-intel
+    timeout-minutes: 150
+    env:
+      APPLE_TEAM_ID: 72ZQCKU822
+      APPLE_API_KEY_ID: 4KX6T59965
+      APPLE_API_ISSUER: 472ff6ec-5d16-429b-90d8-1a17d6fc5c0e
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Join the upload
+        run: node .github/mac.mjs join
+      - name: Put the certificate in a keychain
+        env:
+          MAC_CERT_P12_BASE64: ${{ secrets.MAC_CERT_P12_BASE64 }}
+          MAC_CERT_PASSWORD: ${{ secrets.MAC_CERT_PASSWORD }}
+          APPLE_API_KEY_P8: ${{ secrets.APPLE_API_KEY_P8 }}
+        run: |
+          set -euo pipefail
+          if [ -z "${MAC_CERT_P12_BASE64:-}" ] || [ -z "${MAC_CERT_PASSWORD:-}" ] || [ -z "${APPLE_API_KEY_P8:-}" ]; then
+            echo "::error::A Mac signing secret is empty (MAC_CERT_P12_BASE64, MAC_CERT_PASSWORD, APPLE_API_KEY_P8)."; exit 1
+          fi
+          KEYCHAIN="$RUNNER_TEMP/tallkeep-signing.keychain-db"
+          KEYCHAIN_PASSWORD="$(openssl rand -hex 24)"
+          printf '%s' "$MAC_CERT_P12_BASE64" | tr -d '\r\n ' | base64 --decode > "$RUNNER_TEMP/cert.p12"
+          security create-keychain -p "$KEYCHAIN_PASSWORD" "$KEYCHAIN"
+          security set-keychain-settings -lut 21600 "$KEYCHAIN"
+          security unlock-keychain -p "$KEYCHAIN_PASSWORD" "$KEYCHAIN"
+          curl -fsSL https://www.apple.com/certificateauthority/DeveloperIDG2CA.cer -o "$RUNNER_TEMP/g2.cer"
+          security import "$RUNNER_TEMP/g2.cer" -k "$KEYCHAIN" -T /usr/bin/codesign || true
+          security import "$RUNNER_TEMP/cert.p12" -P "$MAC_CERT_PASSWORD" -f pkcs12 -k "$KEYCHAIN" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple: -s -k "$KEYCHAIN_PASSWORD" "$KEYCHAIN" > /dev/null
+          security list-keychains -d user -s "$KEYCHAIN" $(security list-keychains -d user | tr -d '"')
+          rm -f "$RUNNER_TEMP/cert.p12"
+          IDENTITY="$(security find-identity -v -p codesigning "$KEYCHAIN" | awk -F'"' '/Developer ID Application/{print $2; exit}')"
+          case "$IDENTITY" in
+            *"($APPLE_TEAM_ID)"*) ;;
+            *) echo "::error::No Developer ID Application certificate for team $APPLE_TEAM_ID: '$IDENTITY'"; exit 1 ;;
+          esac
+          KEY="$RUNNER_TEMP/AuthKey_$APPLE_API_KEY_ID.p8"
+          printf '%s\n' "$APPLE_API_KEY_P8" | tr -d '\r' > "$KEY"
+          chmod 600 "$KEY"
+          {
+            echo "KEYCHAIN=$KEYCHAIN"
+            echo "IDENTITY=$IDENTITY"
+            echo "APPLE_API_KEY_FILE=$KEY"
+          } >> "$GITHUB_ENV"
+          echo "Certificate: $IDENTITY"
+      - name: Sign, notarize and check each kind of Mac
+        run: |
+          set -euo pipefail
+          while read -r arch; do
+            [ -n "$arch" ] && bash .github/sign-mac.sh "$arch"
+          done < build/arches.txt
+      - name: Publish
+        run: |
+          set -euo pipefail
+          node .github/mac.mjs finish
+          git config user.name "Tallkeep signing"
+          git config user.email "noreply@tallkeep.com"
+          git add -A
+          git commit -qm "Tallkeep $(jq -r '[.mac[].version] | max' latest.json) for Mac (signed and notarized)"
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:main && exit 0
+            sleep 15
+            git pull -q --rebase origin main || true
+          done
+          exit 1
+      - name: Remove the keychain and key
+        if: always()
+        run: |
+          security delete-keychain "$RUNNER_TEMP/tallkeep-signing.keychain-db" || true
+          rm -f "$RUNNER_TEMP"/AuthKey_*.p8
