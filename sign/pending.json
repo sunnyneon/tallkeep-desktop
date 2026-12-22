@@ -1,0 +1,33 @@
+{
+  "version": "0.26.126",
+  "file": "Tallkeep-Setup-0.26.126.exe",
+  "notes": "Classes, like QuickBooks: tag bills, checks, deposits, invoices, journal entries and bank lines with a job, property or department, then see Profit & Loss by class.",
+  "date": "2026-12-22T20:52:20.585Z",
+  "server": {
+    "file": "tallkeep-server-0.26.126.tgz",
+    "sha256": "5ff7600b1abf412156188f25adb598c71b99ea1eb5951bbe6644e5e54bab4a02",
+    "size": 5506431
+  },
+  "kit": {
+    "file": "tallkeep-kit-0.26.126.tar.xz",
+    "sha256": "224efce6930eaaf376f273f690bf7e4bb226f687eb73594cfb29ecb22848c038",
+    "size": 125694316,
+    "parts": [
+      {
+        "name": "tallkeep-kit-0.26.126.tar.xz.part0",
+        "size": 47185920,
+        "sha256": "33bc0da4c38c3c1dc2b0582dcd89ae3348b1e6361fa9e4ea5d040726f0d641bc"
+      },
+      {
+        "name": "tallkeep-kit-0.26.126.tar.xz.part1",
+        "size": 47185920,
+        "sha256": "24c55d7da52d2d612a68a81113f11720954100f6b5e97c14c18b04d33013ede1"
+      },
+      {
+        "name": "tallkeep-kit-0.26.126.tar.xz.part2",
+        "size": 31322476,
+        "sha256": "fb9423f2bfa8d7ea456b780130573eee429d3fb2903306badf849d4a1557ff8d"
+      }
+    ]
+  }
+}
