@@ -1,10 +1,14 @@
 #!/usr/bin/env bash
-# Signs one Mac kit as Narland LLC, makes the .dmg, has Apple notarize it and staples the ticket.
-# Used by "Sign the Mac app" (sign-mac.yml):  bash .github/sign-mac.sh <arch>
+# Signs one kind of Mac's Tallkeep.app as Narland LLC, makes the .dmg, has Apple notarize it and
+# staples the ticket. Used by "Sign the Mac app" (sign-mac.yml), in two steps so Apple checks every
+# kind of Mac at the same time:
+#   bash .github/sign-mac.sh <arch> send    sign, make the .dmg, send it to Apple (out/notary-<arch>.id)
+#   bash .github/sign-mac.sh <arch> check   wait for Apple, staple, check what a Mac says, start it
 # Needs KEYCHAIN and IDENTITY (the workflow puts the certificate in a keychain first), and
 # APPLE_API_KEY_FILE, APPLE_API_KEY_ID, APPLE_API_ISSUER for notarization.
 set -euo pipefail
 ARCH="$1"
+STEP="${2:-send}"
 DIR="build/$ARCH"
 APP="$DIR/Tallkeep.app"
 ENT="$DIR/entitlements.mac.plist"
@@ -12,12 +16,14 @@ V="$(tr -d '\r\n ' < "$DIR/version.txt")"
 DMG="out/Tallkeep-$V-mac-$ARCH.dmg"
 mkdir -p out
 
+auth=(--key "$APPLE_API_KEY_FILE" --key-id "$APPLE_API_KEY_ID" --issuer "$APPLE_API_ISSUER")
 sign() {
   codesign --force --timestamp --options runtime --entitlements "$ENT" \
     --sign "$IDENTITY" --keychain "$KEYCHAIN" "$@"
 }
 deepest_first() { awk -F/ '{ print NF "\t" $0 }' | sort -rn | cut -f2-; }
 
+if [ "$STEP" = send ]; then
 echo "== Tallkeep $V ($ARCH): signing every program inside"
 # Programs and libraries (Electron's, PostgreSQL's, PostgREST), the deepest first.
 mach=()
@@ -56,24 +62,30 @@ rm -rf "$STAGE"
 codesign --force --timestamp --sign "$IDENTITY" --keychain "$KEYCHAIN" "$DMG"
 ls -la "$DMG"
 
-echo "== Apple's check (notarization)"
-auth=(--key "$APPLE_API_KEY_FILE" --key-id "$APPLE_API_KEY_ID" --issuer "$APPLE_API_ISSUER")
+echo "== Sending it to Apple (notarization)"
+xcrun notarytool submit "$DMG" "${auth[@]}" --output-format json > "out/notary-$ARCH.json"
+cat "out/notary-$ARCH.json"; echo
+jq -r '.id' "out/notary-$ARCH.json" > "out/notary-$ARCH.id"
+exit 0
+fi
+
+echo "== Apple's check (notarization) of Tallkeep $V ($ARCH)"
+id="$(cat "out/notary-$ARCH.id")"
 set +e
-xcrun notarytool submit "$DMG" "${auth[@]}" --wait --timeout 75m --output-format json > "out/notary-$ARCH.json"
+xcrun notarytool wait "$id" "${auth[@]}" --timeout 4h --output-format json > "out/notary-$ARCH.json"
 code=$?
 set -e
 cat "out/notary-$ARCH.json"; echo
 status="$(jq -r '.status // empty' "out/notary-$ARCH.json")"
-id="$(jq -r '.id // empty' "out/notary-$ARCH.json")"
-if [ -n "$id" ]; then xcrun notarytool log "$id" "${auth[@]}" "out/notary-log-$ARCH.json" || true; fi
+xcrun notarytool log "$id" "${auth[@]}" "out/notary-log-$ARCH.json" || true
 if [ "$status" != "Accepted" ]; then
   [ -f "out/notary-log-$ARCH.json" ] && cat "out/notary-log-$ARCH.json"
-  echo "::error::Apple didn't accept Tallkeep for Mac ($ARCH): ${status:-no answer} (exit $code, submission ${id:-none})."
+  echo "::error::Apple didn't accept Tallkeep for Mac ($ARCH): ${status:-no answer} (exit $code, submission $id)."
   exit 1
 fi
 # Warnings Apple found even though it accepted it.
 jq -r '.issues // [] | .[] | "\(.severity): \(.path): \(.message)"' "out/notary-log-$ARCH.json" 2>/dev/null || true
-rm -f "out/notary-$ARCH.json" "out/notary-log-$ARCH.json"
+rm -f "out/notary-$ARCH.json" "out/notary-log-$ARCH.json" "out/notary-$ARCH.id"
 xcrun stapler staple "$DMG"
 xcrun stapler validate "$DMG"
 
