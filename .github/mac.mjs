@@ -1,7 +1,8 @@
 // Used by the "Sign the Mac app" workflow (sign-mac.yml).
-//   node .github/mac.mjs join      joins each kit desktop/publish-mac.sh uploaded (mac/kit/) and
-//                                  unpacks it into build/<arch>/ (Tallkeep.app, entitlements,
-//                                  version). Prints the arches, one per line, to build/arches.txt.
+//   node .github/mac.mjs join      joins the kit desktop/publish-mac.sh uploaded (mac/kit/) and
+//                                  unpacks it into build/src/ (the app, server, Electron shell and
+//                                  mac-app.sh). Writes the kinds of Mac, one per line, to
+//                                  build/arches.txt.
 //   node .github/mac.mjs finish    splits each signed, notarized out/<file>.dmg into parts in
 //                                  mac/v<version>/, adds them to latest.json under "mac" (the
 //                                  Windows part of latest.json stays as it is) and removes the kits
@@ -18,26 +19,24 @@ const sha = (buf) => crypto.createHash("sha256").update(buf).digest("hex");
 const dmgName = (arch) => `Tallkeep-${V}-mac-${arch}.dmg`;
 
 if (process.argv[2] === "join") {
-  fs.mkdirSync("build", { recursive: true });
-  for (const kit of pending.kits) {
-    const all = Buffer.concat(kit.parts.map((p) => fs.readFileSync(path.join("mac", "kit", p.name))));
-    if (sha(all) !== kit.sha256) throw new Error(`The ${kit.arch} kit doesn't match mac-pending.json.`);
-    const dir = path.join("build", kit.arch);
-    fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join("build", kit.file), all);
-    execFileSync("tar", ["-xzf", path.join("build", kit.file), "-C", dir], { stdio: "inherit" });
-    fs.rmSync(path.join("build", kit.file));
-    const have = fs.readFileSync(path.join(dir, "version.txt"), "utf8").trim();
-    if (have !== V) throw new Error(`The ${kit.arch} kit is version ${have}, not ${V}.`);
-    console.log(`Unpacked the ${kit.arch} kit of Tallkeep ${V} into ${dir}.`);
-  }
-  fs.writeFileSync("build/arches.txt", pending.kits.map((k) => k.arch).join("\n") + "\n");
+  const { kit } = pending;
+  const all = Buffer.concat(kit.parts.map((p) => fs.readFileSync(path.join("mac", "kit", p.name))));
+  if (sha(all) !== kit.sha256) throw new Error("The kit doesn't match mac-pending.json.");
+  const src = path.join("build", "src");
+  fs.mkdirSync(src, { recursive: true });
+  fs.writeFileSync(path.join("build", kit.file), all);
+  execFileSync("tar", ["-xzf", path.join("build", kit.file), "-C", src], { stdio: "inherit" });
+  fs.rmSync(path.join("build", kit.file));
+  const have = fs.readFileSync(path.join(src, "server", "version.txt"), "utf8").trim();
+  if (have !== V) throw new Error(`The kit is version ${have}, not ${V}.`);
+  fs.writeFileSync("build/arches.txt", pending.arches.join("\n") + "\n");
+  console.log(`Unpacked the kit of Tallkeep ${V} into ${src} (for ${pending.arches.join(", ")}).`);
 } else if (process.argv[2] === "finish") {
   const latest = JSON.parse(fs.readFileSync("latest.json", "utf8"));
   const mac = { ...(latest.mac ?? {}) };
   const dir = path.join("mac", `v${V}`);
   fs.mkdirSync(dir, { recursive: true });
-  for (const { arch } of pending.kits) {
+  for (const arch of pending.arches) {
     const file = dmgName(arch);
     const dmg = fs.readFileSync(path.join("out", file));
     for (const f of fs.readdirSync(dir)) if (f.startsWith(`${file}.part`)) fs.rmSync(path.join(dir, f));

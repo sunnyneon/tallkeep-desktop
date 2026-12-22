@@ -1,9 +1,10 @@
-# Signs Tallkeep for Mac as Narland LLC (Developer ID Application), has Apple notarize it, and
-# publishes the .dmg. desktop/publish-mac.sh (in the source repo) uploads the kits (the app built on
-# GitHub's Macs, not signed yet) to mac/kit/ and sign/mac-pending.json. This signs every program
-# inside with the hardened runtime, makes the .dmg, signs it, sends it to Apple, staples Apple's
-# ticket to it, checks what a Mac will say (Gatekeeper), starts it, and adds it to latest.json
-# under "mac" (the Windows part stays as it is). The three secrets it reads:
+# Makes Tallkeep for Mac, signs it as Narland LLC (Developer ID Application), has Apple notarize it,
+# and publishes the .dmg. desktop/publish-mac.sh (in the source repo) uploads a kit (the desktop app
+# and server, the Electron shell and mac-app.sh) to mac/kit/ and sign/mac-pending.json. This makes
+# Tallkeep.app for each kind of Mac, signs every program inside with the hardened runtime, makes
+# the .dmg, signs it, sends it to Apple, staples Apple's ticket to it, checks what a Mac will say
+# (Gatekeeper), starts it (when the chip matches), and adds it to latest.json under "mac" (the
+# Windows part stays as it is). The three secrets it reads:
 #   MAC_CERT_P12_BASE64   the certificate and its private key (.p12, base64)
 #   MAC_CERT_PASSWORD     the export password of that .p12
 #   APPLE_API_KEY_P8      the App Store Connect API key (AuthKey_4KX6T59965.p8)
@@ -32,8 +33,22 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - name: Join the upload
         run: node .github/mac.mjs join
+      - name: Make Tallkeep.app for each kind of Mac
+        run: |
+          set -euo pipefail
+          while read -r arch; do
+            [ -n "$arch" ] || continue
+            bash build/src/mac-app.sh "$arch"
+            mkdir -p "build/$arch"
+            ditto "$(ls -d build/src/electron/dist/mac*/Tallkeep.app | head -1)" "build/$arch/Tallkeep.app"
+            cp build/src/electron/build/entitlements.mac.plist build/src/server/version.txt "build/$arch/"
+            rm -rf build/src/electron/dist
+          done < build/arches.txt
       - name: Put the certificate in a keychain
         env:
           MAC_CERT_P12_BASE64: ${{ secrets.MAC_CERT_P12_BASE64 }}
