@@ -1,0 +1,45 @@
+# Asks Apple how a notarization is going. The first check on a new developer account can take
+# hours, far longer than a workflow should wait. Put the submission id on the first line of
+# .github/mac-notary-check.txt and push; change any later line to ask again.
+name: Ask Apple about a Mac notarization
+on:
+  push:
+    branches: [mac-signing]
+    paths: [.github/mac-notary-check.txt]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  status:
+    runs-on: macos-15-intel
+    timeout-minutes: 10
+    env:
+      APPLE_API_KEY_ID: 4KX6T59965
+      APPLE_API_ISSUER: 472ff6ec-5d16-429b-90d8-1a17d6fc5c0e
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+          sparse-checkout-cone-mode: true
+      - name: Ask Apple
+        env:
+          APPLE_API_KEY_P8: ${{ secrets.APPLE_API_KEY_P8 }}
+        run: |
+          set -euo pipefail
+          ID="$(head -n 1 .github/mac-notary-check.txt | tr -d '\r\n ')"
+          KEY="$RUNNER_TEMP/AuthKey_$APPLE_API_KEY_ID.p8"
+          printf '%s\n' "$APPLE_API_KEY_P8" | tr -d '\r' > "$KEY"
+          chmod 600 "$KEY"
+          trap 'rm -f "$KEY"' EXIT
+          auth=(--key "$KEY" --key-id "$APPLE_API_KEY_ID" --issuer "$APPLE_API_ISSUER")
+          echo "== Submission $ID"
+          xcrun notarytool info "$ID" "${auth[@]}" --output-format json | tee info.json
+          echo
+          echo "== Everything sent so far"
+          xcrun notarytool history "${auth[@]}" || true
+          status="$(jq -r '.status // empty' info.json)"
+          echo "NOTARY_STATUS=$status"
+          if [ "$status" = "Invalid" ] || [ "$status" = "Rejected" ]; then
+            xcrun notarytool log "$ID" "${auth[@]}" || true
+            exit 1
+          fi
