@@ -1,30 +1,30 @@
 {
-  "version": "0.26.125",
-  "file": "Tallkeep-Setup-0.26.125.exe",
-  "notes": "New installs start with no sample footers, terms or logo. Quote follow-up summaries go only to your own company email.",
-  "date": "2026-12-21T01:16:09.093Z",
+  "version": "0.26.126",
+  "file": "Tallkeep-Setup-0.26.126.exe",
+  "notes": "Classes, like QuickBooks: tag bills, checks, deposits, invoices, journal entries and bank lines with a job, property or department, then see Profit & Loss by class.",
+  "date": "2026-12-22T21:02:20.084Z",
   "server": {
-    "file": "tallkeep-server-0.26.125.tgz",
-    "sha256": "e4ec61c2405f4b6d86055af0fb43211aaeed54f82a0efe63936a9516a9186c9c",
-    "size": 5449134
+    "file": "tallkeep-server-0.26.126.tgz",
+    "sha256": "5ff7600b1abf412156188f25adb598c71b99ea1eb5951bbe6644e5e54bab4a02",
+    "size": 5506431
   },
-  "sha256": "feff99ed58970dfd3f8a1004353c5ad1248db46fa91f5887ec3fae7d4558b3f4",
-  "size": 124618296,
+  "sha256": "f3a75e9ecad00ae0aa1bad6ce419b0ad8ba10ce5f2f8d4bd72883d683bd7ec24",
+  "size": 124641336,
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.125.exe.part0",
+      "name": "Tallkeep-Setup-0.26.126.exe.part0",
       "size": 47185920,
-      "sha256": "3ed051759b82c38378a49ec1ddbdb25b58c582a371901508fd7161bc4d0d7242"
+      "sha256": "df6d686f72e4cf2e0ec90b0e2d9b444551d49baf526fadd2d5eee56bece1bbb8"
     },
     {
-      "name": "Tallkeep-Setup-0.26.125.exe.part1",
+      "name": "Tallkeep-Setup-0.26.126.exe.part1",
       "size": 47185920,
-      "sha256": "b914f661ef1924779bb4d7128470abf7dc94fb8a6a4e63a4b6263a0cadea1210"
+      "sha256": "165d99a56eb5aefff728355d5c49f88c2a40592639e5217c6f18cc5e9749d913"
     },
     {
-      "name": "Tallkeep-Setup-0.26.125.exe.part2",
-      "size": 30246456,
-      "sha256": "8f3ae80589eb3d1310ea40f6c1dc6fea0a1491970170247f737d9b843a76f41e"
+      "name": "Tallkeep-Setup-0.26.126.exe.part2",
+      "size": 30269496,
+      "sha256": "e3877ccb54218e9c48f089e3e73bd2b94f2f01d868dc5d623ca3c2a9bbf05a71"
     }
   ],
   "signed": true,
