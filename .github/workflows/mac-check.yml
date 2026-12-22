@@ -17,7 +17,9 @@ concurrency:
   cancel-in-progress: true
 jobs:
   check:
-    runs-on: macos-latest
+    # GitHub's Apple-chip Macs were too busy to pick the job up; signing and notarizing work the
+    # same from an Intel Mac, whatever chip the program is for.
+    runs-on: macos-15-intel
     timeout-minutes: 25
     env:
       APPLE_TEAM_ID: 72ZQCKU822
