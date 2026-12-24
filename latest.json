@@ -1,30 +1,30 @@
 {
-  "version": "0.26.128",
-  "file": "Tallkeep-Setup-0.26.128.exe",
-  "notes": "Sales List shows each quote and invoice's project name under the customer; search by project.",
-  "date": "2026-12-24T16:32:30.317Z",
+  "version": "0.26.129",
+  "file": "Tallkeep-Setup-0.26.129.exe",
+  "notes": "Macs update themselves. Sample company uses made-up sales rep names. Options → People → Sales reps: rename, merge, and take QuickBooks codes off names.",
+  "date": "2026-12-24T16:52:27.102Z",
   "server": {
-    "file": "tallkeep-server-0.26.128.tgz",
-    "sha256": "70a9f9d4f31d57fab3a14951a3f783b8c714712a6a7ad99f29fb903773161b6d",
-    "size": 5508226
+    "file": "tallkeep-server-0.26.129.tgz",
+    "sha256": "d73060d586e57514a3a7999fd88acb522c90906c6eb76999a9e008d54b33927b",
+    "size": 5510251
   },
-  "sha256": "652fdff03d9f89f166f95dec35d0c0093489c6605ef9562a555941a7a525bbd7",
-  "size": 124644808,
+  "sha256": "32efc0c6b1da07ccd1a3a08a56526388c2338f0c04763eb5b6791dc8214d5454",
+  "size": 124646144,
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.128.exe.part0",
+      "name": "Tallkeep-Setup-0.26.129.exe.part0",
       "size": 47185920,
-      "sha256": "48a54eb4b430f3b3784facf1371e8c17cf433ab700eedf5a25476a46fcd93153"
+      "sha256": "4a81c84b840043b86c9f588f7f8885e0bdcf642054239642c952e41b4931f8ea"
     },
     {
-      "name": "Tallkeep-Setup-0.26.128.exe.part1",
+      "name": "Tallkeep-Setup-0.26.129.exe.part1",
       "size": 47185920,
-      "sha256": "757b5062764f494f9a04428de9d9318099f52e351ac2482d7c07d27add8f3ff6"
+      "sha256": "85c7aa5359555d1b1810cd1ad0179223fd936e357bc243f105a88f69a4b5a5e9"
     },
     {
-      "name": "Tallkeep-Setup-0.26.128.exe.part2",
-      "size": 30272968,
-      "sha256": "2b73acd71bc6e2df01f6ea9cd759a15eec38e4bf9ff18118023d680ed2259d3f"
+      "name": "Tallkeep-Setup-0.26.129.exe.part2",
+      "size": 30274304,
+      "sha256": "8decdaf8a58acf55ffa96701e20b7a26b51b1e67fe45b9c821adab2b2ecbb777"
     }
   ],
   "signed": true,
