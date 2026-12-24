@@ -1,30 +1,30 @@
 {
-  "version": "0.26.127",
-  "file": "Tallkeep-Setup-0.26.127.exe",
-  "notes": "QuickBooks import brings in your Class List (Options → Import & backups → QuickBooks, step 1).",
-  "date": "2026-12-22T21:20:09.368Z",
+  "version": "0.26.128",
+  "file": "Tallkeep-Setup-0.26.128.exe",
+  "notes": "Sales List shows each quote and invoice's project name under the customer; search by project.",
+  "date": "2026-12-24T16:32:30.317Z",
   "server": {
-    "file": "tallkeep-server-0.26.127.tgz",
-    "sha256": "b6b25038e605c1ea9242691ce06a23ed2acb9a0d518cea1b70370f6e914bd5ca",
-    "size": 5505318
+    "file": "tallkeep-server-0.26.128.tgz",
+    "sha256": "70a9f9d4f31d57fab3a14951a3f783b8c714712a6a7ad99f29fb903773161b6d",
+    "size": 5508226
   },
-  "sha256": "83591614ab45c58d9344c6f69f885c6b1030a7c3ad73d1d76c71096a0076e066",
-  "size": 124641712,
+  "sha256": "652fdff03d9f89f166f95dec35d0c0093489c6605ef9562a555941a7a525bbd7",
+  "size": 124644808,
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.127.exe.part0",
+      "name": "Tallkeep-Setup-0.26.128.exe.part0",
       "size": 47185920,
-      "sha256": "788844708e8c692dc6294cf60cc9567fca02c112f01b3c4c1dc5049ae6cedf43"
+      "sha256": "48a54eb4b430f3b3784facf1371e8c17cf433ab700eedf5a25476a46fcd93153"
     },
     {
-      "name": "Tallkeep-Setup-0.26.127.exe.part1",
+      "name": "Tallkeep-Setup-0.26.128.exe.part1",
       "size": 47185920,
-      "sha256": "8c0533dcd80650a539cf8b2e99fedb038a6a463c8d33207c37cc853cbfe84fbc"
+      "sha256": "757b5062764f494f9a04428de9d9318099f52e351ac2482d7c07d27add8f3ff6"
     },
     {
-      "name": "Tallkeep-Setup-0.26.127.exe.part2",
-      "size": 30269872,
-      "sha256": "fe3c0682911c61dbc0151f94b195cfb679276bd912560f5d939031bb31847594"
+      "name": "Tallkeep-Setup-0.26.128.exe.part2",
+      "size": 30272968,
+      "sha256": "2b73acd71bc6e2df01f6ea9cd759a15eec38e4bf9ff18118023d680ed2259d3f"
     }
   ],
   "signed": true,
