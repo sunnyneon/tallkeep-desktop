@@ -1,0 +1,33 @@
+{
+  "version": "0.26.130",
+  "file": "Tallkeep-Setup-0.26.130.exe",
+  "notes": "New look: darker menu in light mode, lighter page in dark mode. Quotes and invoices: three detail boxes and a spreadsheet of lines.",
+  "date": "2026-12-24T18:51:33.333Z",
+  "server": {
+    "file": "tallkeep-server-0.26.130.tgz",
+    "sha256": "6ab60c490f57b4807ca12506e4aaf6116ad9d5076d2f5ae79ada08002fd5ac46",
+    "size": 5521072
+  },
+  "kit": {
+    "file": "tallkeep-kit-0.26.130.tar.xz",
+    "sha256": "7adfeb1fb99f8c56cf6b4beb3443ba551152fc0cc3a045383dc5117a757e0c43",
+    "size": 125745008,
+    "parts": [
+      {
+        "name": "tallkeep-kit-0.26.130.tar.xz.part0",
+        "size": 47185920,
+        "sha256": "15cbab1963c2d3d36b8300dd248af5f5004443f22351bd76fc4e1c1259542c96"
+      },
+      {
+        "name": "tallkeep-kit-0.26.130.tar.xz.part1",
+        "size": 47185920,
+        "sha256": "26add6f7767f8e848e288bc01bb19a77856f74cf70075a51ad7b08497c5a2928"
+      },
+      {
+        "name": "tallkeep-kit-0.26.130.tar.xz.part2",
+        "size": 31373168,
+        "sha256": "d85e9dcd31525b13adcc88c64cb4bc1472e4006161b2a42ca9caceea5b92a6e0"
+      }
+    ]
+  }
+}
