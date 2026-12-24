@@ -1,0 +1,20 @@
+{
+  "version": "0.26.130",
+  "date": "2026-12-24T19:02:36.810Z",
+  "arches": [
+    "arm64",
+    "x64"
+  ],
+  "kit": {
+    "file": "tallkeep-mac-kit-0.26.130.tar.gz",
+    "sha256": "238ce01bd1282b07f2a44226f2ce77c2f6503d61c8443f019f18b3d4802d136d",
+    "size": 5592284,
+    "parts": [
+      {
+        "name": "tallkeep-mac-kit-0.26.130.tar.gz.part0",
+        "size": 5592284,
+        "sha256": "238ce01bd1282b07f2a44226f2ce77c2f6503d61c8443f019f18b3d4802d136d"
+      }
+    ]
+  }
+}
