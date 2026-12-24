@@ -1,0 +1,33 @@
+{
+  "version": "0.26.128",
+  "file": "Tallkeep-Setup-0.26.128.exe",
+  "notes": "Sales List shows each quote and invoice's project name under the customer; search by project.",
+  "date": "2026-12-24T16:21:22.859Z",
+  "server": {
+    "file": "tallkeep-server-0.26.128.tgz",
+    "sha256": "70a9f9d4f31d57fab3a14951a3f783b8c714712a6a7ad99f29fb903773161b6d",
+    "size": 5508226
+  },
+  "kit": {
+    "file": "tallkeep-kit-0.26.128.tar.xz",
+    "sha256": "28f0f56464d9c84ffdc42bb1ab416c2ab8c81b254488948737fec611756e71c2",
+    "size": 125737076,
+    "parts": [
+      {
+        "name": "tallkeep-kit-0.26.128.tar.xz.part0",
+        "size": 47185920,
+        "sha256": "295930c12c01f6f3ca4d40eef1890c8bb913d2c7e4cac1883468e374f45f0fb0"
+      },
+      {
+        "name": "tallkeep-kit-0.26.128.tar.xz.part1",
+        "size": 47185920,
+        "sha256": "28b1bf9127767a43c81d3f09336741d05fe1fc79f06044a63067d8d6117a41eb"
+      },
+      {
+        "name": "tallkeep-kit-0.26.128.tar.xz.part2",
+        "size": 31365236,
+        "sha256": "4fd5013e4c0f3ad6e507da81b10eae680844f4bc5b4153e099c289fc1054ae5a"
+      }
+    ]
+  }
+}
