@@ -16,9 +16,28 @@ concurrency:
   group: ios
   cancel-in-progress: false
 jobs:
+  # Which of GitHub's Macs builds it: "runner" in ios-pending.json (publish-ios.sh sets it from
+  # TALLKEEP_IOS_RUNNER). GitHub's Macs are sometimes too busy to pick a job up; then the other kind
+  # (macos-15 is an Apple-chip Mac, macos-15-intel an Intel one) usually does. Both build the same app.
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      runner: ${{ steps.read.outputs.runner }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: sign
+      - id: read
+        run: |
+          runner="$(jq -r '.runner // "macos-15"' sign/ios-pending.json)"
+          case "$runner" in macos-15|macos-15-intel|macos-26|macos-latest) ;; *) runner=macos-15 ;; esac
+          echo "runner=$runner" >> "$GITHUB_OUTPUT"
+          echo "Building on $runner"
   build:
-    # GitHub's Apple-chip Macs are often too busy; an Intel Mac builds the same app.
-    runs-on: macos-15-intel
+    needs: plan
+    runs-on: ${{ needs.plan.outputs.runner }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
