@@ -39,6 +39,8 @@ if (process.argv[2] === "join") {
     date: new Date().toISOString(),
     xcode: read(path.join(out, "xcode.txt"))?.split("\n").join(", ") ?? null,
     simulator: read(path.join(out, "simulator.txt")),
+    // testflight: the identifier, certificate and profile Apple has for the app.
+    ...(fs.existsSync(path.join(out, "signing.json")) ? { signing: JSON.parse(read(path.join(out, "signing.json"))) } : {}),
     run: process.env.RUN_URL ?? null,
     // What went wrong, in the build's own words.
     ...(ok ? {} : { errors: read(path.join(out, "errors.txt"))?.split("\n").slice(0, 40) ?? [], logEnd: log?.split("\n").slice(-40) ?? [] }),

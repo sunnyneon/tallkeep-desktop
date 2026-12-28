@@ -2,8 +2,13 @@
 # mobile/publish-ios.sh (in the source repo) uploads a kit (the app's Xcode project and its own
 # screens) to ios/kit/ and sign/ios-pending.json. This unpacks the kit and runs the kit's own
 # script, mobile/ci/ios.sh, with the action named in ios-pending.json:
-#   check   builds for the iPhone simulator, opens the app there and takes pictures (ios/check/)
+#   check        builds for the iPhone simulator, opens the app there and takes pictures (ios/check/)
+#   testflight   builds for real iPhones, signs as Narland LLC and uploads to App Store Connect
 # Then it writes ios/last-build.json, which publish-ios.sh waits for, and removes the kit.
+# Only testflight reads secrets:
+#   IOS_API_KEY_P8        an App Store Connect team key with Admin access (certificate, profile, upload)
+#   MAC_CERT_P12_BASE64   Narland LLC's private key (the one the Mac app is signed with)
+#   MAC_CERT_PASSWORD     the password of that .p12
 name: Build the iPhone app
 on:
   push:
@@ -52,9 +57,16 @@ jobs:
         with:
           node-version: 24
       - name: Unpack the kit
-        run: node .github/ios.mjs join
+        id: kit
+        run: |
+          node .github/ios.mjs join
+          echo "action=$(cat build/action.txt)" >> "$GITHUB_OUTPUT"
       - name: Build
         id: build
+        env:
+          IOS_API_KEY_P8: ${{ steps.kit.outputs.action == 'testflight' && secrets.IOS_API_KEY_P8 || '' }}
+          MAC_CERT_P12_BASE64: ${{ steps.kit.outputs.action == 'testflight' && secrets.MAC_CERT_P12_BASE64 || '' }}
+          MAC_CERT_PASSWORD: ${{ steps.kit.outputs.action == 'testflight' && secrets.MAC_CERT_PASSWORD || '' }}
         run: |
           set -o pipefail
           bash build/mobile/ci/ios.sh "$(cat build/action.txt)" "$(cat build/version.txt)" "$(cat build/build.txt)" build/out 2>&1 | tee build/log.txt
