@@ -1,28 +1,15 @@
 {
   "version": "1.0.0",
-  "build": "202612281820",
-  "action": "testflight",
+  "build": "202612282053",
+  "action": "check",
   "ok": true,
-  "date": "2026-12-28T18:23:24.437Z",
+  "date": "2026-12-28T21:09:37.000Z",
   "xcode": "Xcode 26.3, Build version 17C529",
-  "simulator": null,
-  "signing": {
-    "bundleId": "com.tallkeep.app",
-    "certificate": {
-      "id": "UX8XT36KCP",
-      "name": "Apple Distribution: NARLAND LLC",
-      "expires": "2027-12-28T17:06:31.000+00:00"
-    },
-    "profile": {
-      "id": "9L6PR2HF3T",
-      "uuid": "2c59a102-06c2-4abb-81ce-c0c2db4a34ff",
-      "name": "Tallkeep App Store",
-      "expires": "2027-12-28T17:06:31.000+00:00"
-    },
-    "app": {
-      "id": "6853254678",
-      "name": "Tallkeep"
-    }
-  },
-  "run": "https://github.com/sunnyneon/tallkeep-desktop/actions/runs/52356855595"
+  "simulator": "iPhone 17 Pro (iOS 26.2)",
+  "run": "https://github.com/sunnyneon/tallkeep-desktop/actions/runs/52383515726",
+  "pictures": [
+    "first-screen.jpg",
+    "offline.jpg",
+    "online.jpg"
+  ]
 }
