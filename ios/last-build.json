@@ -1,11 +1,15 @@
 {
   "version": "1.0.0",
-  "build": "202612281621",
+  "build": "202612281631",
   "action": "check",
   "ok": true,
-  "date": "2026-12-28T16:28:23.525Z",
-  "xcode": null,
-  "simulator": null,
-  "run": "https://github.com/sunnyneon/tallkeep-desktop/actions/runs/52335654057",
-  "pictures": []
+  "date": "2026-12-28T16:39:24.159Z",
+  "xcode": "Xcode 26.3, Build version 17C529",
+  "simulator": "iPhone 17 Pro (iOS 26.2)",
+  "run": "https://github.com/sunnyneon/tallkeep-desktop/actions/runs/52337594844",
+  "pictures": [
+    "first-screen.jpg",
+    "offline.jpg",
+    "online.jpg"
+  ]
 }
