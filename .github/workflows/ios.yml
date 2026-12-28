@@ -21,14 +21,15 @@ concurrency:
   group: ios
   cancel-in-progress: false
 jobs:
-  # Which of GitHub's Macs builds it: "runner" in ios-pending.json (publish-ios.sh sets it from
-  # TALLKEEP_IOS_RUNNER). GitHub's Macs are sometimes too busy to pick a job up; then the other kind
-  # (macos-15 is an Apple-chip Mac, macos-15-intel an Intel one) usually does. Both build the same app.
+  # GitHub's Macs are sometimes too busy to pick a job up (it is cancelled after 15 minutes in the
+  # queue). So the build is offered to both kinds, an Apple-chip Mac (macos-15) and an Intel one
+  # (macos-15-intel); the first that starts claims it (ios/claim.json) and the other does nothing.
+  # "runner" in ios-pending.json (TALLKEEP_IOS_RUNNER in publish-ios.sh) can name one kind instead.
   plan:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:
-      runner: ${{ steps.read.outputs.runner }}
+      runners: ${{ steps.read.outputs.runners }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,13 +37,20 @@ jobs:
           sparse-checkout: sign
       - id: read
         run: |
-          runner="$(jq -r '.runner // "macos-15"' sign/ios-pending.json)"
-          case "$runner" in macos-15|macos-15-intel|macos-26|macos-latest) ;; *) runner=macos-15 ;; esac
-          echo "runner=$runner" >> "$GITHUB_OUTPUT"
-          echo "Building on $runner"
+          runner="$(jq -r '.runner // "any"' sign/ios-pending.json)"
+          case "$runner" in
+            macos-15|macos-15-intel) runners="[\"$runner\"]" ;;
+            *) runners='["macos-15","macos-15-intel"]' ;;
+          esac
+          echo "runners=$runners" >> "$GITHUB_OUTPUT"
+          echo "Offered to $runners"
   build:
     needs: plan
-    runs-on: ${{ needs.plan.outputs.runner }}
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: ${{ fromJSON(needs.plan.outputs.runners) }}
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -53,16 +61,47 @@ jobs:
             .github
             ios
             sign
+      - name: Claim the build
+        id: claim
+        env:
+          RUNNER_KIND: ${{ matrix.runner }}
+        run: |
+          set -euo pipefail
+          lost() { echo "$1"; echo "won=false" >> "$GITHUB_OUTPUT"; exit 0; }
+          BUILD="$(jq -r '.build // empty' sign/ios-pending.json 2> /dev/null || true)"
+          [ -n "$BUILD" ] || lost "Nothing to build: the other Mac already finished."
+          git config user.name "Tallkeep signing"
+          git config user.email "noreply@tallkeep.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard FETCH_HEAD
+            [ "$(jq -r '.build // empty' sign/ios-pending.json 2> /dev/null || true)" = "$BUILD" ] || lost "Build $BUILD is finished or replaced."
+            [ "$(jq -r '.build // empty' ios/claim.json 2> /dev/null || true)" != "$BUILD" ] || lost "The other Mac ($(jq -r .runner ios/claim.json)) is building $BUILD."
+            mkdir -p ios
+            jq -n --arg build "$BUILD" --arg runner "$RUNNER_KIND" '{build: $build, runner: $runner, date: (now | todate)}' > ios/claim.json
+            git add ios/claim.json
+            git commit -qm "Tallkeep for iPhone $BUILD: building on $RUNNER_KIND"
+            if git push -q origin HEAD:main; then
+              echo "This Mac ($RUNNER_KIND) builds $BUILD."
+              echo "won=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            sleep $((RANDOM % 6 + 2))
+          done
+          lost "Couldn't claim build $BUILD."
       - uses: actions/setup-node@v4
+        if: steps.claim.outputs.won == 'true'
         with:
           node-version: 24
       - name: Unpack the kit
         id: kit
+        if: steps.claim.outputs.won == 'true'
         run: |
           node .github/ios.mjs join
           echo "action=$(cat build/action.txt)" >> "$GITHUB_OUTPUT"
       - name: Build
         id: build
+        if: steps.claim.outputs.won == 'true'
         env:
           IOS_API_KEY_P8: ${{ steps.kit.outputs.action == 'testflight' && secrets.IOS_API_KEY_P8 || '' }}
           MAC_CERT_P12_BASE64: ${{ steps.kit.outputs.action == 'testflight' && secrets.MAC_CERT_P12_BASE64 || '' }}
@@ -71,9 +110,10 @@ jobs:
           set -o pipefail
           bash build/mobile/ci/ios.sh "$(cat build/action.txt)" "$(cat build/version.txt)" "$(cat build/build.txt)" build/out 2>&1 | tee build/log.txt
       - name: Publish the result
-        if: always()
+        if: always() && steps.claim.outputs.won == 'true'
         env:
           OUTCOME: ${{ steps.build.outcome }}
+          RUNNER_KIND: ${{ matrix.runner }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           set -euo pipefail

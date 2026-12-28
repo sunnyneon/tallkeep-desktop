@@ -42,6 +42,8 @@ if (process.argv[2] === "join") {
     // testflight: the identifier, certificate and profile Apple has for the app.
     ...(fs.existsSync(path.join(out, "signing.json")) ? { signing: JSON.parse(read(path.join(out, "signing.json"))) } : {}),
     run: process.env.RUN_URL ?? null,
+    // Which of GitHub's Macs built it (macos-15 is an Apple-chip Mac, macos-15-intel an Intel one).
+    runner: process.env.RUNNER_KIND ?? null,
     // What went wrong, in the build's own words.
     ...(ok ? {} : { errors: read(path.join(out, "errors.txt"))?.split("\n").slice(0, 40) ?? [], logEnd: log?.split("\n").slice(-40) ?? [] }),
   };
@@ -57,6 +59,7 @@ if (process.argv[2] === "join") {
   fs.mkdirSync("ios", { recursive: true });
   fs.writeFileSync(path.join("ios", "last-build.json"), JSON.stringify(info, null, 2) + "\n");
   fs.rmSync(path.join("ios", "kit"), { recursive: true, force: true });
+  fs.rmSync(path.join("ios", "claim.json"), { force: true });
   fs.rmSync("sign/ios-pending.json", { force: true });
   if (fs.existsSync("sign") && !fs.readdirSync("sign").length) fs.rmSync("sign", { recursive: true });
   fs.rmSync("build", { recursive: true, force: true });
