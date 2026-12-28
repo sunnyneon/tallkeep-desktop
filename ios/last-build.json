@@ -1,9 +1,9 @@
 {
   "version": "1.0.0",
-  "build": "202612281715",
+  "build": "202612281820",
   "action": "testflight",
-  "ok": false,
-  "date": "2026-12-28T17:16:34.028Z",
+  "ok": true,
+  "date": "2026-12-28T18:23:24.437Z",
   "xcode": "Xcode 26.3, Build version 17C529",
   "simulator": null,
   "signing": {
@@ -19,52 +19,10 @@
       "name": "Tallkeep App Store",
       "expires": "2027-12-28T17:06:31.000+00:00"
     },
-    "app": null
+    "app": {
+      "id": "6853254678",
+      "name": "Tallkeep"
+    }
   },
-  "run": "https://github.com/sunnyneon/tallkeep-desktop/actions/runs/52345458204",
-  "errors": [
-    "The app isn't in App Store Connect yet. Make it there first: Apps → + → New App, bundle ID com.tallkeep.app. The identifier, certificate and profile are ready."
-  ],
-  "logEnd": [
-    "/Applications/Xcode_16.2.0.app",
-    "/Applications/Xcode_16.2.app",
-    "/Applications/Xcode_16.3.0.app",
-    "/Applications/Xcode_16.3.app",
-    "/Applications/Xcode_16.4.0.app",
-    "/Applications/Xcode_16.4.app",
-    "/Applications/Xcode_16.app",
-    "/Applications/Xcode_26.0.1.app",
-    "/Applications/Xcode_26.0.app",
-    "/Applications/Xcode_26.1.1.app",
-    "/Applications/Xcode_26.1.app",
-    "/Applications/Xcode_26.2.0.app",
-    "/Applications/Xcode_26.2.app",
-    "/Applications/Xcode_26.3.0.app",
-    "/Applications/Xcode_26.3.app",
-    "/Applications/Xcode.app",
-    "Xcode 26.3",
-    "Build version 17C529",
-    "",
-    "== Packages and the app's own screens",
-    "",
-    "added 93 packages in 3s",
-    "✔ Copying web assets from www to ios/App/App/public in 8.65ms",
-    "✔ Creating capacitor.config.json in ios/App/App in 1.87ms",
-    "✔ copy ios in 25.58ms",
-    "✔ Updating iOS plugins in 1.42ms",
-    "[info] All Capacitor plugins have a Package.swift file and will be included in Package.swift",
-    "[info] Writing Package.swift",
-    "✔ update ios in 52.18ms",
-    "[info] Sync finished in 0.094s",
-    "",
-    "== Signing: identifier, certificate and profile",
-    "Registering the identifier com.tallkeep.app…",
-    "Asking Apple for an Apple Distribution certificate…",
-    "Making the provisioning profile \"Tallkeep App Store\"…",
-    "Identifier: com.tallkeep.app",
-    "Certificate: Apple Distribution: NARLAND LLC (until 2027-12-28)",
-    "Profile: Tallkeep App Store (until 2027-12-28)",
-    "App Store Connect app: not made yet",
-    "The app isn't in App Store Connect yet. Make it there first: Apps → + → New App, bundle ID com.tallkeep.app. The identifier, certificate and profile are ready."
-  ]
+  "run": "https://github.com/sunnyneon/tallkeep-desktop/actions/runs/52356855595"
 }
