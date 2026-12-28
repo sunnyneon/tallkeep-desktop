@@ -1,0 +1,59 @@
+# Builds Tallkeep for iPhone and iPad on GitHub's Mac (an iPhone app can only be built on a Mac).
+# mobile/publish-ios.sh (in the source repo) uploads a kit (the app's Xcode project and its own
+# screens) to ios/kit/ and sign/ios-pending.json. This unpacks the kit and runs the kit's own
+# script, mobile/ci/ios.sh, with the action named in ios-pending.json:
+#   check   builds for the iPhone simulator, opens the app there and takes pictures (ios/check/)
+# Then it writes ios/last-build.json, which publish-ios.sh waits for, and removes the kit.
+name: Build the iPhone app
+on:
+  push:
+    branches: [main]
+    paths: [sign/ios-pending.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ios
+  cancel-in-progress: false
+jobs:
+  build:
+    # GitHub's Apple-chip Macs are often too busy; an Intel Mac builds the same app.
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          # Not the installers: only what this needs.
+          sparse-checkout: |
+            .github
+            ios
+            sign
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Unpack the kit
+        run: node .github/ios.mjs join
+      - name: Build
+        id: build
+        run: |
+          set -o pipefail
+          bash build/mobile/ci/ios.sh "$(cat build/action.txt)" "$(cat build/version.txt)" "$(cat build/build.txt)" build/out 2>&1 | tee build/log.txt
+      - name: Publish the result
+        if: always()
+        env:
+          OUTCOME: ${{ steps.build.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          node .github/ios.mjs finish "$OUTCOME"
+          git config user.name "Tallkeep signing"
+          git config user.email "noreply@tallkeep.com"
+          git add -A ios sign
+          git commit -qm "Tallkeep for iPhone $(jq -r '"\(.version) (\(.build)): \(.action) \(if .ok then "done" else "failed" end)"' ios/last-build.json)"
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:main && exit 0
+            sleep 15
+            git pull -q --rebase origin main || true
+          done
+          exit 1
