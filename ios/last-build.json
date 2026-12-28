@@ -1,16 +1,29 @@
 {
   "version": "1.0.0",
-  "build": "202612282150",
-  "action": "check",
+  "build": "202612282208",
+  "action": "testflight",
   "ok": true,
-  "date": "2026-12-28T22:07:42.766Z",
+  "date": "2026-12-28T22:13:03.623Z",
   "xcode": "Xcode 26.3, Build version 17C529",
-  "simulator": "iPhone 16 Pro (iOS 18.6)",
-  "run": "https://github.com/sunnyneon/tallkeep-desktop/actions/runs/52393069989",
-  "runner": "macos-15-intel",
-  "pictures": [
-    "first-screen.jpg",
-    "offline.jpg",
-    "online.jpg"
-  ]
+  "simulator": null,
+  "signing": {
+    "bundleId": "com.tallkeep.app",
+    "certificate": {
+      "id": "UX8XT36KCP",
+      "name": "Apple Distribution: NARLAND LLC",
+      "expires": "2027-12-28T17:06:31.000+00:00"
+    },
+    "profile": {
+      "id": "9L6PR2HF3T",
+      "uuid": "2c59a102-06c2-4abb-81ce-c0c2db4a34ff",
+      "name": "Tallkeep App Store",
+      "expires": "2027-12-28T17:06:31.000+00:00"
+    },
+    "app": {
+      "id": "6853254678",
+      "name": "Tallkeep"
+    }
+  },
+  "run": "https://github.com/sunnyneon/tallkeep-desktop/actions/runs/52395969325",
+  "runner": "macos-15-intel"
 }
