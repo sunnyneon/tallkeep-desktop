@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
-  "build": "202612282137",
+  "build": "202612282148",
   "action": "check",
-  "runner": "macos-15",
-  "date": "2026-12-28T21:37:53.375Z",
+  "runner": "any",
+  "date": "2026-12-28T21:48:56.519Z",
   "kit": {
     "file": "tallkeep-ios-kit-1.0.0.tar.gz",
-    "sha256": "e8b7fc331f5a277136cda30ac9771f3b69031085226ace27e5aedc58515a0426",
-    "size": 48362
+    "sha256": "7276dd79cc968e678e12ae0c8de62436d92e8b1c90d650c257a74d3d462cd345",
+    "size": 48459
   }
 }
