@@ -1,30 +1,30 @@
 {
-  "version": "0.26.132",
-  "file": "Tallkeep-Setup-0.26.132.exe",
-  "notes": "Pages fit a phone's screen (quote and invoice, Shoebox and more), for the iPhone and Android apps and phone browsers.",
-  "date": "2026-12-29T00:09:07.934Z",
+  "version": "0.26.133",
+  "file": "Tallkeep-Setup-0.26.133.exe",
+  "notes": "Inside the iPhone and Android apps nothing is sold (no plans, prices or Buy buttons); phone fixes.",
+  "date": "2026-12-29T21:08:08.689Z",
   "server": {
-    "file": "tallkeep-server-0.26.132.tgz",
-    "sha256": "6a8dcaa1e57d2798ed3fbcac303bcdc110ec25cd0f3e74f9cd9afe86c200adf4",
-    "size": 5520914
+    "file": "tallkeep-server-0.26.133.tgz",
+    "sha256": "d35aef603a0d470459188657c9f041f181ca68304dadf991cef980f67c0d17b5",
+    "size": 5529402
   },
-  "sha256": "d13a67422073035ea25ed21f1aae7f6720dfaf6ddadcc95d5007bffb294c9431",
-  "size": 124664168,
+  "sha256": "ae6e7c529d5657530fedbcb194eceb7dfe63841a118cef69da27a682b8ca7cfc",
+  "size": 124668504,
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.132.exe.part0",
+      "name": "Tallkeep-Setup-0.26.133.exe.part0",
       "size": 47185920,
-      "sha256": "cd33f69a852fce8a38b25ea05b7fcd68b9cb38456b230e57ccc014fd8d07d033"
+      "sha256": "457eef0e1769b7d0243a60c7489542f2552195dd37ed2405aa18c3f9e0706fe5"
     },
     {
-      "name": "Tallkeep-Setup-0.26.132.exe.part1",
+      "name": "Tallkeep-Setup-0.26.133.exe.part1",
       "size": 47185920,
-      "sha256": "87fb5597245b76c82676f137ab8996b11297215e2d5309e7ca1607b700412b43"
+      "sha256": "9375eace70bc156dd02347a667da83d564b59f911185a9e6712395a438bcc25e"
     },
     {
-      "name": "Tallkeep-Setup-0.26.132.exe.part2",
-      "size": 30292328,
-      "sha256": "e7dd6123d71e558cb22ad3a0ebecd52800185689dfbbb23ec81e44b7ee563e1d"
+      "name": "Tallkeep-Setup-0.26.133.exe.part2",
+      "size": 30296664,
+      "sha256": "888b0b0126da33aaef3cc60b84af3a27c092fede2fb8555f7febb870ef6736b3"
     }
   ],
   "signed": true,
