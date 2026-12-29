@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "build": "29976443",
+  "action": "check",
+  "date": "2026-12-29T23:23:46.602Z",
+  "kit": {
+    "file": "tallkeep-android-kit-1.0.0.tar.gz",
+    "sha256": "099465d40812a51be0b8e163b272b7a445c255ef6e174dd6daec7ebf9892cccc",
+    "size": 98070
+  }
+}
