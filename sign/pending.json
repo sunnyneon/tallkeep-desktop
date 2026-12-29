@@ -1,0 +1,33 @@
+{
+  "version": "0.26.133",
+  "file": "Tallkeep-Setup-0.26.133.exe",
+  "notes": "Inside the iPhone and Android apps nothing is sold (no plans, prices or Buy buttons); phone fixes.",
+  "date": "2026-12-29T20:59:04.276Z",
+  "server": {
+    "file": "tallkeep-server-0.26.133.tgz",
+    "sha256": "d35aef603a0d470459188657c9f041f181ca68304dadf991cef980f67c0d17b5",
+    "size": 5529402
+  },
+  "kit": {
+    "file": "tallkeep-kit-0.26.133.tar.xz",
+    "sha256": "ec5903499643ed65f2e084ab3f50ffe2c78d42632f5288cb0e62abe88d815a11",
+    "size": 125715616,
+    "parts": [
+      {
+        "name": "tallkeep-kit-0.26.133.tar.xz.part0",
+        "size": 47185920,
+        "sha256": "d47c6e1b55d97d08bd0976eb6966af9a7ad127c134bb1776d76f009929ef1abc"
+      },
+      {
+        "name": "tallkeep-kit-0.26.133.tar.xz.part1",
+        "size": 47185920,
+        "sha256": "f7abd5c347f23ea0e43df974a00c874311df4fbcf4bb64360ee4078564bd01bb"
+      },
+      {
+        "name": "tallkeep-kit-0.26.133.tar.xz.part2",
+        "size": 31343776,
+        "sha256": "7b6e4d7a7ce7bdd6f9143176a50435cfe53dd78108d239582be61ed019b787ad"
+      }
+    ]
+  }
+}
