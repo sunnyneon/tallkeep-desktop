@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "build": "29976055",
+  "action": "play",
+  "ok": false,
+  "date": "2026-12-29T16:55:46.893Z",
+  "java": null,
+  "run": "https://github.com/sunnyneon/tallkeep-desktop/actions/runs/52568924447",
+  "errors": [
+    "The upload key isn't set up: add the secrets ANDROID_KEYSTORE_BASE64 and ANDROID_KEYSTORE_PASSWORD to sunnyneon/tallkeep-desktop."
+  ],
+  "logEnd": [
+    "The upload key isn't set up: add the secrets ANDROID_KEYSTORE_BASE64 and ANDROID_KEYSTORE_PASSWORD to sunnyneon/tallkeep-desktop."
+  ],
+  "signedBy": null
+}
