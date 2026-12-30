@@ -74,7 +74,7 @@ jobs:
             mkdir -p ios
             jq --arg run "$RUN" --arg action "$ACTION" --arg log "$RUN_URL" '. + {run: $run, action: $action, log: $log}' "$R" > ios/last-store.json
             git rm -rq --ignore-unmatch ios/store-kit sign/ios-store-pending.json
-            git add -A ios sign
+            git add -A ios
             git commit -qm "App Store page ($RUN): $ACTION $(jq -r 'if .ok then "done" else "not all done" end' ios/last-store.json)"
             git push -q origin HEAD:main && exit 0
             sleep $((RANDOM % 6 + 2))
