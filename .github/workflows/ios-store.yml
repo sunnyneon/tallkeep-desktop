@@ -1,0 +1,82 @@
+# Fills Tallkeep's page in App Store Connect (text, category, price, countries, the build, the
+# notes for Apple's reviewer, the pictures) through Apple's API, or only reads what is there.
+# mobile/publish-store.sh (in the source repo) uploads a kit (the script, the store text, the
+# pictures) to ios/store-kit/ and sign/ios-store-pending.json. This unpacks the kit, runs the
+# kit's own script, mobile/ci/store.mjs, with the action named in ios-store-pending.json:
+#   look   reads the page; changes nothing
+#   load   sets the page from the kit's store/listing.json, then reads it back
+# Then it writes ios/last-store.json, which publish-store.sh waits for, and removes the kit.
+# It never sends the app to review. Secret read:
+#   IOS_API_KEY_P8   the App Store Connect team key with Admin access
+name: Fill the App Store page
+on:
+  push:
+    branches: [main]
+    paths: [sign/ios-store-pending.json]
+permissions:
+  contents: write
+concurrency:
+  group: ios-store
+  cancel-in-progress: false
+jobs:
+  store:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          # Not the installers: only what this needs.
+          sparse-checkout: |
+            .github
+            ios
+            sign
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Unpack the kit
+        id: kit
+        run: |
+          set -euo pipefail
+          P=sign/ios-store-pending.json
+          [ -f "$P" ] || { echo "Nothing to do."; echo "run=" >> "$GITHUB_OUTPUT"; exit 0; }
+          KIT="ios/store-kit/$(jq -r .kit.file "$P")"
+          echo "$(jq -r .kit.sha256 "$P")  $KIT" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/kit"
+          tar -xzf "$KIT" -C "$RUNNER_TEMP/kit"
+          echo "run=$(jq -r .run "$P")" >> "$GITHUB_OUTPUT"
+          echo "action=$(jq -r .action "$P")" >> "$GITHUB_OUTPUT"
+      - name: App Store Connect
+        id: asc
+        if: steps.kit.outputs.run != ''
+        env:
+          IOS_API_KEY_P8: ${{ secrets.IOS_API_KEY_P8 }}
+          ACTION: ${{ steps.kit.outputs.action }}
+        run: |
+          case "$ACTION" in look|load) ;; *) echo "Unknown action"; exit 1 ;; esac
+          cd "$RUNNER_TEMP/kit/mobile"
+          node ci/store.mjs "$ACTION" "$RUNNER_TEMP/result.json"
+      - name: Publish the result
+        if: always() && steps.kit.outputs.run != ''
+        env:
+          RUN: ${{ steps.kit.outputs.run }}
+          ACTION: ${{ steps.kit.outputs.action }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          R="$RUNNER_TEMP/result.json"
+          [ -f "$R" ] || echo '{"ok": false, "steps": [{"step": "Run the script", "ok": false, "error": "It stopped before writing a result. See the log."}], "state": null}' > "$R"
+          git config user.name "Tallkeep signing"
+          git config user.email "noreply@tallkeep.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main
+            git reset -q --hard FETCH_HEAD
+            mkdir -p ios
+            jq --arg run "$RUN" --arg action "$ACTION" --arg log "$RUN_URL" '. + {run: $run, action: $action, log: $log}' "$R" > ios/last-store.json
+            git rm -rq --ignore-unmatch ios/store-kit sign/ios-store-pending.json
+            git add -A ios sign
+            git commit -qm "App Store page ($RUN): $ACTION $(jq -r 'if .ok then "done" else "not all done" end' ios/last-store.json)"
+            git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 6 + 2))
+          done
+          echo "Couldn't save the result."; exit 1
