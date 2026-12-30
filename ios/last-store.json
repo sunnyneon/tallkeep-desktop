@@ -1,6 +1,6 @@
 {
   "action": "load",
-  "date": "2026-12-30T01:56:46.687Z",
+  "date": "2026-12-30T01:58:24.788Z",
   "ok": false,
   "steps": [
     {
@@ -10,7 +10,7 @@
     {
       "step": "Find the version",
       "ok": true,
-      "note": "1.0, PREPARE_FOR_SUBMISSION"
+      "note": "1.0.0, PREPARE_FOR_SUBMISSION"
     },
     {
       "step": "Name, subtitle, privacy page",
@@ -46,7 +46,8 @@
     },
     {
       "step": "Notes for Apple's reviewer",
-      "ok": true
+      "ok": false,
+      "error": "PATCH /v1/appStoreReviewDetails/24901acb-f187-4a4e-9122-713e2fb92b04 → 409. The provided entity is missing a required attribute: You must provide a value for the attribute 'contactFirstName' with this request | The provided entity is missing a required attribute: You must provide a value for the attribute 'contactLastName' with this request | The provided entity is missing a required attribute: You must provide a value for the attribute 'contactEmail' with this request | The provided entity is missing a required attribute: You must provide a value for the attribute 'contactPhone' with this request | An attribute value is invalid.: The phone number must be in a valid format. Preface the phone"
     },
     {
       "step": "Pictures, APP_IPHONE_67",
@@ -60,12 +61,13 @@
     },
     {
       "step": "Price: free",
-      "ok": true
+      "ok": true,
+      "note": "already free"
     },
     {
       "step": "Countries: USA only",
-      "ok": false,
-      "error": "POST /v2/appAvailabilities → 409. The provided entity includes a relationship with an invalid value: The relationship 'territoryAvailabilities.territory' expects an included resource with type 'territories' and id 'AGO' but no matching resource was included. | The provided entity includes a relationship with an invalid value: The relationship 'territoryAvailabilities.territory' expects an included resource with type 'territories' and id 'NLD' but no matching resource was included. | The provided entity includes a relationship with an invalid value: The relationship 'territoryAvailabilities.territory' expects an included resource with type 'territories' and id 'MEX' but no matching resource w"
+      "ok": true,
+      "note": "set: 1 of 175 countries"
     }
   ],
   "state": {
@@ -74,7 +76,7 @@
       "name": "Tallkeep",
       "sku": "tallkeep-ios",
       "primaryLocale": "en-US",
-      "contentRights": null
+      "contentRights": "DOES_NOT_USE_THIRD_PARTY_CONTENT"
     },
     "information": {
       "state": "PREPARE_FOR_SUBMISSION",
@@ -173,7 +175,14 @@
         "0.0"
       ]
     },
-    "countries": null,
+    "countries": {
+      "inNewCountries": false,
+      "of": 175,
+      "sold": 1,
+      "where": [
+        "USA"
+      ]
+    },
     "pictures": [
       {
         "type": "APP_IPHONE_67",
@@ -198,6 +207,6 @@
       }
     ]
   },
-  "run": "20261230015609",
-  "log": "https://github.com/sunnyneon/tallkeep-desktop/actions/runs/52658609194"
+  "run": "20261230015751",
+  "log": "https://github.com/sunnyneon/tallkeep-desktop/actions/runs/52658830804"
 }
