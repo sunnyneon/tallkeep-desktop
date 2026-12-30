@@ -1,0 +1,10 @@
+{
+  "run": "20261230014359",
+  "action": "look",
+  "date": "2026-12-30T01:43:59.329Z",
+  "kit": {
+    "file": "tallkeep-store-kit-20261230014359.tar.gz",
+    "sha256": "17b65b8fee8d237d622a659b0e66b9b33941aba0f632cd4fda95c1c12c9f3d0f",
+    "size": 8547
+  }
+}
