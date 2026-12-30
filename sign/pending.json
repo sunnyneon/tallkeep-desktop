@@ -1,0 +1,33 @@
+{
+  "version": "0.26.135",
+  "file": "Tallkeep-Setup-0.26.135.exe",
+  "notes": "Employees: contact, pay rate, paychecks from your payroll company, time off and hours, papers, and W-2 totals (Company → Employees).",
+  "date": "2026-12-30T02:01:49.233Z",
+  "server": {
+    "file": "tallkeep-server-0.26.135.tgz",
+    "sha256": "03bcbbf15db7c3300326369ddb2f2d136929b143ea04fd1689384ec96c540402",
+    "size": 6006241
+  },
+  "kit": {
+    "file": "tallkeep-kit-0.26.135.tar.xz",
+    "sha256": "fe0b5f639e28c657e514c630303c46ae482e36e798aa2c9524b53ff4ece513fe",
+    "size": 126390580,
+    "parts": [
+      {
+        "name": "tallkeep-kit-0.26.135.tar.xz.part0",
+        "size": 47185920,
+        "sha256": "e593cb8488c83b6289a17c1b5a11865a997ad9e3e19c01afc0597eed5cdc04b2"
+      },
+      {
+        "name": "tallkeep-kit-0.26.135.tar.xz.part1",
+        "size": 47185920,
+        "sha256": "ead12f5bdf985a7e9bf1359e91ffe7c5bcfb0542b8597b3c6f451d768d52cfcd"
+      },
+      {
+        "name": "tallkeep-kit-0.26.135.tar.xz.part2",
+        "size": 32018740,
+        "sha256": "742b82dd795386a110c3da8ac8da0a0410a2c2188fa8805e963b944eeda5a47b"
+      }
+    ]
+  }
+}
