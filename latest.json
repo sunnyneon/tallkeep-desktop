@@ -31,73 +31,73 @@
   "signedInside": true,
   "mac": {
     "arm64": {
-      "version": "0.26.133",
-      "file": "Tallkeep-0.26.133-mac-arm64.dmg",
-      "path": "mac/v0.26.133",
-      "sha256": "7cd9af0fde3571698eb1b7190e46debda764eb9ad3f9c2a48e0753617d1ad7a3",
-      "size": 189299328,
+      "version": "0.26.134",
+      "file": "Tallkeep-0.26.134-mac-arm64.dmg",
+      "path": "mac/v0.26.134",
+      "sha256": "b041d1e135df63b37b9b152429ea64ec402de6083fd779dd290d4a5df68f42f2",
+      "size": 189292547,
       "parts": [
         {
-          "name": "Tallkeep-0.26.133-mac-arm64.dmg.part0",
+          "name": "Tallkeep-0.26.134-mac-arm64.dmg.part0",
           "size": 47185920,
-          "sha256": "f824cf14108328889e046a954bbf7c2e63bfa38452b1fa53c6615e06a5adb0c7"
+          "sha256": "364e0e17f2ebb18a0e6394f09715de87b18d6142267707b35b8b07e54df051f9"
         },
         {
-          "name": "Tallkeep-0.26.133-mac-arm64.dmg.part1",
+          "name": "Tallkeep-0.26.134-mac-arm64.dmg.part1",
           "size": 47185920,
-          "sha256": "656d18b3acc4402931264284285c3e2d2dbc80e78d48b2c681e9f4a70ad01d0f"
+          "sha256": "6b032aff626fd4452f954c4a16d53adc4f54621ef27e645dcc32e16babfda6f1"
         },
         {
-          "name": "Tallkeep-0.26.133-mac-arm64.dmg.part2",
+          "name": "Tallkeep-0.26.134-mac-arm64.dmg.part2",
           "size": 47185920,
-          "sha256": "1ace00bc5668e5d7d37d8b8be4d3232aa673385d1f842abedaf49c89d06ad6c8"
+          "sha256": "0180bad36b2815bc9b93288ae238b0d365984e053def72b396c01117e8f8e0d5"
         },
         {
-          "name": "Tallkeep-0.26.133-mac-arm64.dmg.part3",
+          "name": "Tallkeep-0.26.134-mac-arm64.dmg.part3",
           "size": 47185920,
-          "sha256": "7c0b7242915dd4b3d055d19007b31a0c2f340e7bc742f354a5cfb585cc9f5d28"
+          "sha256": "e839b87c4259f9c537ab2c6e774868404f785bb6c3c8a42e1a544cc405bb9c9b"
         },
         {
-          "name": "Tallkeep-0.26.133-mac-arm64.dmg.part4",
-          "size": 555648,
-          "sha256": "fb57a22bf9de4f1f32a38d140df7b1e8bfe97e311b5be7027fa6ceae8404577d"
+          "name": "Tallkeep-0.26.134-mac-arm64.dmg.part4",
+          "size": 548867,
+          "sha256": "77bad8922135939eb7b3332e97be4abf4fde2b85c03ed1c9700f12edefb32595"
         }
       ],
       "signed": true,
       "notarized": true,
-      "date": "2026-12-29T21:26:21.537Z"
+      "date": "2026-12-30T01:39:10.494Z"
     },
     "x64": {
-      "version": "0.26.133",
-      "file": "Tallkeep-0.26.133-mac-x64.dmg",
-      "path": "mac/v0.26.133",
-      "sha256": "fe277e2c8bcb137d748c7c648dc5dd3878b42805ba5f7a8b94c04b0322678ef5",
-      "size": 182303032,
+      "version": "0.26.134",
+      "file": "Tallkeep-0.26.134-mac-x64.dmg",
+      "path": "mac/v0.26.134",
+      "sha256": "5d6f56d8801d7cb1496775a9804e119b950360de1b3bff7b09d07e52efcb1f9a",
+      "size": 182244998,
       "parts": [
         {
-          "name": "Tallkeep-0.26.133-mac-x64.dmg.part0",
+          "name": "Tallkeep-0.26.134-mac-x64.dmg.part0",
           "size": 47185920,
-          "sha256": "d568c46e36adcfea614d579ed0cb5fed1328e5aee321292f11e0cde6e3868c23"
+          "sha256": "39cb70362ed40eabb70ef77555226259b4d037f1a20b6bf488d865b15ba7271e"
         },
         {
-          "name": "Tallkeep-0.26.133-mac-x64.dmg.part1",
+          "name": "Tallkeep-0.26.134-mac-x64.dmg.part1",
           "size": 47185920,
-          "sha256": "fff271c028cae43cda82558c90a9450690e7cc92a083e697044945d76b86bb12"
+          "sha256": "20d0d146ad93635273e394bcdb0e0b282b1d23fe27b22cf4cade3f37295e0647"
         },
         {
-          "name": "Tallkeep-0.26.133-mac-x64.dmg.part2",
+          "name": "Tallkeep-0.26.134-mac-x64.dmg.part2",
           "size": 47185920,
-          "sha256": "f91ecf6eac8023ea9cb34d12bd1da660a882234db9f06830c3c2038e4d1186f6"
+          "sha256": "37fd4ab67a7cc17706d4446b4a960f8f39c3d3c4cfead476c3f61185e5b2b82f"
         },
         {
-          "name": "Tallkeep-0.26.133-mac-x64.dmg.part3",
-          "size": 40745272,
-          "sha256": "c3fccf019f1cf2c8dfe74a3057fe3c3626ca3fcef13cd755c7cc69f18e5e8263"
+          "name": "Tallkeep-0.26.134-mac-x64.dmg.part3",
+          "size": 40687238,
+          "sha256": "33792c3a69e2be7010320b1996ebe90b5535556cf9670e524de3938fc43b484d"
         }
       ],
       "signed": true,
       "notarized": true,
-      "date": "2026-12-29T21:26:22.890Z"
+      "date": "2026-12-30T01:39:14.329Z"
     }
   }
 }
