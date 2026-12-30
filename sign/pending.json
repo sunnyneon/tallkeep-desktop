@@ -1,0 +1,33 @@
+{
+  "version": "0.26.134",
+  "file": "Tallkeep-Setup-0.26.134.exe",
+  "notes": "iPad and small laptops: an order's boxes and items fit. Printed quotes, invoices and POs: shorter top, clearer columns. Checks Received: a check not for an invoice goes straight into the bank.",
+  "date": "2026-12-30T01:15:05.866Z",
+  "server": {
+    "file": "tallkeep-server-0.26.134.tgz",
+    "sha256": "87518770fc7f3c61c28a1035e2a0c43c599e166f6d51cf7c63c8a3dd8e60c644",
+    "size": 5530483
+  },
+  "kit": {
+    "file": "tallkeep-kit-0.26.134.tar.xz",
+    "sha256": "f805d3a81de2481e8c00cf609374919d836a5c68418b8b8f59cfe28b6f1a7435",
+    "size": 125730468,
+    "parts": [
+      {
+        "name": "tallkeep-kit-0.26.134.tar.xz.part0",
+        "size": 47185920,
+        "sha256": "188acf72cabfa98b0b5931e2534c562e53a44a83a377482477066cea7327ea81"
+      },
+      {
+        "name": "tallkeep-kit-0.26.134.tar.xz.part1",
+        "size": 47185920,
+        "sha256": "d0479b305d06269114b28f20c02622ef9515babbb100e4964f7f596e9c6c51ef"
+      },
+      {
+        "name": "tallkeep-kit-0.26.134.tar.xz.part2",
+        "size": 31358628,
+        "sha256": "a90497698ea1ff2cf421d3926f85893ed0bad220cd8b7e1e4cf063e5f8d1a8cf"
+      }
+    ]
+  }
+}
