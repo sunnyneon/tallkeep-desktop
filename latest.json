@@ -1,30 +1,30 @@
 {
-  "version": "0.26.134",
-  "file": "Tallkeep-Setup-0.26.134.exe",
-  "notes": "iPad and small laptops: an order's boxes and items fit. Printed quotes, invoices and POs: shorter top, clearer columns. Checks Received: a check not for an invoice goes straight into the bank.",
-  "date": "2026-12-30T01:25:40.537Z",
+  "version": "0.26.135",
+  "file": "Tallkeep-Setup-0.26.135.exe",
+  "notes": "Employees: contact, pay rate, paychecks from your payroll company, time off and hours, papers, and W-2 totals (Company → Employees).",
+  "date": "2026-12-30T02:12:01.433Z",
   "server": {
-    "file": "tallkeep-server-0.26.134.tgz",
-    "sha256": "87518770fc7f3c61c28a1035e2a0c43c599e166f6d51cf7c63c8a3dd8e60c644",
-    "size": 5530483
+    "file": "tallkeep-server-0.26.135.tgz",
+    "sha256": "03bcbbf15db7c3300326369ddb2f2d136929b143ea04fd1689384ec96c540402",
+    "size": 6006241
   },
-  "sha256": "46795225e8829002eaa7d19b57d9e75113e2dd6f9a3582f0606ddd99d791da5a",
-  "size": 124668224,
+  "sha256": "6390e3e9488c4781a072c6f291ec11e556a3a00e4843a0016cfa842ff308cb88",
+  "size": 125028920,
   "parts": [
     {
-      "name": "Tallkeep-Setup-0.26.134.exe.part0",
+      "name": "Tallkeep-Setup-0.26.135.exe.part0",
       "size": 47185920,
-      "sha256": "3b1e9d2530ad817ddc55e9137924d27513e4ad32dca8015704a0bac05c36cd88"
+      "sha256": "6aca346a8f8f43b7a7bd428fd4bf0ecdade5e9feae9aeb41e14521bdbd6443a9"
     },
     {
-      "name": "Tallkeep-Setup-0.26.134.exe.part1",
+      "name": "Tallkeep-Setup-0.26.135.exe.part1",
       "size": 47185920,
-      "sha256": "ef0b123b4684fbb00bfc3fba31e205768e522bffa764c8d164157d94083304e4"
+      "sha256": "9ec000e31f7686b0217fbd96ef118342b232647a7e6321e6ccb0c6fe8fd3bc43"
     },
     {
-      "name": "Tallkeep-Setup-0.26.134.exe.part2",
-      "size": 30296384,
-      "sha256": "8a3574f91b9d86cf82d26ff1061fc16e0c0179b01790e42e64e24f38a19bfdd5"
+      "name": "Tallkeep-Setup-0.26.135.exe.part2",
+      "size": 30657080,
+      "sha256": "110facab17ad93440381c771cdf56c91c0ac6a51120a49ba761f8d4a3d385364"
     }
   ],
   "signed": true,
